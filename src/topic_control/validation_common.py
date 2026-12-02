@@ -9,7 +9,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from common import SEED, VALID
+from revision_common import SEED, VALID
 
 Q1_CODES = {"NEW": 1, "SHIFT": 1, "SAME": 0}          # UNCLEAR / NA -> excluded
 Q1_STRICT = {"NEW": 1, "SHIFT": 0, "SAME": 0}

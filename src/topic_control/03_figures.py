@@ -23,7 +23,7 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from scipy import stats  # noqa: E402
 
-from common import FIGURES, MIXED, ORIG_TURNS, SEED, TABLES, load_original_mixed  # noqa: E402
+from revision_common import FIGURES, MIXED, ORIG_TURNS, SEED, TABLES, load_original_mixed  # noqa: E402
 
 BLUE, ORANGE, AQUA, YELLOW = "#2a78d6", "#eb6834", "#1baf7a", "#eda100"
 INK, MUTED, GRID, POINT = "#1a1a1a", "#5f5e5a", "#e4e3dc", "#9a9890"

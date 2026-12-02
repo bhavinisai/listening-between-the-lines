@@ -21,7 +21,7 @@ Plus: leave-one-host-out influence check for A and C, corrected Table 10
 within-role gaps added), Table 12 (unrounded, per-100-word units), Table 13.
 
 Usage:
-    python src/topic_control_revision/02_sensitivity_and_tables.py
+    python src/topic_control/02_sensitivity_and_tables.py
 """
 
 import json
@@ -38,7 +38,7 @@ import statsmodels.formula.api as smf
 from scipy import stats
 from statsmodels.regression.mixed_linear_model import MixedLM
 
-from common import (MIXED, ORIG_EMB_TURNS, ORIG_STATS, ORIG_TURNS, OUT, SEED, TABLES,
+from revision_common import (MIXED, ORIG_EMB_TURNS, ORIG_STATS, ORIG_TURNS, OUT, SEED, TABLES,
                     load_original_mixed)
 
 N_BOOT = 5000
@@ -58,11 +58,6 @@ def fmt_or(est, lo, hi):
 def write_table(df, name, caption):
     df.to_csv(os.path.join(TABLES, f"{name}.csv"), index=False)
     cols = list(df.columns)
-    md = [f"**{caption}**", "", "| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
-    for _, r in df.iterrows():
-        md.append("| " + " | ".join(str(v) for v in r.values) + " |")
-    with open(os.path.join(TABLES, f"{name}.md"), "w") as f:
-        f.write("\n".join(md) + "\n")
 
     def esc(s):
         return (str(s).replace("&", r"\&").replace("%", r"\%").replace("_", r"\_")

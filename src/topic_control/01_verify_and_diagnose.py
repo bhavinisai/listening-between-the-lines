@@ -10,7 +10,7 @@ Step 1 of the topic-control revision.
     host composition)                -> diagnostics/*.csv
 
 Read-only with respect to results/topic_control/. Usage:
-    python src/topic_control_revision/01_verify_and_diagnose.py
+    python src/topic_control/01_verify_and_diagnose.py
 """
 
 import os
@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from common import (DIAG, MIXED, ORIG_EMB_STATS, ORIG_EMB_TURNS, ORIG_STATS,
+from revision_common import (DIAG, MIXED, ORIG_EMB_STATS, ORIG_EMB_TURNS, ORIG_STATS,
                     ORIG_TURNS, VERIFY, DATA, build_pairs_with_text, load_original_mixed)
 
 

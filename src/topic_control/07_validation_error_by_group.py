@@ -14,7 +14,7 @@ by dyad x role), so the four dyad x role cells are also reported.
 With ~44 items per role-by-dyad cell, only large differences are detectable;
 treat the output as descriptive.
 
-Usage:  python src/topic_control_revision/07_validation_error_by_group.py [--dir DIR]
+Usage:  python src/topic_control/07_validation_error_by_group.py [--dir DIR]
 """
 
 import argparse

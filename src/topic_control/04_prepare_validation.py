@@ -13,7 +13,7 @@ by dyad x role. 11 pairs are drawn per stratum without replacement
 (176 items), at most 3 per episode, no repeated (episode, turn). Each item
 carries its inclusion probability n_h / N_h and design weight N_h / n_h.
 
-Outputs (results/topic_control_revision/human_validation/):
+Outputs (results/topic_control/human_validation/):
     manifest/sampling_frame_summary.csv   N_h, n_h, pi_h per stratum
     manifest/validation_manifest.csv      MASTER key (automated labels etc.)
                                           -- annotators must NOT open it
@@ -29,7 +29,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from common import (DATA, MIXED, SEED, TRANSCRIPT_DIR, VALID, build_pairs_with_text,
+from revision_common import (DATA, MIXED, SEED, TRANSCRIPT_DIR, VALID, build_pairs_with_text,
                     is_backchannel, merge_consecutive_same_speaker, parse_file)
 
 PER_STRATUM = 11

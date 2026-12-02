@@ -35,7 +35,7 @@ ORIG_EMB_TURNS = os.path.join(ORIG_DIR, "topic_control_embeddings_turns.csv")
 ORIG_EMB_STATS = os.path.join(ORIG_DIR, "topic_control_embeddings_stats.csv")
 
 # Outputs
-OUT = os.path.join(REPO, "results", "topic_control_revision")
+OUT = os.path.join(REPO, "results", "topic_control")
 TABLES = os.path.join(OUT, "tables")
 FIGURES = os.path.join(OUT, "figures")
 DIAG = os.path.join(OUT, "diagnostics")

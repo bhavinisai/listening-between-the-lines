@@ -9,7 +9,7 @@ unweighted: it describes how consistently two people apply the guide on
 these items, not a corpus prevalence. Also writes the list of disagreements
 for adjudication.
 
-Usage:  python src/topic_control_revision/05_validation_agreement.py [--dir DIR]
+Usage:  python src/topic_control/05_validation_agreement.py [--dir DIR]
 """
 
 import argparse

@@ -4,7 +4,7 @@ Figures for the topic-control analysis (topic_control.py): one plot per
 image, minimal text. Reads results/topic_control/topic_control_turns.csv,
 results/topic_control/topic_control_stats.csv and (if present)
 results/topic_control/topic_control_embeddings_turns.csv; writes PNG (300dpi) to
-results/figures/topic_control/.
+results/topic_control/figures/historical/.
 
     fig1a  follow-up rate by initiator gender, pooled turn-pairs
     fig1b  follow-up rate by initiator gender, per episode (paired)
@@ -29,7 +29,7 @@ import matplotlib.pyplot as plt
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RESULTS = os.path.join(REPO, "results", "topic_control")
-OUT_DIR = os.path.join(REPO, "results", "figures", "topic_control")
+OUT_DIR = os.path.join(REPO, "results", "topic_control", "figures", "historical")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Colorblind-safe categorical pairs: adjacent slots 1-2 (gender) and 3-4

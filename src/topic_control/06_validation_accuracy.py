@@ -16,7 +16,7 @@ Automated labels evaluated:
     sample, because non-initiation turns were not sampled.
   * follow-up: automated followed_up vs human Q2 (ENGAGE vs MINIMAL/NONE).
 
-Usage:  python src/topic_control_revision/06_validation_accuracy.py [--dir DIR]
+Usage:  python src/topic_control/06_validation_accuracy.py [--dir DIR]
 """
 
 import argparse
