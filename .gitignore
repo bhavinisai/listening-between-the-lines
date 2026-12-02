@@ -18,3 +18,18 @@ models/
 # YouTube login cookies for the audio scraper
 cookies.txt
 documentation/
+/src/topic_control/audit/
+/results/topic_control/audit/
+/src/sentiment/audit_2026_12/
+/results/sentiment/audit_2026_12/
+/src/question_type_v2/audit_2026_12/
+/results/question_type_v2/audit_2026_12/
+/results/question_type_v2/final/B1_seed42/model/model.safetensors
+/results/question_type_v2/final/B1_seed43/model/model.safetensors
+/results/question_type_v2/final/B1_seed44/model/model.safetensors
+/results/sentiment/v3/runs/*/ckpt
+/results/question_type_v2/final/B1_seed*/model/tokenizer.json
+/results/question_type_v2/enrichment_pilot/emb_cache_*.npy
+/results/question_type_v2/final/CLAIM/
+/results/sentiment/v3/eval_stage12_backup/
+/results/figures/previous_low_dpi/
