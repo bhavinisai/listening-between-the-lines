@@ -1,0 +1,82 @@
+{
+  "n": {
+    "gold": 400,
+    "llmtest": 808,
+    "llmval": 256
+  },
+  "threads": 8,
+  "runs": [
+    {
+      "ckpt": "valence_1783_seed2",
+      "set": "gold",
+      "n": 400,
+      "seconds": 11.6
+    },
+    {
+      "ckpt": "valence_1783_seed2",
+      "set": "llmtest",
+      "n": 806,
+      "seconds": 15.0
+    },
+    {
+      "ckpt": "valence_1783_seed2",
+      "set": "llmval",
+      "n": 256,
+      "seconds": 5.5
+    },
+    {
+      "ckpt": "llm2_valence",
+      "set": "gold",
+      "n": 400,
+      "seconds": 11.5
+    },
+    {
+      "ckpt": "llm2_valence",
+      "set": "llmtest",
+      "n": 806,
+      "seconds": 14.3
+    },
+    {
+      "ckpt": "llm2_valence",
+      "set": "llmval",
+      "n": 256,
+      "seconds": 5.3
+    },
+    {
+      "ckpt": "arousal_5000_seed2",
+      "set": "gold",
+      "n": 400,
+      "seconds": 21.4
+    },
+    {
+      "ckpt": "arousal_5000_seed2",
+      "set": "llmtest",
+      "n": 808,
+      "seconds": 42.5
+    },
+    {
+      "ckpt": "arousal_5000_seed2",
+      "set": "llmval",
+      "n": 256,
+      "seconds": 12.2
+    },
+    {
+      "ckpt": "llm2_arousal",
+      "set": "gold",
+      "n": 400,
+      "seconds": 21.0
+    },
+    {
+      "ckpt": "llm2_arousal",
+      "set": "llmtest",
+      "n": 808,
+      "seconds": 38.7
+    },
+    {
+      "ckpt": "llm2_arousal",
+      "set": "llmval",
+      "n": 256,
+      "seconds": 13.0
+    }
+  ]
+}

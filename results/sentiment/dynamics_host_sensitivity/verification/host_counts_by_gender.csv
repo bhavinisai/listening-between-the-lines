@@ -1,0 +1,81 @@
+scorer,sample,host_gender,named,hosts,episodes,hosts_ge2_episodes
+gold_tuned,episode_role_tone (all),female,False,19,19,0
+gold_tuned,episode_role_tone (all),female,True,4,106,4
+gold_tuned,episode_role_tone (all),male,False,7,7,0
+gold_tuned,episode_role_tone (all),male,True,5,282,5
+gold_tuned,mirroring_guest,female,False,19,19,0
+gold_tuned,mirroring_guest,female,True,4,106,4
+gold_tuned,mirroring_guest,male,False,7,7,0
+gold_tuned,mirroring_guest,male,True,5,282,5
+gold_tuned,valence_drop,female,False,19,19,0
+gold_tuned,valence_drop,female,True,4,106,4
+gold_tuned,valence_drop,male,False,7,7,0
+gold_tuned,valence_drop,male,True,5,282,5
+gold_tuned,arousal_step,female,False,19,19,0
+gold_tuned,arousal_step,female,True,4,106,4
+gold_tuned,arousal_step,male,False,7,7,0
+gold_tuned,arousal_step,male,True,5,282,5
+gold_tuned,recovery,female,False,18,18,0
+gold_tuned,recovery,female,True,4,99,4
+gold_tuned,recovery,male,False,7,7,0
+gold_tuned,recovery,male,True,5,278,5
+zero_shot,episode_role_tone (all),female,False,19,19,0
+zero_shot,episode_role_tone (all),female,True,4,106,4
+zero_shot,episode_role_tone (all),male,False,7,7,0
+zero_shot,episode_role_tone (all),male,True,5,282,5
+zero_shot,mirroring_guest,female,False,19,19,0
+zero_shot,mirroring_guest,female,True,4,106,4
+zero_shot,mirroring_guest,male,False,7,7,0
+zero_shot,mirroring_guest,male,True,5,282,5
+zero_shot,valence_drop,female,False,19,19,0
+zero_shot,valence_drop,female,True,4,106,4
+zero_shot,valence_drop,male,False,7,7,0
+zero_shot,valence_drop,male,True,5,282,5
+zero_shot,arousal_step,female,False,19,19,0
+zero_shot,arousal_step,female,True,4,106,4
+zero_shot,arousal_step,male,False,7,7,0
+zero_shot,arousal_step,male,True,5,282,5
+zero_shot,recovery,female,False,19,19,0
+zero_shot,recovery,female,True,4,106,4
+zero_shot,recovery,male,False,7,7,0
+zero_shot,recovery,male,True,5,282,5
+llm_first,episode_role_tone (all),female,False,19,19,0
+llm_first,episode_role_tone (all),female,True,4,106,4
+llm_first,episode_role_tone (all),male,False,7,7,0
+llm_first,episode_role_tone (all),male,True,5,282,5
+llm_first,mirroring_guest,female,False,19,19,0
+llm_first,mirroring_guest,female,True,4,106,4
+llm_first,mirroring_guest,male,False,7,7,0
+llm_first,mirroring_guest,male,True,5,282,5
+llm_first,valence_drop,female,False,19,19,0
+llm_first,valence_drop,female,True,4,106,4
+llm_first,valence_drop,male,False,7,7,0
+llm_first,valence_drop,male,True,5,282,5
+llm_first,arousal_step,female,False,19,19,0
+llm_first,arousal_step,female,True,4,106,4
+llm_first,arousal_step,male,False,7,7,0
+llm_first,arousal_step,male,True,5,282,5
+llm_first,recovery,female,False,19,19,0
+llm_first,recovery,female,True,4,105,4
+llm_first,recovery,male,False,7,7,0
+llm_first,recovery,male,True,5,280,5
+llm2_final,episode_role_tone (all),female,False,19,19,0
+llm2_final,episode_role_tone (all),female,True,4,106,4
+llm2_final,episode_role_tone (all),male,False,7,7,0
+llm2_final,episode_role_tone (all),male,True,5,282,5
+llm2_final,mirroring_guest,female,False,19,19,0
+llm2_final,mirroring_guest,female,True,4,106,4
+llm2_final,mirroring_guest,male,False,7,7,0
+llm2_final,mirroring_guest,male,True,5,282,5
+llm2_final,valence_drop,female,False,19,19,0
+llm2_final,valence_drop,female,True,4,106,4
+llm2_final,valence_drop,male,False,7,7,0
+llm2_final,valence_drop,male,True,5,282,5
+llm2_final,arousal_step,female,False,19,19,0
+llm2_final,arousal_step,female,True,4,106,4
+llm2_final,arousal_step,male,False,7,7,0
+llm2_final,arousal_step,male,True,5,282,5
+llm2_final,recovery,female,False,19,19,0
+llm2_final,recovery,female,True,4,105,4
+llm2_final,recovery,male,False,7,7,0
+llm2_final,recovery,male,True,5,281,5

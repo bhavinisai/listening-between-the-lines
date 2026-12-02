@@ -1,0 +1,103 @@
+{
+  "n_fits": 76,
+  "any_nonconverged": false,
+  "any_nonfinite_se": true,
+  "rank_deficient_fits": [
+    {
+      "scorer": "gold_tuned",
+      "test": "mirroring_guest",
+      "spec": "B",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "gold_tuned",
+      "test": "mirroring_guest",
+      "spec": "C",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "zero_shot",
+      "test": "mirroring_guest",
+      "spec": "B",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "zero_shot",
+      "test": "mirroring_guest",
+      "spec": "C",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "llm_first",
+      "test": "mirroring_guest",
+      "spec": "B",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "llm_first",
+      "test": "mirroring_guest",
+      "spec": "C",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "llm2_final",
+      "test": "mirroring_guest",
+      "spec": "B",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    },
+    {
+      "scorer": "llm2_final",
+      "test": "mirroring_guest",
+      "spec": "C",
+      "rank_deficiency": 1,
+      "aliased_cols": "C(host)[T.unknown_ep_298_whisperx_diarized.gender.host_guest]",
+      "term_identifiable": true
+    }
+  ],
+  "reported_terms_not_identifiable": [],
+  "fallback_fits": [
+    {
+      "scorer": "gold_tuned",
+      "test": "recovery_host",
+      "spec": "C",
+      "hosts_pooled": 25.0,
+      "fallback_reason": "Singular matrix"
+    },
+    {
+      "scorer": "gold_tuned",
+      "test": "recovery_resp_male",
+      "spec": "C",
+      "hosts_pooled": 25.0,
+      "fallback_reason": "Singular matrix"
+    },
+    {
+      "scorer": "llm2_final",
+      "test": "recovery_host",
+      "spec": "C",
+      "hosts_pooled": 18.0,
+      "fallback_reason": "Singular matrix"
+    },
+    {
+      "scorer": "llm2_final",
+      "test": "recovery_resp_male",
+      "spec": "C",
+      "hosts_pooled": 18.0,
+      "fallback_reason": "Singular matrix"
+    }
+  ],
+  "max_cond_scaled": 13.377318309552608
+}

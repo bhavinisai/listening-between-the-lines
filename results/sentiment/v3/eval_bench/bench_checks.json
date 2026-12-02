@@ -1,0 +1,46 @@
+{
+ "n_manifest": 1206,
+ "n_resolved": 1206,
+ "ids_equal": true,
+ "unique": true,
+ "complete": 1206,
+ "unresolved_valence": 0,
+ "unresolved_arousal": 0,
+ "annotated_text_equals_manifest": true,
+ "episode_overlap_train_T5k": 0,
+ "exact_text_overlap_train_T5k": 0,
+ "host_overlap_rows_train_T5k": 1156,
+ "episode_overlap_dev": 0,
+ "exact_text_overlap_dev": 1,
+ "host_overlap_rows_dev": 1023,
+ "episode_overlap_retained_orig_train_val": 0,
+ "exact_text_overlap_retained_orig_train_val": 1,
+ "episode_overlap_scaling_train": 0,
+ "exact_text_overlap_scaling_train": 0,
+ "tfidf_cos_to_train_ge_0.9": 0,
+ "tfidf_cos_ge_0.8": 0,
+ "max_cos_train_dev_embedding_col_mean": NaN,
+ "dist_valence": {
+  "neutral": 905,
+  "positive": 216,
+  "negative": 85
+ },
+ "dist_arousal": {
+  "medium": 1152,
+  "high": 37,
+  "low": 17
+ },
+ "hosts": {
+  "Ranveer A": 400,
+  "Raj Shamani": 366,
+  "Karishma Mehta": 112,
+  "Pooja Dhingra": 83,
+  "Prakhar Gupta": 80,
+  "Faye Dsouza": 50,
+  "unknown_ep_125_whisperx_diarized.gender.host_guest": 43,
+  "Nikhil Kamath": 43,
+  "Samdish Bhatia": 22,
+  "unknown_ep_293_whisperx_diarized.gender.host_guest": 7
+ },
+ "episodes": 35
+}

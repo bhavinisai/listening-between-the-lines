@@ -1,0 +1,333 @@
+{
+ "seed": 20261128,
+ "chunk_size": 150,
+ "near_dup_threshold": 0.92,
+ "min_words": 3,
+ "partitions": {
+  "TRAIN": {
+   "episodes": 131,
+   "turns": 19264,
+   "eligible": 19234
+  },
+  "DEV": {
+   "episodes": 18,
+   "turns": 2358,
+   "eligible": 2358
+  },
+  "BENCH": {
+   "episodes": 35,
+   "turns": 5964,
+   "eligible": 5964
+  },
+  "gold_excluded": {
+   "episodes": 234,
+   "turns": 41900,
+   "eligible": 41900
+  }
+ },
+ "leakage": {
+  "train_exact_dup_eval": 4,
+  "train_near_dup_eval": 30,
+  "train_max_cos_eval": 1.000000238418579,
+  "episode_overlap_train_dev": 0,
+  "episode_overlap_train_bench": 0
+ },
+ "sets": {
+  "DEV": {
+   "n": 1000,
+   "chunks": 7,
+   "strata": {
+    "random": 297,
+    "relabel_old": 256,
+    "neg": 111,
+    "aro_low": 89,
+    "aro_high": 89,
+    "disagree": 84,
+    "pos": 74
+   },
+   "dyad": {
+    "MALE->MALE": 811,
+    "FEMALE->FEMALE": 71,
+    "MALE->FEMALE": 69,
+    "FEMALE->MALE": 49
+   },
+   "role": {
+    "GUEST": 520,
+    "HOST": 480
+   },
+   "gender": {
+    "male": 870,
+    "female": 130
+   },
+   "lang": {
+    "english": 951,
+    "code_mixed": 43,
+    "hindi_romanized": 6
+   },
+   "hosts": 6,
+   "episodes": 18,
+   "llm2_val": {
+    "neutral": 499,
+    "negative": 257,
+    "positive": 244
+   },
+   "llm2_aro": {
+    "medium": 832,
+    "high": 106,
+    "low": 62
+   }
+  },
+  "T2k": {
+   "n": 1900,
+   "chunks": 13,
+   "strata": {
+    "relabel_old": 1900
+   },
+   "dyad": {
+    "MALE->MALE": 1158,
+    "MALE->FEMALE": 505,
+    "FEMALE->FEMALE": 132,
+    "FEMALE->MALE": 105
+   },
+   "role": {
+    "HOST": 971,
+    "GUEST": 929
+   },
+   "gender": {
+    "male": 1468,
+    "female": 432
+   },
+   "lang": {
+    "english": 1861,
+    "code_mixed": 34,
+    "hindi_romanized": 5
+   },
+   "hosts": 16,
+   "episodes": 120,
+   "llm2_val": {
+    "neutral": 986,
+    "negative": 488,
+    "positive": 426
+   },
+   "llm2_aro": {
+    "medium": 1603,
+    "low": 150,
+    "high": 147
+   }
+  },
+  "BENCH": {
+   "n": 1206,
+   "chunks": 9,
+   "strata": {
+    "relabel_old": 806,
+    "random": 200,
+    "neg": 60,
+    "aro_high": 50,
+    "aro_low": 50,
+    "pos": 40
+   },
+   "dyad": {
+    "MALE->MALE": 500,
+    "MALE->FEMALE": 418,
+    "FEMALE->MALE": 212,
+    "FEMALE->FEMALE": 76
+   },
+   "role": {
+    "HOST": 644,
+    "GUEST": 562
+   },
+   "gender": {
+    "male": 786,
+    "female": 420
+   },
+   "lang": {
+    "english": 1174,
+    "code_mixed": 31,
+    "hindi_romanized": 1
+   },
+   "hosts": 10,
+   "episodes": 35,
+   "llm2_val": {
+    "neutral": 648,
+    "positive": 312,
+    "negative": 246
+   },
+   "llm2_aro": {
+    "medium": 1068,
+    "high": 73,
+    "low": 65
+   }
+  },
+  "T5k": {
+   "n": 2182,
+   "chunks": 15,
+   "strata": {
+    "neg": 417,
+    "random": 287,
+    "female_host": 286,
+    "aro_high": 284,
+    "aro_low": 284,
+    "disagree": 246,
+    "male_female": 189,
+    "pos": 189
+   },
+   "dyad": {
+    "MALE->MALE": 1530,
+    "MALE->FEMALE": 366,
+    "FEMALE->FEMALE": 152,
+    "FEMALE->MALE": 134
+   },
+   "role": {
+    "GUEST": 1217,
+    "HOST": 965
+   },
+   "gender": {
+    "male": 1756,
+    "female": 426
+   },
+   "lang": {
+    "english": 2122,
+    "code_mixed": 57,
+    "hindi_romanized": 3
+   },
+   "hosts": 16,
+   "episodes": 126,
+   "llm2_val": {
+    "neutral": 988,
+    "negative": 630,
+    "positive": 564
+   },
+   "llm2_aro": {
+    "medium": 1882,
+    "low": 152,
+    "high": 148
+   }
+  },
+  "T10k": {
+   "n": 5000,
+   "chunks": 34,
+   "strata": {
+    "relabel_old": 2161,
+    "random": 1309,
+    "neg": 567,
+    "aro_low": 340,
+    "aro_high": 340,
+    "disagree": 283
+   },
+   "dyad": {
+    "MALE->MALE": 4203,
+    "MALE->FEMALE": 795,
+    "MALE->UNKNOWN": 2
+   },
+   "role": {
+    "GUEST": 2581,
+    "HOST": 2419
+   },
+   "gender": {
+    "male": 4592,
+    "female": 408
+   },
+   "lang": {
+    "english": 4889,
+    "code_mixed": 102,
+    "hindi_romanized": 9
+   },
+   "hosts": 10,
+   "episodes": 120,
+   "llm2_val": {
+    "neutral": 2987,
+    "negative": 1131,
+    "positive": 882
+   },
+   "llm2_aro": {
+    "medium": 4490,
+    "low": 262,
+    "high": 248
+   }
+  },
+  "T14k": {
+   "n": 4000,
+   "chunks": 27,
+   "strata": {
+    "random": 4000
+   },
+   "dyad": {
+    "MALE->MALE": 3710,
+    "MALE->FEMALE": 290
+   },
+   "role": {
+    "GUEST": 2089,
+    "HOST": 1911
+   },
+   "gender": {
+    "male": 3843,
+    "female": 157
+   },
+   "lang": {
+    "english": 3873,
+    "code_mixed": 117,
+    "hindi_romanized": 9,
+    "devanagari": 1
+   },
+   "hosts": 10,
+   "episodes": 118,
+   "llm2_val": {
+    "neutral": 3263,
+    "positive": 471,
+    "negative": 266
+   },
+   "llm2_aro": {
+    "medium": 3912,
+    "low": 47,
+    "high": 41
+   }
+  },
+  "Tmax": {
+   "n": 5234,
+   "chunks": 35,
+   "strata": {
+    "remaining": 5234
+   },
+   "dyad": {
+    "MALE->MALE": 4839,
+    "MALE->FEMALE": 395
+   },
+   "role": {
+    "GUEST": 2666,
+    "HOST": 2568
+   },
+   "gender": {
+    "male": 5031,
+    "female": 203
+   },
+   "lang": {
+    "english": 5093,
+    "code_mixed": 126,
+    "hindi_romanized": 14,
+    "devanagari": 1
+   },
+   "hosts": 10,
+   "episodes": 118,
+   "llm2_val": {
+    "neutral": 4251,
+    "positive": 630,
+    "negative": 353
+   },
+   "llm2_aro": {
+    "medium": 5135,
+    "low": 55,
+    "high": 44
+   }
+  }
+ },
+ "train_pool_dyad": {
+  "MALE->MALE": 16201,
+  "MALE->FEMALE": 2408,
+  "FEMALE->FEMALE": 342,
+  "FEMALE->MALE": 281,
+  "MALE->UNKNOWN": 2
+ },
+ "train_pool_hosts": 17,
+ "pilot_rows_in_train": 918,
+ "manifest_sha256": "19d0a0acb5ec8869f9973db0d2f57f13e9b45c337d677f2d6d881fe8fd506b68"
+}

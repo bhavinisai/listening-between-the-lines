@@ -1,0 +1,28 @@
+{
+  "gold_tuned_unmapped_host_rows": 0,
+  "gold_tuned_n_hosts": 35,
+  "zero_shot_unmapped_host_rows": 0,
+  "zero_shot_n_hosts": 35,
+  "llm_first_unmapped_host_rows": 0,
+  "llm_first_n_hosts": 35,
+  "llm2_final_unmapped_host_rows": 0,
+  "llm2_final_n_hosts": 35,
+  "llm2_pairs_vcur_equals_turn_scores_llm2": true,
+  "llm2_valence_is_ppos_minus_pneg": true,
+  "gold_turns_found_in_turn_scores_llm2": 400,
+  "llm2_valence_S0_vs_turn_scores_llm2_max_abs_diff": 0.041550516697845485,
+  "host_fe_fallbacks": [
+    {
+      "fit": "gold_tuned/recovery/C",
+      "error": "Singular matrix",
+      "hosts_pooled": 25,
+      "min_rows": 30
+    },
+    {
+      "fit": "llm2_final/recovery/C",
+      "error": "Singular matrix",
+      "hosts_pooled": 18,
+      "min_rows": 30
+    }
+  ]
+}

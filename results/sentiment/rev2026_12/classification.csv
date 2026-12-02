@@ -1,0 +1,12 @@
+family,test,retained_est,p_wild,p_holm,same_sign,n_scorers_p05,loho_n,loho_min,loho_max,loho_sign_stable,classification
+primary_valence,guest_tone_guest_female,0.0764929462145789,0.0184,0.092,True,3,8,0.0629197132698793,0.0890764986150949,True,tentative
+primary_valence,guest_tone_host_female,0.0721377570994809,0.5777,1.0,True,0,35,-0.015191375177001,0.1256083041355596,False,unsupported
+primary_valence,mirror_guest_by_host_gender,-0.0875809875778727,0.1474,0.44220000000000004,True,0,34,-0.1031630798908758,-0.0669288376673997,True,unsupported
+primary_valence,valence_drop_prev_male,0.0016012385404128,0.7196,1.0,True,0,21,-0.0009896731808539,0.0053475982207191,False,unsupported
+primary_valence,recovery_host,0.1660779293974691,0.0004,0.0024000000000000002,False,3,33,0.1565528356696826,0.1739477194866783,True,scorer_dependent
+primary_valence,recovery_resp_male,-0.0425270553403654,0.0635,0.254,True,0,21,-0.0495281526563316,-0.0299374226336346,True,unsupported
+secondary_valence,mirror_slope_guest,0.2802298244156615,0.0004,0.002,True,4,35,0.2711077117662042,0.2874242025141019,True,supported
+secondary_valence,mirror_slope_host,0.1518265598371344,0.001,0.004,True,4,35,0.1425062481746952,0.1580690747213246,True,supported
+secondary_valence,mirror_host_by_guest_gender,0.0107229412279347,0.5234,0.5234,True,0,35,-0.0009890875397676,0.0189775232772231,False,unsupported
+secondary_valence,valence_drop_role_host,-0.0443020505993029,0.003,0.009000000000000001,False,3,35,-0.0509245283205872,-0.0363512079841798,True,scorer_dependent
+secondary_valence,valence_drop_resp_male,0.0329890066987353,0.0775,0.155,True,0,21,0.0264949405061755,0.0405452657346625,True,unsupported

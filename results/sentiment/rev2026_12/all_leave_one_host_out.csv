@@ -1,0 +1,1250 @@
+scorer,test,spec,left_out,est,p_wild
+retained,guest_tone_guest_female,host FE (primary),Faye Dsouza,0.0629197132698793,0.0419
+retained,guest_tone_guest_female,host FE (primary),Karishma Mehta,0.0890764986150949,0.0401
+retained,guest_tone_guest_female,host FE (primary),Pooja Dhingra,0.0781548722069556,0.0214
+retained,guest_tone_guest_female,host FE (primary),Prakhar Gupta,0.074386599889318,0.0375
+retained,guest_tone_guest_female,host FE (primary),Raj Shamani,0.0884862479284675,0.0206
+retained,guest_tone_guest_female,host FE (primary),Ranveer A,0.0666649412357247,0.0407
+retained,guest_tone_guest_female,host FE (primary),Samdish Bhatia,0.0781304556935839,0.0226
+retained,guest_tone_guest_female,host FE (primary),Soha Ali Khan,0.0769419513298687,0.0183
+retained,guest_tone_host_female,between hosts (primary),Faye Dsouza,0.1256083041355596,0.3462
+retained,guest_tone_host_female,between hosts (primary),Karishma Mehta,-0.015191375177001,0.8566
+retained,guest_tone_host_female,between hosts (primary),Nikhil Kamath,0.0748334880199845,0.5751
+retained,guest_tone_host_female,between hosts (primary),Pooja Dhingra,0.0684914921317694,0.6625
+retained,guest_tone_host_female,between hosts (primary),Prakhar Gupta,0.0701857615603576,0.6028
+retained,guest_tone_host_female,between hosts (primary),Raj Shamani,0.0034650840417667,0.961
+retained,guest_tone_host_female,between hosts (primary),Ranveer A,0.1151970212369201,0.3889
+retained,guest_tone_host_female,between hosts (primary),Samdish Bhatia,0.0785264878654697,0.5576
+retained,guest_tone_host_female,between hosts (primary),Soha Ali Khan,0.074305634588984,0.584
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0736597845469064,0.5826
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0716922985758278,0.5975
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0734086232992801,0.5862
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0723531117945387,0.5886
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0710010511600147,0.5958
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0733248140624968,0.5864
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0739796384126907,0.5832
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0717819756691476,0.5948
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0722688830710844,0.592
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.0737125885866064,0.5803
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0749972156045044,0.5758
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0735178381723392,0.5801
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0715296670420043,0.5946
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0719396521795334,0.5907
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0710177178880332,0.5907
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0721895193431204,0.5852
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0721438765408929,0.5857
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0720202714809197,0.5859
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.072710465902849,0.5832
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0759621631432706,0.5682
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0736811716179443,0.5781
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0718895629337185,0.5915
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0659893757613783,0.6259
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.0705161405648207,0.5971
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0719127430097025,0.5884
+retained,guest_tone_host_female,between hosts (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0733602634180976,0.5792
+retained,mirror_slope_guest,host FE,Faye Dsouza,0.2745479628647744,0.0001
+retained,mirror_slope_guest,host FE,Karishma Mehta,0.2711077117662042,0.0001
+retained,mirror_slope_guest,host FE,Nikhil Kamath,0.2827526523858759,0.0004
+retained,mirror_slope_guest,host FE,Pooja Dhingra,0.2815287729665311,0.0002
+retained,mirror_slope_guest,host FE,Prakhar Gupta,0.2874242025141019,0.0002
+retained,mirror_slope_guest,host FE,Raj Shamani,0.2770297889413936,0.0005
+retained,mirror_slope_guest,host FE,Ranveer A,0.2833782377523554,0.0006
+retained,mirror_slope_guest,host FE,Samdish Bhatia,0.2848912870453466,0.0005
+retained,mirror_slope_guest,host FE,Soha Ali Khan,0.2802327109660052,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.2807426639598316,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.2808174361414791,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.2803204144002727,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.2799977391474498,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.2801035295380412,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.2796454179392534,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.2799654366691182,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.2809845482806362,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.2798983274659635,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.2802204503139519,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.2799186670309504,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.2795919923405925,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.2803529396048119,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.279971737428543,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.279971837327076,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.2805969177962396,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.2803054035885222,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.2802960983395381,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.2801740097399999,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.2802087511537544,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.2797693150399403,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.2798311278698437,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.2804603100003738,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.280237849007147,0.0002
+retained,mirror_slope_guest,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.2798776053532885,0.0003
+retained,mirror_slope_guest,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.2808287012117095,0.0002
+retained,mirror_guest_by_host_gender,host FE (primary),Faye Dsouza,-0.0744513315183087,0.3699
+retained,mirror_guest_by_host_gender,host FE (primary),Karishma Mehta,-0.0669288376673997,0.3931
+retained,mirror_guest_by_host_gender,host FE (primary),Nikhil Kamath,-0.0854425705253159,0.145
+retained,mirror_guest_by_host_gender,host FE (primary),Pooja Dhingra,-0.0992147359137065,0.0554
+retained,mirror_guest_by_host_gender,host FE (primary),Prakhar Gupta,-0.0796077786800315,0.1667
+retained,mirror_guest_by_host_gender,host FE (primary),Raj Shamani,-0.1031630798908758,0.0606
+retained,mirror_guest_by_host_gender,host FE (primary),Ranveer A,-0.0892263507201521,0.1294
+retained,mirror_guest_by_host_gender,host FE (primary),Samdish Bhatia,-0.0854786928495814,0.1432
+retained,mirror_guest_by_host_gender,host FE (primary),Soha Ali Khan,-0.0887213248399143,0.1437
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0901916014147011,0.1217
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0919953866520275,0.1133
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0882665543672538,0.1407
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0877253445790811,0.1464
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0853761479061724,0.1862
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0868964156026708,0.166
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0931159777475762,0.1042
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0867613825331814,0.1766
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.0882831986213357,0.1563
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0864131321324722,0.1721
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0849268473276819,0.1959
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0890238587235335,0.1428
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0869170118801958,0.1697
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0878645272888593,0.1491
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0872419943733717,0.1487
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,-0.0875159462416082,0.1487
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,-0.0875259129043568,0.1488
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0876528602443478,0.1485
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0880489207995101,0.1506
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0858435016674281,0.1813
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0857294219156874,0.1755
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0892864013988666,0.1369
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.0877678811708147,0.1511
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0865691410227661,0.1749
+retained,mirror_guest_by_host_gender,host FE (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0911732130664334,0.1206
+retained,mirror_slope_host,host FE,Faye Dsouza,0.1519798503335849,0.0007
+retained,mirror_slope_host,host FE,Karishma Mehta,0.1488121670815652,0.0013
+retained,mirror_slope_host,host FE,Nikhil Kamath,0.1544883865559428,0.0006
+retained,mirror_slope_host,host FE,Pooja Dhingra,0.1518785684856053,0.0004
+retained,mirror_slope_host,host FE,Prakhar Gupta,0.1474199026206289,0.0016
+retained,mirror_slope_host,host FE,Raj Shamani,0.1425062481746952,0.0007
+retained,mirror_slope_host,host FE,Ranveer A,0.1580690747213246,0.0006
+retained,mirror_slope_host,host FE,Samdish Bhatia,0.1576320736734383,0.0014
+retained,mirror_slope_host,host FE,Soha Ali Khan,0.1516123661072706,0.0004
+retained,mirror_slope_host,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.1517278243771386,0.0004
+retained,mirror_slope_host,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.1515538333930199,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.1520633526799079,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.1521623712737019,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.1515539645868456,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.1512383193411819,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.1521370314463274,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.1519194628981261,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.1519962151244895,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.1514419831932445,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.1522352592374614,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.1522384587836595,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.1520296183666604,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.1520991020481475,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.1517725657264249,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.152183632517456,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.1517676434646903,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.1515795676099553,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.1517930881851333,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.1519448576847433,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.1517384697086298,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.1520048143976098,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.1520371973330401,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.1519198226548403,0.0003
+retained,mirror_slope_host,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.1513166476088507,0.0005
+retained,mirror_slope_host,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.1519729615516655,0.0004
+retained,mirror_host_by_guest_gender,host FE,Faye Dsouza,0.0094735795626775,0.587
+retained,mirror_host_by_guest_gender,host FE,Karishma Mehta,0.0189775232772231,0.2083
+retained,mirror_host_by_guest_gender,host FE,Nikhil Kamath,0.0145143351932021,0.3706
+retained,mirror_host_by_guest_gender,host FE,Pooja Dhingra,0.0100085044838474,0.553
+retained,mirror_host_by_guest_gender,host FE,Prakhar Gupta,0.0041267619672723,0.8103
+retained,mirror_host_by_guest_gender,host FE,Raj Shamani,0.0077525831846589,0.724
+retained,mirror_host_by_guest_gender,host FE,Ranveer A,-0.0009890875397676,0.9502
+retained,mirror_host_by_guest_gender,host FE,Samdish Bhatia,0.0159814501665213,0.3575
+retained,mirror_host_by_guest_gender,host FE,Soha Ali Khan,0.010045282397844,0.5519
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.0109316721410743,0.5103
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.0101802088060601,0.5429
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.0112828886014834,0.4927
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.0111854971021504,0.5002
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.0103482878879725,0.5315
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.0094681659789563,0.5751
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.011495697975254,0.4819
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.0110367410453874,0.5015
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.0111725968953631,0.4957
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.0115691867788678,0.4809
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.0116798830727244,0.4727
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.0097990795206408,0.5556
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.0112637820482518,0.4912
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.0101092691614555,0.5425
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.0106495927775954,0.519
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.0112150814896671,0.4994
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.0106420179397726,0.5218
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.0103833954637321,0.5316
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.0106770869409294,0.5208
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.0110252908763059,0.5029
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.0109102542055481,0.5102
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.011176981769208,0.4972
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.0112072532114637,0.4958
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.0105121337738647,0.5275
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.0118473392273161,0.4726
+retained,mirror_host_by_guest_gender,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.0103804337917943,0.5319
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Faye Dsouza,0.0005480840496935,0.9262
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Karishma Mehta,-0.0006247519870382,0.9056
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0010737604112264,0.814
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0030259808947782,0.5211
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Prakhar Gupta,-0.0009896731808539,0.7499
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Raj Shamani,0.0013558391001857,0.8574
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Ranveer A,0.0053475982207191,0.2509
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Samdish Bhatia,0.001941898677781,0.6672
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0021170661166482,0.6334
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0016666589887509,0.7059
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0020058517949033,0.6528
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0017908227154868,0.6873
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0014800264423599,0.737
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0015888850019082,0.7206
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0011537661432616,0.7931
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.001443084502885,0.7479
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.001226606429354,0.7865
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0018516075365447,0.6704
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0018802054340806,0.6801
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0016603986427333,0.7195
+retained,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0013428399361825,0.7675
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Faye Dsouza,0.0348445276745513,0.1184
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Karishma Mehta,0.0405452657346625,0.0204
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0330162056597512,0.0867
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0337215286432946,0.0671
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0290558721067884,0.1331
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Raj Shamani,0.0325964876719909,0.1238
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Ranveer A,0.0264949405061755,0.1724
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0325808015648919,0.1389
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0332304493827086,0.0722
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0329297447197937,0.0801
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0325728563959745,0.082
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.032874893910102,0.0797
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0331011578725506,0.0794
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0330019633010017,0.0798
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0334680166794763,0.0775
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0331392560820442,0.0785
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0333147672781522,0.0783
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0327191415903053,0.0732
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.032705057529127,0.0824
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0329373805849341,0.0802
+retained,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0332623937122886,0.0772
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Faye Dsouza,-0.0466876493086687,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Karishma Mehta,-0.0509245283205872,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Nikhil Kamath,-0.0452084094190809,0.0036
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Pooja Dhingra,-0.0437608124021524,0.0033
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Prakhar Gupta,-0.0420456392556378,0.0053
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Raj Shamani,-0.0363512079841798,0.0078
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Ranveer A,-0.0458543479079285,0.0048
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Samdish Bhatia,-0.0444537331082093,0.005
+retained,valence_drop_role_host,host FE + spline v_prev (primary),Soha Ali Khan,-0.0437910404244916,0.0037
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0441719749256555,0.0034
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0442328960121861,0.0032
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0439438228077612,0.0032
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,-0.0443035267350141,0.0032
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0437186272938706,0.0041
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0442216597053999,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0444615662230582,0.0025
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0443397365223501,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0447912424294555,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.0443956196833325,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0444492105334168,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0443222351077597,0.0026
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.044622425170458,0.0025
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0445053407739513,0.0025
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0431841777985542,0.0035
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0440699332789245,0.0027
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,-0.0444339223450563,0.0024
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,-0.0442036240571335,0.0025
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0444951756164892,0.0021
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0440452081347264,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0442962161858153,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0442755469362652,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0445470420134539,0.0023
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.0444910330806923,0.0022
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0445051396112386,0.0022
+retained,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0445194598052465,0.0022
+retained,recovery_host,"cross-speaker, host FE (primary)",Faye Dsouza,0.164526494987887,0.0009
+retained,recovery_host,"cross-speaker, host FE (primary)",Karishma Mehta,0.163618110138832,0.0011
+retained,recovery_host,"cross-speaker, host FE (primary)",Nikhil Kamath,0.1662444955395546,0.0015
+retained,recovery_host,"cross-speaker, host FE (primary)",Pooja Dhingra,0.1676921467204309,0.001
+retained,recovery_host,"cross-speaker, host FE (primary)",Prakhar Gupta,0.17115876879219,0.0025
+retained,recovery_host,"cross-speaker, host FE (primary)",Raj Shamani,0.1739477194866783,0.0029
+retained,recovery_host,"cross-speaker, host FE (primary)",Ranveer A,0.1565528356696826,0.0001
+retained,recovery_host,"cross-speaker, host FE (primary)",Samdish Bhatia,0.1663438185026065,0.001
+retained,recovery_host,"cross-speaker, host FE (primary)",Soha Ali Khan,0.1658007062130758,0.0008
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_011_whisperx_diarized.gender.host_guest,0.1663549035703366,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,0.1671288662110853,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_045_whisperx_diarized.gender.host_guest,0.1660340506016406,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,0.1656434972644331,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,0.1669982569981887,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,0.165663143177773,0.0009
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,0.1678134944534501,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,0.1662277704781445,0.0009
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_124_whisperx_diarized.gender.host_guest,0.1671845651506759,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,0.1653300061281762,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_129_whisperx_diarized.gender.host_guest,0.1652274877634423,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,0.1664138796911829,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_148_whisperx_diarized.gender.host_guest,0.1662779842484988,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,0.1634607028901578,0.0009
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_291_whisperx_diarized.gender.host_guest,0.1660768778450015,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_293_whisperx_diarized.gender.host_guest,0.1661964560881376,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_295_whisperx_diarized.gender.host_guest,0.1664626774247088,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_298_whisperx_diarized.gender.host_guest,0.1661411225859272,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,0.1650689474495958,0.0008
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_323_whisperx_diarized.gender.host_guest,0.1653080583300152,0.0007
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,0.1662267065367277,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_327_whisperx_diarized.gender.host_guest,0.1661305870484491,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_329_whisperx_diarized.gender.host_guest,0.1659025539170167,0.0006
+retained,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,0.1667841177011163,0.0006
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Faye Dsouza,-0.042696314244114,0.0921
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Karishma Mehta,-0.0495281526563316,0.0323
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Nikhil Kamath,-0.0425770633670559,0.0618
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Pooja Dhingra,-0.0450327364807543,0.053
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Prakhar Gupta,-0.0299374226336346,0.2011
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Raj Shamani,-0.0462293304820101,0.2254
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Ranveer A,-0.0423498292163287,0.1376
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Samdish Bhatia,-0.040244573897867,0.106
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",Soha Ali Khan,-0.0416029748792348,0.072
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0441648822740665,0.0594
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0423966261100737,0.0658
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0439613350351569,0.0598
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0418806339441979,0.0689
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,-0.045231837547097,0.0554
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0427605743821649,0.0651
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0413614582664977,0.0714
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0430506153035292,0.0639
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0417412874081979,0.0664
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0409546127458901,0.0752
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0427589162882754,0.0651
+retained,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0427390737199451,0.0667
+llm_first,guest_tone_guest_female,host FE (primary),Faye Dsouza,0.0780553523960523,0.0488
+llm_first,guest_tone_guest_female,host FE (primary),Karishma Mehta,0.0950255178258756,0.0457
+llm_first,guest_tone_guest_female,host FE (primary),Pooja Dhingra,0.0887278598250801,0.0234
+llm_first,guest_tone_guest_female,host FE (primary),Prakhar Gupta,0.0818916226972605,0.0447
+llm_first,guest_tone_guest_female,host FE (primary),Raj Shamani,0.0982458348126097,0.0296
+llm_first,guest_tone_guest_female,host FE (primary),Ranveer A,0.074076221861929,0.0404
+llm_first,guest_tone_guest_female,host FE (primary),Samdish Bhatia,0.0890517233944954,0.0245
+llm_first,guest_tone_guest_female,host FE (primary),Soha Ali Khan,0.0868095501087558,0.0216
+llm_first,guest_tone_host_female,between hosts (primary),Faye Dsouza,0.1350697099420685,0.3411
+llm_first,guest_tone_host_female,between hosts (primary),Karishma Mehta,-0.0021806279280385,0.9816
+llm_first,guest_tone_host_female,between hosts (primary),Nikhil Kamath,0.0855923866396769,0.5263
+llm_first,guest_tone_host_female,between hosts (primary),Pooja Dhingra,0.0742027624285891,0.63
+llm_first,guest_tone_host_female,between hosts (primary),Prakhar Gupta,0.0797616373695076,0.5608
+llm_first,guest_tone_host_female,between hosts (primary),Raj Shamani,-0.0041937212937441,0.948
+llm_first,guest_tone_host_female,between hosts (primary),Ranveer A,0.1261593917240023,0.3878
+llm_first,guest_tone_host_female,between hosts (primary),Samdish Bhatia,0.0915725421386674,0.4958
+llm_first,guest_tone_host_female,between hosts (primary),Soha Ali Khan,0.0833037120391507,0.5342
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0824365276142902,0.5354
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0795763135843876,0.5554
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.082002768731038,0.5404
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0815214225948195,0.5401
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0804687189231872,0.5459
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0828674549280919,0.5372
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0834108385201885,0.5348
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0804329356025481,0.5496
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0827035017344323,0.5373
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.082678385425882,0.5352
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0847264618517391,0.5254
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0820584040910564,0.5378
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0805078004751926,0.5468
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0813139963833768,0.5412
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0803581281853262,0.5429
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0815179949235766,0.5372
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0812715621972972,0.5389
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0816464894568798,0.5362
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.0816930236826461,0.536
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0847458892268907,0.5242
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0828731917654273,0.5327
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0809628822089624,0.5437
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0767216232387265,0.5683
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.0802618359609873,0.5468
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0801531836127043,0.5472
+llm_first,guest_tone_host_female,between hosts (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0822142395623344,0.5334
+llm_first,mirror_slope_guest,host FE,Faye Dsouza,0.3188277592086425,0.0002
+llm_first,mirror_slope_guest,host FE,Karishma Mehta,0.3167330845295248,0.0003
+llm_first,mirror_slope_guest,host FE,Nikhil Kamath,0.3269418768691823,0.0002
+llm_first,mirror_slope_guest,host FE,Pooja Dhingra,0.323774674333911,0.0001
+llm_first,mirror_slope_guest,host FE,Prakhar Gupta,0.3276261356504095,0.0003
+llm_first,mirror_slope_guest,host FE,Raj Shamani,0.3154762924985793,0.0006
+llm_first,mirror_slope_guest,host FE,Ranveer A,0.321151697148315,0.0007
+llm_first,mirror_slope_guest,host FE,Samdish Bhatia,0.3356123379412009,0.0001
+llm_first,mirror_slope_guest,host FE,Soha Ali Khan,0.323694990437781,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.323430457245237,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.3240668927918771,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.3234522046112495,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.3235798127818245,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.3233911056960439,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.3227638086695799,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.3235768673004207,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.3238186031859419,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.323852849829681,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.3232891763917531,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.3232572139065393,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.3233634838989175,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.3238409861898752,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.3232292492660824,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.323337952460717,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.323799472375334,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.3235275650124991,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.323572338053603,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.3234794792923619,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.3235975476544394,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.32316295866681,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.3238231663456443,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.3235622791039111,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.3237132587589129,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.3234705815932254,0.0002
+llm_first,mirror_slope_guest,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.3234417897252171,0.0002
+llm_first,mirror_guest_by_host_gender,host FE (primary),Faye Dsouza,-0.0602689954762381,0.3072
+llm_first,mirror_guest_by_host_gender,host FE (primary),Karishma Mehta,-0.0614278793711826,0.3118
+llm_first,mirror_guest_by_host_gender,host FE (primary),Nikhil Kamath,-0.0701330458810825,0.1428
+llm_first,mirror_guest_by_host_gender,host FE (primary),Pooja Dhingra,-0.0790943997570918,0.1454
+llm_first,mirror_guest_by_host_gender,host FE (primary),Prakhar Gupta,-0.0667753731588641,0.163
+llm_first,mirror_guest_by_host_gender,host FE (primary),Raj Shamani,-0.0922680877068875,0.1031
+llm_first,mirror_guest_by_host_gender,host FE (primary),Ranveer A,-0.0856435568360485,0.1464
+llm_first,mirror_guest_by_host_gender,host FE (primary),Samdish Bhatia,-0.0619120476244745,0.1555
+llm_first,mirror_guest_by_host_gender,host FE (primary),Soha Ali Khan,-0.0753734628868402,0.1269
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0730403148410709,0.1529
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0776319571517859,0.1022
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0730955481963469,0.1487
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,-0.0732320688252442,0.143
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0734216832263579,0.1437
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0695943821935471,0.2006
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0740980110106964,0.1424
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0759209616248115,0.127
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0759806337191498,0.1247
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.0725516210082011,0.166
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0719423777173359,0.1659
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0726894173964629,0.1598
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0757977618479477,0.1261
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0721233319129555,0.1683
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0734773994124355,0.1458
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0730253041108024,0.1467
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,-0.0732381138636422,0.1463
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0733351771191757,0.1462
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0741173797058061,0.1411
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0716840523027781,0.1734
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0752625675736683,0.1255
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0737384820073114,0.1429
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.0743117268867637,0.1336
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0735940228120393,0.151
+llm_first,mirror_guest_by_host_gender,host FE (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0734299757209776,0.1525
+llm_first,mirror_slope_host,host FE,Faye Dsouza,0.1809842906431823,0.0003
+llm_first,mirror_slope_host,host FE,Karishma Mehta,0.1803333318238966,0.0003
+llm_first,mirror_slope_host,host FE,Nikhil Kamath,0.1838477645764293,0.0001
+llm_first,mirror_slope_host,host FE,Pooja Dhingra,0.1823051683326822,0.0001
+llm_first,mirror_slope_host,host FE,Prakhar Gupta,0.177903241962495,0.0004
+llm_first,mirror_slope_host,host FE,Raj Shamani,0.1758271738670385,0.0005
+llm_first,mirror_slope_host,host FE,Ranveer A,0.1824347670903795,0.0007
+llm_first,mirror_slope_host,host FE,Samdish Bhatia,0.1904744236739636,0.0001
+llm_first,mirror_slope_host,host FE,Soha Ali Khan,0.1819170025813145,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.1822485757392647,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.1819502946745922,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.1823968659512835,0.0001
+llm_first,mirror_slope_host,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.182250806464896,0.0001
+llm_first,mirror_slope_host,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.1820919985000111,0.0001
+llm_first,mirror_slope_host,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.181621464926087,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.1822296429067135,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.1819522319040409,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.1821625380019314,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.1819448910883941,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.1822923637497564,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.1823865728435588,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.1824002336523411,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.1825461484491883,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.1821303104335153,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.1822467176865301,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.1820267223021956,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.1820447198239394,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.1820677348068353,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.1820261313565252,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.1821180060957541,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.1824260458210298,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.1822837966609139,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.1821452336409954,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.181840307443631,0.0002
+llm_first,mirror_slope_host,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.1817729766390147,0.0002
+llm_first,mirror_host_by_guest_gender,host FE,Faye Dsouza,0.0007841815785016,0.955
+llm_first,mirror_host_by_guest_gender,host FE,Karishma Mehta,0.0082717091424241,0.467
+llm_first,mirror_host_by_guest_gender,host FE,Nikhil Kamath,0.0036175600373825,0.8026
+llm_first,mirror_host_by_guest_gender,host FE,Pooja Dhingra,0.001604334304033,0.905
+llm_first,mirror_host_by_guest_gender,host FE,Prakhar Gupta,-0.0059197085908526,0.6713
+llm_first,mirror_host_by_guest_gender,host FE,Raj Shamani,-0.0033805570517552,0.8618
+llm_first,mirror_host_by_guest_gender,host FE,Ranveer A,-0.0041324837808446,0.7911
+llm_first,mirror_host_by_guest_gender,host FE,Samdish Bhatia,0.0078330031795964,0.5334
+llm_first,mirror_host_by_guest_gender,host FE,Soha Ali Khan,0.0005180790788409,0.9716
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.0007977609425632,0.9556
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.0009033064153842,0.95
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.0018444738237503,0.8919
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.0013944217821402,0.9168
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.0011603373962957,0.9309
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.0001880597498705,0.9882
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.0015033571266138,0.9112
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.0009125997029967,0.9443
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.0013586619502385,0.9182
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.0014613330672386,0.9116
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.0016133687797345,0.9037
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.0005074055995145,0.9706
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.0018835478290051,0.8824
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.0001685710816531,0.988
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.001212550538814,0.9296
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.0013848134634711,0.9203
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.0010733800528552,0.9376
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.0010980211748299,0.9367
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.0011308228842304,0.9347
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.0010439489317266,0.94
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.0010883596181237,0.9376
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.0019259003832706,0.884
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.0015919415206116,0.9044
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.0010334290916824,0.9376
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.0016710330815988,0.8993
+llm_first,mirror_host_by_guest_gender,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.0018160553539235,0.8906
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Faye Dsouza,0.0024736432065348,0.6941
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Karishma Mehta,0.0008809488128706,0.8827
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0023029529633114,0.6374
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0041226789485539,0.4174
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0002866840545153,0.9066
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Raj Shamani,0.0049675079218503,0.3894
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Ranveer A,0.0063867458491054,0.2421
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0036942947768003,0.4593
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0039836063503868,0.4113
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0035637331934668,0.4556
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.003545168623709,0.4548
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0035535208920638,0.4549
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0031971921090817,0.4978
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0029736218519629,0.5287
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0031384077744455,0.5078
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0033323541373728,0.4807
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0028843887695415,0.5428
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0034789321534274,0.4479
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0032030253563275,0.5034
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.003058605648248,0.5195
+llm_first,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0031739367494959,0.5034
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Faye Dsouza,0.0325305893659684,0.0932
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Karishma Mehta,0.035015626003201,0.0804
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Nikhil Kamath,0.02908615505065,0.1091
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0294655287021267,0.0943
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0245810127025539,0.2006
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Raj Shamani,0.0354010722971578,0.1127
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Ranveer A,0.016642470307789,0.2122
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0270888118333269,0.199
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0297021248765664,0.0852
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0285346653482683,0.1032
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.028551429863732,0.1014
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0286418706400798,0.101
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0288818677912233,0.099
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0291442827568113,0.0966
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0289917844338618,0.0974
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0287700272660185,0.0994
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0291840366748202,0.0967
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0286013217021773,0.0958
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0289361291814075,0.0983
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0290178754429803,0.098
+llm_first,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0289454806394069,0.098
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Faye Dsouza,-0.0467112235060588,0.0119
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Karishma Mehta,-0.0486361963560426,0.0109
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Nikhil Kamath,-0.0453272570510472,0.0124
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Pooja Dhingra,-0.0434117312908075,0.011
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Prakhar Gupta,-0.0429894696787348,0.0209
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Raj Shamani,-0.0279693298686355,0.0453
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Ranveer A,-0.0445098269222816,0.0168
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Samdish Bhatia,-0.0439002589979037,0.0199
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),Soha Ali Khan,-0.042833305917837,0.0139
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.043177364651734,0.012
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0428087266527402,0.0131
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0428561623354455,0.0126
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,-0.043180203832142,0.0121
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0426028146408901,0.014
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0429181546989059,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0431961222004469,0.0109
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0433989317159291,0.0109
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0432870993436269,0.0108
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.043266676758426,0.0108
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0430436172081384,0.0117
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0431289541767701,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0434548477622268,0.0109
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0432786723019564,0.011
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0421783925947913,0.0152
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0431240286104524,0.0111
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,-0.0428690664865835,0.0125
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,-0.0430661576148101,0.0112
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0430593586851538,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0431787485444638,0.0112
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0430152679722969,0.0117
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0432728784170296,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0432002812961703,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.0431772694955445,0.0114
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0432531778902061,0.0113
+llm_first,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0431560766109584,0.0115
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Faye Dsouza,0.2017875196034321,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Karishma Mehta,0.1936245806324336,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Nikhil Kamath,0.2023702716172831,0.0002
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Pooja Dhingra,0.197508950805521,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Prakhar Gupta,0.2038320637014589,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Raj Shamani,0.2011564511827951,0.001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Ranveer A,0.1922714464439261,0.0002
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Samdish Bhatia,0.1988232427945387,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",Soha Ali Khan,0.1987750253483796,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_011_whisperx_diarized.gender.host_guest,0.1981957802350794,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,0.1997762678669182,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,0.1985455288581732,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_045_whisperx_diarized.gender.host_guest,0.1990520972997446,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,0.1991156868656214,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,0.1992098325254195,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,0.1998094659008981,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,0.1992855981666363,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,0.1996061596201441,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_124_whisperx_diarized.gender.host_guest,0.1987321194803866,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,0.1976845959814688,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_129_whisperx_diarized.gender.host_guest,0.1987513190121684,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,0.1992519212861433,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_148_whisperx_diarized.gender.host_guest,0.1987473984326123,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,0.1970452313271611,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_291_whisperx_diarized.gender.host_guest,0.1988947921577047,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_293_whisperx_diarized.gender.host_guest,0.1991821941019231,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_295_whisperx_diarized.gender.host_guest,0.1992677773409829,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_298_whisperx_diarized.gender.host_guest,0.199319926975051,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,0.1991299213252065,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_323_whisperx_diarized.gender.host_guest,0.1983733333634929,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,0.1992135787461411,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,0.1988069638647278,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_327_whisperx_diarized.gender.host_guest,0.1991866273082871,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_329_whisperx_diarized.gender.host_guest,0.1993435563947806,0.0001
+llm_first,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,0.1999384499451285,0.0001
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Faye Dsouza,-0.0364286573504467,0.2462
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Karishma Mehta,-0.035293159864802,0.215
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Nikhil Kamath,-0.0309284907925468,0.3228
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Pooja Dhingra,-0.0295641436361119,0.3527
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Prakhar Gupta,-0.0070817128788241,0.7958
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Raj Shamani,-0.027395500928584,0.7861
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Ranveer A,-0.0342228250843087,0.4528
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Samdish Bhatia,-0.0351682481774838,0.2555
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",Soha Ali Khan,-0.0295236428368123,0.3497
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0310268506711093,0.3213
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0292337464844578,0.3533
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0302015923709419,0.3354
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0310752179799311,0.3198
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,-0.030311977828385,0.3335
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0307790143651932,0.3254
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0279794250282738,0.3854
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0302629128723184,0.3372
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0292164734492539,0.3558
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0300851671120987,0.3407
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0302070503632709,0.3355
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0296146397538388,0.3481
+llm_first,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0301466524116788,0.34
+gold_tuned,guest_tone_guest_female,host FE (primary),Faye Dsouza,0.0223871147808933,0.0641
+gold_tuned,guest_tone_guest_female,host FE (primary),Karishma Mehta,0.0319821441431333,0.0288
+gold_tuned,guest_tone_guest_female,host FE (primary),Pooja Dhingra,0.0263010144008399,0.0354
+gold_tuned,guest_tone_guest_female,host FE (primary),Prakhar Gupta,0.025821993969845,0.0647
+gold_tuned,guest_tone_guest_female,host FE (primary),Raj Shamani,0.0248781374338517,0.0676
+gold_tuned,guest_tone_guest_female,host FE (primary),Ranveer A,0.0205839741996539,0.0661
+gold_tuned,guest_tone_guest_female,host FE (primary),Samdish Bhatia,0.0255848606702456,0.064
+gold_tuned,guest_tone_guest_female,host FE (primary),Soha Ali Khan,0.0252751238662816,0.0408
+gold_tuned,guest_tone_host_female,between hosts (primary),Faye Dsouza,0.0634036260225376,0.3096
+gold_tuned,guest_tone_host_female,between hosts (primary),Karishma Mehta,0.0019389614771355,0.946
+gold_tuned,guest_tone_host_female,between hosts (primary),Nikhil Kamath,0.0439102025759515,0.4506
+gold_tuned,guest_tone_host_female,between hosts (primary),Pooja Dhingra,0.0431142862743178,0.5094
+gold_tuned,guest_tone_host_female,between hosts (primary),Prakhar Gupta,0.0385137766361606,0.5293
+gold_tuned,guest_tone_host_female,between hosts (primary),Raj Shamani,0.0092692155130636,0.8632
+gold_tuned,guest_tone_host_female,between hosts (primary),Ranveer A,0.0696479273141477,0.2187
+gold_tuned,guest_tone_host_female,between hosts (primary),Samdish Bhatia,0.0419568592327258,0.4867
+gold_tuned,guest_tone_host_female,between hosts (primary),Soha Ali Khan,0.0427810998761066,0.471
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0426816831553221,0.4671
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0420339342177977,0.4783
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0427721788548941,0.4681
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0420455926780063,0.474
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0415130931342644,0.48
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0422870982415669,0.4759
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0424927663449253,0.4727
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0424090571417449,0.4739
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0420814378088241,0.4796
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.0425448647269757,0.4696
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0424628430909728,0.4734
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0418851204409451,0.4794
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0418936530138474,0.4809
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0421395533252699,0.4761
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0413907195167541,0.4815
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0420156058975473,0.4748
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0419488476877451,0.4754
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0421676742205151,0.4727
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.0421853307781584,0.4721
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0437669583098037,0.4561
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0421041858829658,0.4748
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.041956373450552,0.4786
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0405008188870202,0.4982
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.0406101269714163,0.4982
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0421196900978551,0.4773
+gold_tuned,guest_tone_host_female,between hosts (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0426182934581455,0.47
+gold_tuned,mirror_slope_guest,host FE,Faye Dsouza,0.2109788909740323,0.0001
+gold_tuned,mirror_slope_guest,host FE,Karishma Mehta,0.2088650737622225,0.0001
+gold_tuned,mirror_slope_guest,host FE,Nikhil Kamath,0.2154513437146187,0.0001
+gold_tuned,mirror_slope_guest,host FE,Pooja Dhingra,0.2142655882269548,0.0001
+gold_tuned,mirror_slope_guest,host FE,Prakhar Gupta,0.2153440268210854,0.0001
+gold_tuned,mirror_slope_guest,host FE,Raj Shamani,0.2185829027283461,0.0001
+gold_tuned,mirror_slope_guest,host FE,Ranveer A,0.2095135500858184,0.0001
+gold_tuned,mirror_slope_guest,host FE,Samdish Bhatia,0.2172781912319113,0.0001
+gold_tuned,mirror_slope_guest,host FE,Soha Ali Khan,0.2129203529744688,0.0001
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.2138926904687049,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.2133973396029522,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.2137189109940215,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.2134543957599977,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.21337291738603,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.2130670701866821,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.2134747695127683,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.2139634729985438,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.2132060214356449,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.2134056819072528,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.2133593661099107,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.2133671027179592,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.2134177248774305,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.2132439106648903,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.21358544017628,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.2137776048240933,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.2136245168404131,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.2134530246256094,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.2133201196709253,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.2134686423336338,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.2134359577827103,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.2134781337822737,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.213558508732777,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.2135713628534945,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.2132499808669913,0.0002
+gold_tuned,mirror_slope_guest,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.2133415964236427,0.0002
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Faye Dsouza,-0.0508402890540435,0.227
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Karishma Mehta,-0.0448186873564443,0.2274
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Nikhil Kamath,-0.0512299617577616,0.0928
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Pooja Dhingra,-0.0608117217937178,0.0286
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Prakhar Gupta,-0.0516452715513626,0.1037
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Raj Shamani,-0.0509935258348862,0.1138
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Ranveer A,-0.0648567458834061,0.0313
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Samdish Bhatia,-0.0501781126305001,0.1054
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),Soha Ali Khan,-0.0505818528644413,0.1425
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0553465732008992,0.0765
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0532981510349841,0.1072
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0545723186481436,0.0857
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,-0.0531584075432879,0.0987
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0532503295219044,0.0986
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0510625574402683,0.1333
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0532098141516421,0.0996
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0568310875613241,0.0732
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0519886240892203,0.1234
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.0527444013514921,0.109
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0525053478569898,0.111
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0525035625084053,0.111
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0528310842390192,0.1074
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0519330471109892,0.1201
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0530362421425869,0.1009
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0528256120012606,0.1007
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0532973227604573,0.1003
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.053179439336323,0.1025
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0529352437823708,0.1052
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0532453001451219,0.103
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0536009040675404,0.0973
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.0535645154028085,0.0962
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0521582905136393,0.1209
+gold_tuned,mirror_guest_by_host_gender,host FE (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0525913791761897,0.1143
+gold_tuned,mirror_slope_host,host FE,Faye Dsouza,0.1739036243586861,0.0002
+gold_tuned,mirror_slope_host,host FE,Karishma Mehta,0.1712128727008416,0.0004
+gold_tuned,mirror_slope_host,host FE,Nikhil Kamath,0.1793904903828555,0.0001
+gold_tuned,mirror_slope_host,host FE,Pooja Dhingra,0.1747911076357063,0.0001
+gold_tuned,mirror_slope_host,host FE,Prakhar Gupta,0.172831351617213,0.0003
+gold_tuned,mirror_slope_host,host FE,Raj Shamani,0.1703833554213622,0.0003
+gold_tuned,mirror_slope_host,host FE,Ranveer A,0.172358965446062,0.0003
+gold_tuned,mirror_slope_host,host FE,Samdish Bhatia,0.1798108222896652,0.0001
+gold_tuned,mirror_slope_host,host FE,Soha Ali Khan,0.1738776349915128,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.1742408942711997,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.1741502589101194,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.1747510049095335,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.1744770977682171,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.1739518523713154,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.1736226003317268,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.1747901251406164,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.1744967521027178,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.1744023285729262,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.1744558778992621,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.1745687713338824,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.1742605718987477,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.174566535522485,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.1743791528718754,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.1741182745085512,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.1744553023618509,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.1742837615844228,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.1743500091751991,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.1744727492616904,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.1744700630001817,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.1745017393506761,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.1742850361608437,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.1743602681033949,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.1742339337677782,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.1738034362502432,0.0001
+gold_tuned,mirror_slope_host,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.1746619901330068,0.0001
+gold_tuned,mirror_host_by_guest_gender,host FE,Faye Dsouza,0.02401603830367,0.3028
+gold_tuned,mirror_host_by_guest_gender,host FE,Karishma Mehta,0.0330134489934576,0.1291
+gold_tuned,mirror_host_by_guest_gender,host FE,Nikhil Kamath,0.0320846658907368,0.1401
+gold_tuned,mirror_host_by_guest_gender,host FE,Pooja Dhingra,0.0239470403575688,0.2903
+gold_tuned,mirror_host_by_guest_gender,host FE,Prakhar Gupta,0.0145214195933796,0.5745
+gold_tuned,mirror_host_by_guest_gender,host FE,Raj Shamani,0.029323386134392,0.4216
+gold_tuned,mirror_host_by_guest_gender,host FE,Ranveer A,0.0119948972253243,0.5853
+gold_tuned,mirror_host_by_guest_gender,host FE,Samdish Bhatia,0.0252730512282572,0.3285
+gold_tuned,mirror_host_by_guest_gender,host FE,Soha Ali Khan,0.0237062750895876,0.2947
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.024666371683816,0.2745
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.024086628105193,0.2871
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.0251643894224828,0.2619
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.0245091315783111,0.2761
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.0237480651071559,0.289
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.022955318861262,0.3131
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.0252704785274923,0.2585
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.0247647496076446,0.2707
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.0245664937617101,0.2748
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.024174987041943,0.2816
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.0247703713654398,0.27
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.0246284719703535,0.2733
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.0248071170408794,0.2692
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.0243546994314475,0.2786
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.0239975690683009,0.2862
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.024480425242486,0.2769
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.0242242687115738,0.2811
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.0243210417941416,0.279
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.0245028143199133,0.277
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.0246299329906201,0.2728
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.0240629660334236,0.286
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.0242278563826647,0.2828
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.0243501711168483,0.2804
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.0246927927818477,0.2725
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.0256614311239859,0.2548
+gold_tuned,mirror_host_by_guest_gender,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.023668112568555,0.297
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Faye Dsouza,0.0026857749154792,0.4493
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Karishma Mehta,0.0103574838692069,0.1606
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0067214877160472,0.2835
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0079692217944347,0.2303
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0059445508656767,0.3604
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Raj Shamani,0.0070262656687211,0.4131
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Ranveer A,0.0079859063991447,0.3459
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0078188319158981,0.2431
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0073448275470009,0.25
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0074078834888032,0.2484
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0074264297856591,0.2454
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.00736929251132,0.2491
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0071912804621645,0.2578
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0071529137897762,0.2627
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0067311544579889,0.282
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0068545424072994,0.2737
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0071273228493201,0.2615
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.007140501777523,0.2594
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0075088420578572,0.2431
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.007058719748215,0.2644
+gold_tuned,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0073119008024712,0.2492
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Faye Dsouza,0.0161987645125679,0.0585
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Karishma Mehta,0.012024533582457,0.2953
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0120975299947953,0.2623
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0126481660699134,0.2137
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0120576099405185,0.24
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Raj Shamani,0.0101632891482617,0.5757
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Ranveer A,0.0067822161995623,0.5034
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0114045512894546,0.2975
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0118266018953622,0.2445
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0116161689000551,0.2541
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0115620753687544,0.2555
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.01166990083226,0.2524
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0118032393789817,0.2482
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0118609102532281,0.2466
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0122876782639441,0.2325
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0121437492729327,0.2374
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0118863969696051,0.2455
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0118632273860648,0.2478
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0114850715262731,0.2576
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0119497062950578,0.2424
+gold_tuned,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0116874220242284,0.2512
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Faye Dsouza,0.0587097883887699,0.0008
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Karishma Mehta,0.0643893111209521,0.0005
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Nikhil Kamath,0.0625219565535313,0.0008
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Pooja Dhingra,0.0636387820282424,0.0005
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Prakhar Gupta,0.0668832857229789,0.0012
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Raj Shamani,0.0607043800329594,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Ranveer A,0.0658953936615692,0.0021
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Samdish Bhatia,0.0649879460996019,0.0021
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),Soha Ali Khan,0.0638897726864076,0.0016
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0640011851678047,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0638754653991531,0.0015
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0639582064568216,0.0013
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0636457567966857,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0637713119583769,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0638487837562062,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0637517712876913,0.0016
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0636468441365063,0.0016
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0633074337711118,0.0016
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.063934425710195,0.0012
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0634189218904781,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0635922057855646,0.0015
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0636932772077992,0.0015
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0636258178323003,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0635544470893992,0.0014
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0640377958182197,0.001
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0639540679444153,0.0011
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0638708507752625,0.0011
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.0637310271711543,0.001
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0640309613515483,0.0011
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0636099793554631,0.001
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0635915667467961,0.0012
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0638349810965533,0.001
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.0635258471460225,0.0011
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0637426524100157,0.001
+gold_tuned,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0634868339217996,0.0012
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Faye Dsouza,-0.0555789272679093,0.0084
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Karishma Mehta,-0.0616869160597309,0.0092
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Nikhil Kamath,-0.0578092552642481,0.015
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Pooja Dhingra,-0.0574699854611257,0.0119
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Prakhar Gupta,-0.0604739476877135,0.0297
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Raj Shamani,-0.0260721742935905,0.0148
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Ranveer A,-0.0683044621302476,0.0047
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Samdish Bhatia,-0.0593176491285899,0.0203
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",Soha Ali Khan,-0.0590416634949023,0.0057
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0565224279852931,0.0148
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0578635356482993,0.0104
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0569194800779327,0.0133
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_045_whisperx_diarized.gender.host_guest,-0.0568971793907687,0.0134
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0564033770570507,0.0167
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0570886112269696,0.0128
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0569806092846873,0.0134
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0561026266837371,0.0163
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0554240211729651,0.0183
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0572736138250672,0.0123
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,-0.053795446310586,0.022
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_291_whisperx_diarized.gender.host_guest,-0.0569019840023694,0.0133
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_293_whisperx_diarized.gender.host_guest,-0.0568875726012678,0.0133
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0568875726012678,0.0133
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0571822389544,0.0126
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0569576392998098,0.0133
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0569194800779327,0.0132
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0566678346683953,0.0146
+gold_tuned,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0564519687620177,0.0157
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Faye Dsouza,-0.0373335122363548,0.2059
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Karishma Mehta,-0.0345040662725733,0.226
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Nikhil Kamath,-0.034356001662441,0.2056
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Pooja Dhingra,-0.0340221825828158,0.2171
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Prakhar Gupta,-0.0287266038327251,0.4047
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Raj Shamani,-0.0231726891643831,0.3529
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Ranveer A,-0.0490415900080282,0.0076
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Samdish Bhatia,-0.0337927687418781,0.2493
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",Soha Ali Khan,-0.0315190596177769,0.2481
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0335015710460371,0.2222
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0345001701830197,0.21
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0346642269440944,0.2084
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0343212673463996,0.2115
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0344355091873905,0.2102
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0353642179362332,0.2019
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0360820304238482,0.1974
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0352359906891672,0.1985
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0342222302020362,0.2125
+gold_tuned,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0345001701830197,0.2084
+zero_shot,guest_tone_guest_female,host FE (primary),Faye Dsouza,0.0650751713037797,0.0996
+zero_shot,guest_tone_guest_female,host FE (primary),Karishma Mehta,0.0814786039637945,0.0601
+zero_shot,guest_tone_guest_female,host FE (primary),Pooja Dhingra,0.0684670693176472,0.0471
+zero_shot,guest_tone_guest_female,host FE (primary),Prakhar Gupta,0.0652558193533247,0.0972
+zero_shot,guest_tone_guest_female,host FE (primary),Raj Shamani,0.0625940708451148,0.112
+zero_shot,guest_tone_guest_female,host FE (primary),Ranveer A,0.044294963584068,0.1082
+zero_shot,guest_tone_guest_female,host FE (primary),Samdish Bhatia,0.0645422065068347,0.096
+zero_shot,guest_tone_guest_female,host FE (primary),Soha Ali Khan,0.0660999333318533,0.0511
+zero_shot,guest_tone_host_female,between hosts (primary),Faye Dsouza,0.102645299260241,0.3413
+zero_shot,guest_tone_host_female,between hosts (primary),Karishma Mehta,-0.0062703874724192,0.926
+zero_shot,guest_tone_host_female,between hosts (primary),Nikhil Kamath,0.0683432183257988,0.525
+zero_shot,guest_tone_host_female,between hosts (primary),Pooja Dhingra,0.0635823895647915,0.5936
+zero_shot,guest_tone_host_female,between hosts (primary),Prakhar Gupta,0.0571173518774158,0.634
+zero_shot,guest_tone_host_female,between hosts (primary),Raj Shamani,-0.0044618028545068,0.9522
+zero_shot,guest_tone_host_female,between hosts (primary),Ranveer A,0.115996906380761,0.2899
+zero_shot,guest_tone_host_female,between hosts (primary),Samdish Bhatia,0.0695739892542149,0.5292
+zero_shot,guest_tone_host_female,between hosts (primary),Soha Ali Khan,0.0647888703176435,0.5521
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0651040555852182,0.5482
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0627131670956566,0.5692
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.064091914070254,0.5585
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0641710381555386,0.5543
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0632844005081479,0.5607
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0644517338450487,0.5547
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0647861037877322,0.5526
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0640885219597532,0.5581
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0643990869442721,0.5555
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.064550478520318,0.5527
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0659829026798247,0.5423
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0636896037105301,0.5589
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0637098152683109,0.5591
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0646890637729393,0.5503
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0632396379565609,0.5609
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0638337932656584,0.5553
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0642677419042582,0.5517
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0644673803861846,0.551
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.0646174398885651,0.5497
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0668615165472097,0.5356
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0649757299764285,0.5467
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0635257929465503,0.561
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0623814133214103,0.5683
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.062974839541742,0.5634
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0643989898590923,0.5508
+zero_shot,guest_tone_host_female,between hosts (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0651737752530644,0.5449
+zero_shot,mirror_slope_guest,host FE,Faye Dsouza,0.2350749889131696,0.0002
+zero_shot,mirror_slope_guest,host FE,Karishma Mehta,0.2337791522660721,0.0002
+zero_shot,mirror_slope_guest,host FE,Nikhil Kamath,0.2405942301398665,0.0001
+zero_shot,mirror_slope_guest,host FE,Pooja Dhingra,0.2386185890916086,0.0001
+zero_shot,mirror_slope_guest,host FE,Prakhar Gupta,0.2384361607390499,0.0001
+zero_shot,mirror_slope_guest,host FE,Raj Shamani,0.2366495923610768,0.0002
+zero_shot,mirror_slope_guest,host FE,Ranveer A,0.2337414011123419,0.0001
+zero_shot,mirror_slope_guest,host FE,Samdish Bhatia,0.243146966233992,0.0001
+zero_shot,mirror_slope_guest,host FE,Soha Ali Khan,0.2376943907300613,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.2381167652758364,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.2375849104973643,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.237833696877199,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.2378837547344887,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.2378477770823136,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.2373664531527399,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.2378541484746511,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.2379415617099902,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.2378337326236054,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.2376733035750496,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.2376171680048928,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.2376390634843478,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.2377712944359669,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.2374569267454086,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.2375709541894616,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.2379496608605804,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.2378362947123767,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.2377700469603387,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.2375242068165258,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.2378739891135012,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.2375988348824995,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.2377825461839149,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.2378095985470087,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.2377855839953487,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.2373286112150579,0.0002
+zero_shot,mirror_slope_guest,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.2379265944066257,0.0002
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Faye Dsouza,-0.0333358147574717,0.6365
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Karishma Mehta,-0.027372814593038,0.6635
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Nikhil Kamath,-0.0391098573747564,0.2867
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Pooja Dhingra,-0.0498642622411972,0.1401
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Prakhar Gupta,-0.0416075586742636,0.2792
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Raj Shamani,-0.0464061859982119,0.2492
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Ranveer A,-0.0509273986329505,0.215
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Samdish Bhatia,-0.0369219498003142,0.2976
+zero_shot,mirror_guest_by_host_gender,host FE (primary),Soha Ali Khan,-0.0426145715886512,0.2849
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,-0.0444264284287901,0.2444
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,-0.0418261407118366,0.3005
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0428907250057058,0.2718
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,-0.0418774043932618,0.285
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0419151292915893,0.285
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,-0.040220004859062,0.3285
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0431681440167983,0.2729
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0441258137346697,0.2619
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0433196454544746,0.2748
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,-0.0418558334812612,0.2931
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0416426260149732,0.2976
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,-0.0417176537098791,0.2974
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0426422264524533,0.2804
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,-0.0406806654350118,0.3191
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0421977271749081,0.2864
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,-0.041810126140604,0.2872
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,-0.0422424319628025,0.2875
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0432816437315773,0.2697
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,-0.0414891672653994,0.303
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0427178095516786,0.2791
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,-0.042786412158381,0.2763
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,-0.042469726203706,0.2797
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,-0.0400485843287622,0.3388
+zero_shot,mirror_guest_by_host_gender,host FE (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,-0.0434500744198581,0.2644
+zero_shot,mirror_slope_host,host FE,Faye Dsouza,0.1810233051842334,0.0002
+zero_shot,mirror_slope_host,host FE,Karishma Mehta,0.1796410058662504,0.0004
+zero_shot,mirror_slope_host,host FE,Nikhil Kamath,0.1847107880887923,0.0001
+zero_shot,mirror_slope_host,host FE,Pooja Dhingra,0.1815255109344722,0.0001
+zero_shot,mirror_slope_host,host FE,Prakhar Gupta,0.1785087621081645,0.0003
+zero_shot,mirror_slope_host,host FE,Raj Shamani,0.1806492724857372,0.0004
+zero_shot,mirror_slope_host,host FE,Ranveer A,0.1817742986729366,0.0004
+zero_shot,mirror_slope_host,host FE,Samdish Bhatia,0.1873135390871207,0.0001
+zero_shot,mirror_slope_host,host FE,Soha Ali Khan,0.1809966732946494,0.0002
+zero_shot,mirror_slope_host,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.1815925522541315,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.1814067609336924,0.0002
+zero_shot,mirror_slope_host,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.1820565889344975,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.1816464618453726,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.181142868826314,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.18125060946251,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.1818057619389664,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.1817999486007741,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.1816926467932955,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.1816000179075008,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.1818164474775062,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.1815183984277047,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.1817502057583559,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.1817454860207985,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.1816972696326652,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.1816278381312952,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.1817081436345594,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.1816036984213701,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.1817783818738482,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.1814541860171305,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.1817168441459875,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.1815869748644686,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.1817261903116046,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.1815565079799127,0.0001
+zero_shot,mirror_slope_host,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.1812785129890416,0.0002
+zero_shot,mirror_slope_host,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.1820876748678757,0.0002
+zero_shot,mirror_host_by_guest_gender,host FE,Faye Dsouza,0.0216704980642942,0.2823
+zero_shot,mirror_host_by_guest_gender,host FE,Karishma Mehta,0.0299123619386609,0.19
+zero_shot,mirror_host_by_guest_gender,host FE,Nikhil Kamath,0.0263812770192558,0.2232
+zero_shot,mirror_host_by_guest_gender,host FE,Pooja Dhingra,0.0217173245627811,0.272
+zero_shot,mirror_host_by_guest_gender,host FE,Prakhar Gupta,0.0137227214317682,0.4754
+zero_shot,mirror_host_by_guest_gender,host FE,Raj Shamani,0.0165328076442856,0.5793
+zero_shot,mirror_host_by_guest_gender,host FE,Ranveer A,0.0139989952422801,0.5486
+zero_shot,mirror_host_by_guest_gender,host FE,Samdish Bhatia,0.0273387677901628,0.2271
+zero_shot,mirror_host_by_guest_gender,host FE,Soha Ali Khan,0.0221788463117468,0.2683
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_011_whisperx_diarized.gender.host_guest,0.0219311983423793,0.2694
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_022_whisperx_diarized.gender.host_guest,0.0213946423658225,0.2793
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_024_whisperx_diarized.gender.host_guest,0.0225020021187539,0.2639
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_045_whisperx_diarized.gender.host_guest,0.021684924093083,0.2764
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_089_whisperx_diarized.gender.host_guest,0.0209571745387358,0.2862
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_115_whisperx_diarized.gender.host_guest,0.0209958901660615,0.2868
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_116_whisperx_diarized.gender.host_guest,0.0220293802155335,0.2719
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_121_whisperx_diarized.gender.host_guest,0.0221249658515057,0.2708
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_123_whisperx_diarized.gender.host_guest,0.0218649306573457,0.2743
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_124_whisperx_diarized.gender.host_guest,0.0219150180680401,0.2737
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_125_whisperx_diarized.gender.host_guest,0.0220225375852442,0.2715
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_129_whisperx_diarized.gender.host_guest,0.0221226355780624,0.2709
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_140_whisperx_diarized.gender.host_guest,0.0219401527008168,0.2727
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_148_whisperx_diarized.gender.host_guest,0.0215696093770302,0.2772
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_275_whisperx_diarized.gender.host_guest,0.0217668993610468,0.2761
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_291_whisperx_diarized.gender.host_guest,0.0216614438477119,0.2768
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_293_whisperx_diarized.gender.host_guest,0.0217743079399696,0.275
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_295_whisperx_diarized.gender.host_guest,0.0216220426388409,0.2767
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_298_whisperx_diarized.gender.host_guest,0.0218763913728978,0.2737
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_322_whisperx_diarized.gender.host_guest,0.0213662968791114,0.2821
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_323_whisperx_diarized.gender.host_guest,0.0216344656626035,0.2773
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_324_whisperx_diarized.gender.host_guest,0.0216050475102582,0.2772
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_326_whisperx_diarized.gender.host_guest,0.0218497042359825,0.2731
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_327_whisperx_diarized.gender.host_guest,0.0220350996567759,0.2705
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_329_whisperx_diarized.gender.host_guest,0.0226595901060432,0.2635
+zero_shot,mirror_host_by_guest_gender,host FE,unknown_ep_330_whisperx_diarized.gender.host_guest,0.0207117693867502,0.2907
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Faye Dsouza,0.0085830402414158,0.1958
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Karishma Mehta,0.0119846852746509,0.0555
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0097140275450807,0.118
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0108037487204725,0.0833
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0111234459276913,0.184
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Raj Shamani,0.0096926993213084,0.4333
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Ranveer A,0.0076306616687303,0.4872
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0115029509555025,0.0619
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),Soha Ali Khan,0.0111750036096048,0.0808
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0107480118097175,0.1034
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0106058136726981,0.1124
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0105989490066404,0.1118
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0102900444737246,0.1283
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0107568549279158,0.101
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0102255772251678,0.1285
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0102815692244399,0.1265
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0104483429536473,0.1163
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0104670161807509,0.1113
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0109293412430759,0.0936
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0106412336194441,0.1084
+zero_shot,valence_drop_prev_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0105058302466295,0.1161
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Faye Dsouza,0.0254608324232231,0.2008
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Karishma Mehta,0.0270936112612086,0.1627
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Nikhil Kamath,0.0236203467587913,0.2054
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Pooja Dhingra,0.0245915944343319,0.1434
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Prakhar Gupta,0.0249515133677586,0.1553
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Raj Shamani,0.0244899457103366,0.3976
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Ranveer A,0.009911300937545,0.3854
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Samdish Bhatia,0.0225657556423617,0.3628
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),Soha Ali Khan,0.023547235867416,0.1615
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0229487060687597,0.1932
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0230545776436291,0.1885
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0231370359999268,0.1859
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0233886440793078,0.1784
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0229483515173352,0.1957
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0234727997008572,0.1773
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0233985915596723,0.1783
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.0232352824044156,0.1846
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0232148149394386,0.1889
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.0227489479997235,0.2008
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0230359808098747,0.191
+zero_shot,valence_drop_resp_male,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0231698011444065,0.1848
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Faye Dsouza,0.0099592404725146,0.1761
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Karishma Mehta,0.0102196258157789,0.1822
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Nikhil Kamath,0.0097950596174985,0.1376
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Pooja Dhingra,0.0118019586884647,0.1049
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Prakhar Gupta,0.0142784340848434,0.0666
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Raj Shamani,0.0142692902099684,0.1281
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Ranveer A,0.0157360727953915,0.0343
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Samdish Bhatia,0.0109731524365164,0.1017
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),Soha Ali Khan,0.012804779704946,0.0705
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_011_whisperx_diarized.gender.host_guest,0.0125860990096077,0.071
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_022_whisperx_diarized.gender.host_guest,0.0124526436299213,0.0725
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_024_whisperx_diarized.gender.host_guest,0.0123560586177026,0.0731
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_045_whisperx_diarized.gender.host_guest,0.0123857197305537,0.0729
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_089_whisperx_diarized.gender.host_guest,0.0126317598709665,0.0707
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_115_whisperx_diarized.gender.host_guest,0.0123046929984103,0.0759
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_116_whisperx_diarized.gender.host_guest,0.0120607501822593,0.0802
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_121_whisperx_diarized.gender.host_guest,0.0124745822434266,0.0731
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_123_whisperx_diarized.gender.host_guest,0.0120025887040909,0.0824
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_124_whisperx_diarized.gender.host_guest,0.0123757251497146,0.0742
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_125_whisperx_diarized.gender.host_guest,0.0120521521994014,0.0814
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_129_whisperx_diarized.gender.host_guest,0.0120856171940959,0.0783
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_140_whisperx_diarized.gender.host_guest,0.012210740079243,0.0798
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_148_whisperx_diarized.gender.host_guest,0.0123316354410075,0.0755
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_275_whisperx_diarized.gender.host_guest,0.0119726250252697,0.0807
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_291_whisperx_diarized.gender.host_guest,0.0126003952516777,0.0722
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_293_whisperx_diarized.gender.host_guest,0.0122900664806176,0.0762
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_295_whisperx_diarized.gender.host_guest,0.0123724185287759,0.0748
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_298_whisperx_diarized.gender.host_guest,0.0120789854331219,0.0792
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_322_whisperx_diarized.gender.host_guest,0.012652266711818,0.0699
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_323_whisperx_diarized.gender.host_guest,0.0123317153388895,0.075
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_324_whisperx_diarized.gender.host_guest,0.0123793522551328,0.0749
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_326_whisperx_diarized.gender.host_guest,0.0122531541385379,0.0766
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_327_whisperx_diarized.gender.host_guest,0.012101166762505,0.0778
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_329_whisperx_diarized.gender.host_guest,0.0122701404526554,0.0753
+zero_shot,valence_drop_role_host,host FE + spline v_prev (primary),unknown_ep_330_whisperx_diarized.gender.host_guest,0.0122819011485097,0.0754
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Faye Dsouza,0.0332994655397963,0.0959
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Karishma Mehta,0.0363284485357226,0.0844
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Nikhil Kamath,0.0391125699528818,0.0386
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Pooja Dhingra,0.0358772045298229,0.0566
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Prakhar Gupta,0.0322003187021813,0.1535
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Raj Shamani,0.0382641498314981,0.2013
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Ranveer A,0.024959244626941,0.1705
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Samdish Bhatia,0.0387517221788065,0.0442
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",Soha Ali Khan,0.0345267921226171,0.0628
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_011_whisperx_diarized.gender.host_guest,0.03537604623582,0.0558
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,0.0350149827468074,0.0582
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,0.0348802263370077,0.0588
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_045_whisperx_diarized.gender.host_guest,0.0355918974325657,0.0548
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,0.0351515405571833,0.059
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,0.0355323932742705,0.0555
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,0.0352211635426995,0.0577
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,0.0351030694983781,0.0584
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,0.0358582282931842,0.0544
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_124_whisperx_diarized.gender.host_guest,0.0348600187065665,0.0595
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,0.0350778328217509,0.058
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_129_whisperx_diarized.gender.host_guest,0.0352658236262386,0.0562
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,0.0353037579341518,0.0563
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_148_whisperx_diarized.gender.host_guest,0.0349380689058579,0.0592
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,0.0359061716730712,0.0529
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_291_whisperx_diarized.gender.host_guest,0.0346173866275771,0.0625
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_293_whisperx_diarized.gender.host_guest,0.0349933023302449,0.0586
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_295_whisperx_diarized.gender.host_guest,0.0350461844030774,0.0579
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_298_whisperx_diarized.gender.host_guest,0.0353729352977114,0.0557
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,0.0357955537316442,0.0552
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_323_whisperx_diarized.gender.host_guest,0.0348934747415716,0.0597
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,0.0354127895617098,0.0566
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,0.0351330253721628,0.0585
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_327_whisperx_diarized.gender.host_guest,0.0351219314277639,0.0585
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_329_whisperx_diarized.gender.host_guest,0.0350985861645469,0.0591
+zero_shot,recovery_host,"cross-speaker, host FE (primary)",unknown_ep_330_whisperx_diarized.gender.host_guest,0.0350388865982001,0.0597
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Faye Dsouza,-0.0510148924504984,0.1806
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Karishma Mehta,-0.0644956304994915,0.0304
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Nikhil Kamath,-0.0536838805346457,0.1222
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Pooja Dhingra,-0.054447646493019,0.1092
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Prakhar Gupta,-0.0509961883552055,0.2168
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Raj Shamani,-0.0475961232357044,0.2973
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Ranveer A,-0.0407102052784377,0.2665
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Samdish Bhatia,-0.0522408311644093,0.1799
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",Soha Ali Khan,-0.0520643310419497,0.1281
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_022_whisperx_diarized.gender.host_guest,-0.052489501425787,0.1244
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_024_whisperx_diarized.gender.host_guest,-0.0523269183501699,0.1254
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_089_whisperx_diarized.gender.host_guest,-0.0526197366577261,0.1229
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_115_whisperx_diarized.gender.host_guest,-0.0531137551813933,0.1208
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_116_whisperx_diarized.gender.host_guest,-0.0527382577408158,0.1227
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_121_whisperx_diarized.gender.host_guest,-0.0525957777432779,0.1241
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_123_whisperx_diarized.gender.host_guest,-0.0535068738433963,0.1177
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_125_whisperx_diarized.gender.host_guest,-0.0525653297927054,0.123
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_140_whisperx_diarized.gender.host_guest,-0.0528379075475385,0.1214
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_275_whisperx_diarized.gender.host_guest,-0.0528224708465164,0.123
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_322_whisperx_diarized.gender.host_guest,-0.0534312572327056,0.1193
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_324_whisperx_diarized.gender.host_guest,-0.0529694537750792,0.1214
+zero_shot,recovery_resp_male,"cross-speaker, host FE (primary)",unknown_ep_326_whisperx_diarized.gender.host_guest,-0.0526319193865508,0.1227

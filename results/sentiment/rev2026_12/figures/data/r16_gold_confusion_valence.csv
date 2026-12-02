@@ -1,0 +1,55 @@
+model,true,pred,n
+Deployed scorer,negative,negative,10
+Deployed scorer,negative,neutral,21
+Deployed scorer,negative,positive,5
+Deployed scorer,neutral,negative,40
+Deployed scorer,neutral,neutral,200
+Deployed scorer,neutral,positive,49
+Deployed scorer,positive,negative,11
+Deployed scorer,positive,neutral,28
+Deployed scorer,positive,positive,36
+"Deployed + tuned prior
+(cross-validated)",negative,negative,10
+"Deployed + tuned prior
+(cross-validated)",negative,neutral,21
+"Deployed + tuned prior
+(cross-validated)",negative,positive,5
+"Deployed + tuned prior
+(cross-validated)",neutral,negative,31
+"Deployed + tuned prior
+(cross-validated)",neutral,neutral,212
+"Deployed + tuned prior
+(cross-validated)",neutral,positive,46
+"Deployed + tuned prior
+(cross-validated)",positive,negative,10
+"Deployed + tuned prior
+(cross-validated)",positive,neutral,31
+"Deployed + tuned prior
+(cross-validated)",positive,positive,34
+October checkpoint,negative,negative,12
+October checkpoint,negative,neutral,19
+October checkpoint,negative,positive,5
+October checkpoint,neutral,negative,42
+October checkpoint,neutral,neutral,195
+October checkpoint,neutral,positive,52
+October checkpoint,positive,negative,13
+October checkpoint,positive,neutral,31
+October checkpoint,positive,positive,31
+"XLM-R large ensemble
+(not adopted)",negative,negative,3
+"XLM-R large ensemble
+(not adopted)",negative,neutral,27
+"XLM-R large ensemble
+(not adopted)",negative,positive,6
+"XLM-R large ensemble
+(not adopted)",neutral,negative,14
+"XLM-R large ensemble
+(not adopted)",neutral,neutral,226
+"XLM-R large ensemble
+(not adopted)",neutral,positive,49
+"XLM-R large ensemble
+(not adopted)",positive,negative,5
+"XLM-R large ensemble
+(not adopted)",positive,neutral,42
+"XLM-R large ensemble
+(not adopted)",positive,positive,28

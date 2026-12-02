@@ -1,0 +1,53 @@
+{
+  "corpus_turns": 69486,
+  "corpus_episodes": 418,
+  "corpus_lang": {
+    "english": 67242,
+    "code_mixed": 1974,
+    "hindi_romanized": 264,
+    "devanagari": 6
+  },
+  "gold_n": {
+    "dev": 206,
+    "heldout": 194
+  },
+  "gold_valence_dist": {
+    "dev": {
+      "neutral": 145,
+      "positive": 40,
+      "negative": 21
+    },
+    "heldout": {
+      "neutral": 144,
+      "positive": 35,
+      "negative": 15
+    }
+  },
+  "gold_arousal_dist": {
+    "dev": {
+      "medium": 200,
+      "high": 4,
+      "low": 2
+    },
+    "heldout": {
+      "medium": 191,
+      "high": 2,
+      "low": 1
+    }
+  },
+  "gold_lang": {
+    "english": 389,
+    "code_mixed": 11
+  },
+  "gold_llm_v1_dist": {
+    "neutral": 190,
+    "positive": 132,
+    "negative": 78
+  },
+  "gold_llm_v2_dist_heldout": {
+    "neutral": 170,
+    "positive": 14,
+    "negative": 10
+  },
+  "llm_oos_n": 3213
+}

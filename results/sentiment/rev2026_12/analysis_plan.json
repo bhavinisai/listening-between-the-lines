@@ -1,0 +1,28 @@
+{
+ "written": "2026-12-01, before any revised estimate was computed. NOTE: the original results and the 2026-12-01 audit numbers had already been seen, so this is a pre-specification of the revision, not a blind pre-registration.",
+ "data": "saved corpus predictions only (turn_scores.csv, turn_scores_llm.csv, turn_scores_llm2.csv); no training, no inference",
+ "scorers": {"retained": "models/llm2_valence + models/llm2_arousal (turn_scores_llm2.csv)", "llm_first": "turn_scores_llm.csv", "gold_tuned": "models/valence_ft_final (turn_scores.csv)", "zero_shot": "cardiff_xlmr_multi (zs_valence in turn_scores.csv)"},
+ "arousal_scorers": {"retained_context": "llm2_arousal, previous turn in input", "llm_first_nocontext": "models/llm_arousal_cardiff", "emotion_proxy": "emotion-model weighted proxy (identical for gold_tuned and zero_shot)"},
+ "inference": {
+  "clusters": "host (35 ids); episodes are nested in hosts",
+  "primary_p": "wild cluster restricted bootstrap (null imposed, Webb weights, 9999 draws, CR1 studentised) of a linear model; binary outcomes use a linear probability model so that ONE procedure gives every primary p-value",
+  "primary_ci": "inversion of the same bootstrap test (95%)",
+  "check": "CR2 with Satterthwaite degrees of freedom after absorbing host effects",
+  "odds_ratios": "logit with the same regressors, CR1 host clusters, t interval with the CR2 Satterthwaite df of the matching linear model; effect-size scale only, plus wild score-bootstrap p as sensitivity",
+  "effective_clusters": "partial-leverage shares of the tested regressor: number of hosts with non-zero within variation and 1/sum(share^2)"},
+ "families": {
+  "primary_valence (per scorer, 6 tests, Holm; unchanged membership from verify_host_sensitivity.py)": ["guest_tone_guest_female", "guest_tone_host_female", "mirroring_guest_by_host_gender", "valence_drop_prev_male (host FE + cubic spline of previous valence)", "recovery_host (cross-speaker, host FE)", "recovery_resp_male (cross-speaker, host FE)"],
+  "secondary_valence (per scorer, 5 tests, Holm)": ["mirror_slope_guest", "mirror_slope_host", "mirror_host_by_guest_gender", "valence_drop_role_host (spline)", "valence_drop_resp_male (spline)"],
+  "exploratory_arousal (per arousal scorer, 5 tests, Holm)": ["esc_role_host (host FE + spline of previous arousal)", "esc_prev_male", "esc_resp_male", "runs_guest_female (cross-speaker runs)", "arousal_mirror_by_host_gender"],
+  "reference": "the retained scorer's family is the test of record; other scorers are robustness; Holm over all 24 primary tests is also reported"},
+ "classification": {
+  "supported": "retained Holm p < .05 AND same sign in all four scorers AND raw p < .05 in at least three AND sign stable when any one host is left out",
+  "tentative": "retained raw p < .05 AND same sign in all four scorers, but another 'supported' condition fails",
+  "scorer_dependent": "point estimate changes sign across scorers",
+  "unsupported": "otherwise",
+  "exploratory": "ceiling for every arousal result",
+  "invalid_or_withdrawn": "result rests on an invalid test or an artefact of shared model input"},
+ "gold_diagnostic": {
+  "test1": "change in human-vs-reference agreement along the sheet; statistic = max over change points 50..350 of the absolute standardised difference in agreement rate; null = joint permutation of rows (valid because the sheet order is a seed-42 shuffle); accounts for post-hoc choice of boundary",
+  "test2": "any shifted alignment in rows 250-399: max over offsets -3..3 (non-zero) of kappa; null = permutation of human labels within rows 250-399"}
+}

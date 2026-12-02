@@ -1,0 +1,21 @@
+host,dyad,n,err,neg
+Faye Dsouza,FEMALE->FEMALE,14,0.2857142857142857,1
+Faye Dsouza,FEMALE->MALE,16,0.4375,2
+Karishma Mehta,FEMALE->FEMALE,31,0.3870967741935484,3
+Karishma Mehta,FEMALE->MALE,24,0.375,3
+Nikhil Kamath,MALE->MALE,4,0.25,0
+Pooja Dhingra,FEMALE->FEMALE,6,0.6666666666666666,1
+Prakhar Gupta,MALE->FEMALE,3,0.3333333333333333,1
+Prakhar Gupta,MALE->MALE,9,0.4444444444444444,0
+Raj Shamani,MALE->FEMALE,22,0.18181818181818182,2
+Raj Shamani,MALE->MALE,18,0.2222222222222222,1
+Ranveer A,MALE->FEMALE,30,0.3333333333333333,3
+Ranveer A,MALE->MALE,7,0.42857142857142855,2
+Samdish Bhatia,MALE->FEMALE,4,0.75,0
+Samdish Bhatia,MALE->MALE,8,0.25,0
+unknown_ep_121_whisperx_diarized.gender.host_guest,FEMALE->MALE,1,1.0,0
+unknown_ep_123_whisperx_diarized.gender.host_guest,FEMALE->MALE,2,0.5,0
+unknown_ep_148_whisperx_diarized.gender.host_guest,FEMALE->FEMALE,2,1.0,0
+unknown_ep_322_whisperx_diarized.gender.host_guest,FEMALE->MALE,1,0.0,1
+unknown_ep_327_whisperx_diarized.gender.host_guest,FEMALE->FEMALE,1,1.0,0
+unknown_ep_329_whisperx_diarized.gender.host_guest,FEMALE->FEMALE,3,0.3333333333333333,1

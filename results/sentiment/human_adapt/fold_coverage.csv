@@ -1,0 +1,46 @@
+level,outer,part,negative,neutral,positive
+outer,0,test,10,65,11
+inner,0,val(fold 1),7,65,24
+inner,0,train(excl 1),19,159,40
+inner,0,val(fold 2),7,56,12
+inner,0,train(excl 2),19,168,52
+inner,0,val(fold 3),6,52,15
+inner,0,train(excl 3),20,172,49
+inner,0,val(fold 4),6,51,13
+inner,0,train(excl 4),20,173,51
+outer,1,test,7,65,24
+inner,1,val(fold 0),10,65,11
+inner,1,train(excl 0),19,159,40
+inner,1,val(fold 2),7,56,12
+inner,1,train(excl 2),22,168,39
+inner,1,val(fold 3),6,52,15
+inner,1,train(excl 3),23,172,36
+inner,1,val(fold 4),6,51,13
+inner,1,train(excl 4),23,173,38
+outer,2,test,7,56,12
+inner,2,val(fold 0),10,65,11
+inner,2,train(excl 0),19,168,52
+inner,2,val(fold 1),7,65,24
+inner,2,train(excl 1),22,168,39
+inner,2,val(fold 3),6,52,15
+inner,2,train(excl 3),23,181,48
+inner,2,val(fold 4),6,51,13
+inner,2,train(excl 4),23,182,50
+outer,3,test,6,52,15
+inner,3,val(fold 0),10,65,11
+inner,3,train(excl 0),20,172,49
+inner,3,val(fold 1),7,65,24
+inner,3,train(excl 1),23,172,36
+inner,3,val(fold 2),7,56,12
+inner,3,train(excl 2),23,181,48
+inner,3,val(fold 4),6,51,13
+inner,3,train(excl 4),24,186,47
+outer,4,test,6,51,13
+inner,4,val(fold 0),10,65,11
+inner,4,train(excl 0),20,173,51
+inner,4,val(fold 1),7,65,24
+inner,4,train(excl 1),23,173,38
+inner,4,val(fold 2),7,56,12
+inner,4,train(excl 2),23,182,50
+inner,4,val(fold 3),6,52,15
+inner,4,train(excl 3),24,186,47

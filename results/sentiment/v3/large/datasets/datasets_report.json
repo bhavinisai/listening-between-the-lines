@@ -1,0 +1,100 @@
+{
+ "T2k_valence": {
+  "n": 2000,
+  "dist": {
+   "neutral": 1515,
+   "positive": 314,
+   "negative": 171
+  }
+ },
+ "T2k_valence_matched": 2000,
+ "T5k_valence": {
+  "n": 5000,
+  "dist": {
+   "neutral": 3643,
+   "positive": 890,
+   "negative": 467
+  }
+ },
+ "T10k_valence": {
+  "n": 5000,
+  "dist": {
+   "neutral": 3643,
+   "positive": 890,
+   "negative": 467
+  }
+ },
+ "T14k_valence": {
+  "n": 5000,
+  "dist": {
+   "neutral": 3643,
+   "positive": 890,
+   "negative": 467
+  }
+ },
+ "Tmax_valence": {
+  "n": 5000,
+  "dist": {
+   "neutral": 3643,
+   "positive": 890,
+   "negative": 467
+  }
+ },
+ "dev_valence": {
+  "n": 1000,
+  "dist": {
+   "neutral": 715,
+   "positive": 177,
+   "negative": 108
+  }
+ },
+ "T2k_arousal": {
+  "n": 2000,
+  "dist": {
+   "medium": 1869,
+   "high": 100,
+   "low": 31
+  }
+ },
+ "T2k_arousal_matched": 1999,
+ "T5k_arousal": {
+  "n": 5000,
+  "dist": {
+   "medium": 4679,
+   "high": 252,
+   "low": 69
+  }
+ },
+ "T10k_arousal": {
+  "n": 5000,
+  "dist": {
+   "medium": 4679,
+   "high": 252,
+   "low": 69
+  }
+ },
+ "T14k_arousal": {
+  "n": 5000,
+  "dist": {
+   "medium": 4679,
+   "high": 252,
+   "low": 69
+  }
+ },
+ "Tmax_arousal": {
+  "n": 5000,
+  "dist": {
+   "medium": 4679,
+   "high": 252,
+   "low": 69
+  }
+ },
+ "dev_arousal": {
+  "n": 1000,
+  "dist": {
+   "medium": 939,
+   "high": 49,
+   "low": 12
+  }
+ }
+}

@@ -45,8 +45,13 @@ def probs(task, seed):
         r, f, ck = log_st[("base", seed)], f"{ST}/valprobs_base_seed{seed}.npy", f"models/llm_scaling_stratum/base_seed{seed}"
     else:
         r, f, ck = log_sc[(task, size, seed)], f"{SC}/valprobs_{task}_{size}_seed{seed}.npy", f"models/llm_scaling/{task}_{size}_seed{seed}"
-    assert os.path.exists(f"{ck}/model.safetensors"), ck
-    return np.load(f)[r["best_epoch"] - 1], ck
+    # The ensemble uses only the saved validation probabilities; the weight folder (ck) is kept as a label.
+    if not os.path.exists(f):
+        raise FileNotFoundError(f"saved validation probabilities missing: {f}")
+    a, n = np.load(f), len(pd.read_csv(f"{SC}/val_labels_{task}.csv"))
+    if a.ndim != 3 or a.shape[1] != n or a.shape[2] != 3 or not 1 <= r["best_epoch"] <= a.shape[0]:
+        raise ValueError(f"{f}: shape {a.shape} does not match {n} validation rows, 3 classes and best epoch {r['best_epoch']}")
+    return a[r["best_epoch"] - 1], ck
 
 
 def mf1(y, p):

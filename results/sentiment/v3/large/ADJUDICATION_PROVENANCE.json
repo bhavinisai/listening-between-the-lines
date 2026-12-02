@@ -1,0 +1,4 @@
+{"finding_date": "2026-11-30",
+ "finding": "All adjudication label files (pilot, DEV, T2k, T5k, BENCH) were written by claude-opus-5-5 according to the model field of the agent transcripts. Fable was requested; directory name adj_fable and older 'adj=claude-fable' strings in resolved/{DEV,T2k,T5k}.csv are inaccurate.",
+ "consequence": "Pass B was also claude-opus-5-5, so adjudication is not an independent third model family; see eval_bench/adjudication_audit.csv and the agreed-rows sensitivity results.",
+ "existing_files_modified": false}

@@ -1,0 +1,30 @@
+[
+  {
+    "run": "results/sentiment/v3/gold_heldout/labels/P3a_opus",
+    "files": 2,
+    "rows": 194,
+    "duplicates": 0,
+    "missing_ids": [],
+    "n_missing": 0,
+    "unexpected_ids": [],
+    "bad_valence": 0,
+    "bad_arousal": 0,
+    "bad_conf": 0,
+    "bad_ambiguity": 0,
+    "valid": true
+  },
+  {
+    "run": "results/sentiment/v3/gold_heldout/labels/P3a_sonnet",
+    "files": 2,
+    "rows": 194,
+    "duplicates": 0,
+    "missing_ids": [],
+    "n_missing": 0,
+    "unexpected_ids": [],
+    "bad_valence": 0,
+    "bad_arousal": 0,
+    "bad_conf": 0,
+    "bad_ambiguity": 0,
+    "valid": true
+  }
+]

@@ -1,0 +1,17 @@
+reference,rows,n,agreement
+LLM consensus (Sonnet = Opus),0-49,47,0.574468085106383
+LLM consensus (Sonnet = Opus),50-99,47,0.8723404255319149
+LLM consensus (Sonnet = Opus),100-149,45,0.7111111111111111
+LLM consensus (Sonnet = Opus),150-199,47,0.6382978723404256
+LLM consensus (Sonnet = Opus),200-249,49,0.7346938775510204
+LLM consensus (Sonnet = Opus),250-299,43,0.4651162790697674
+LLM consensus (Sonnet = Opus),300-349,44,0.5227272727272727
+LLM consensus (Sonnet = Opus),350-399,46,0.6304347826086957
+retained corpus scorer,0-49,50,0.6
+retained corpus scorer,50-99,50,0.76
+retained corpus scorer,100-149,50,0.6
+retained corpus scorer,150-199,50,0.68
+retained corpus scorer,200-249,50,0.7
+retained corpus scorer,250-299,50,0.48
+retained corpus scorer,300-349,50,0.58
+retained corpus scorer,350-399,50,0.52

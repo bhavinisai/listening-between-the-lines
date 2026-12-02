@@ -1,0 +1,50 @@
+PASS finite estimates, CIs and bootstrap p for every estimable fit
+PASS estimate inside its bootstrap CI
+PASS CI excludes 0 iff bootstrap p < .05 (borderline .046-.054 exempt)
+PASS bootstrap p in [1e-4, 1]
+PASS OR inside its CI
+PASS all logits converged
+PASS risk difference and OR agree in direction when p < .05 (interaction on a ceiling outcome excluded)
+PASS Holm matches statsmodels in every family
+PASS family sizes 6 / 5 / 5
+PASS guest-gender test identified by exactly 8 hosts
+PASS reproduces original point estimate: guest_tone_guest_female / host FE (primary)
+PASS reproduces original point estimate: mirror_guest_by_host_gender / host FE (primary)
+PASS reproduces original point estimate: mirror_guest_by_host_gender / original terms, no host FE
+PASS reproduces original point estimate: valence_drop_prev_male / original (no FE, unadjusted)
+PASS reproduces original point estimate: valence_drop_prev_male / host FE, unadjusted
+PASS reproduces original point estimate: recovery_host / original (all), no FE
+PASS reproduces original point estimate: recovery_host / original (all), host FE
+PASS retained: 69,486 turns, 69,068 pairs = 60,448 cross + 8,620 same; original pairs and events reproduced
+PASS retained: recovery denominators: cross + same = original = saved historical events
+PASS llm_first: 69,486 turns, 69,068 pairs = 60,448 cross + 8,620 same; original pairs and events reproduced
+PASS llm_first: recovery denominators: cross + same = original = saved historical events
+PASS gold_tuned: 69,486 turns, 69,068 pairs = 60,448 cross + 8,620 same; original pairs and events reproduced
+PASS gold_tuned: recovery denominators: cross + same = original = saved historical events
+PASS zero_shot: 69,486 turns, 69,068 pairs = 60,448 cross + 8,620 same; original pairs and events reproduced
+PASS zero_shot: recovery denominators: cross + same = original = saved historical events
+PASS r01_guest_gender_valence.png: 300 dpi and data file
+PASS r02_primary_family_forest.png: 300 dpi and data file
+PASS r03_mirroring_slopes.png: 300 dpi and data file
+PASS r04_mirroring_binned.png: 300 dpi and data file
+PASS r05_valence_drop_specifications.png: 300 dpi and data file
+PASS r06_valence_drop_by_previous_valence.png: 300 dpi and data file
+PASS r07_recovery_rates.png: 300 dpi and data file
+PASS r08_recovery_host_vs_guest.png: 300 dpi and data file
+PASS r09_recovery_by_role_gender.png: 300 dpi and data file
+PASS r10_first_recoverer.png: 300 dpi and data file
+PASS r11_arousal_escalation_effects.png: 300 dpi and data file
+PASS r12_arousal_escalation_rates.png: 300 dpi and data file
+PASS r13_escalation_runs.png: 300 dpi and data file
+PASS r14_arousal_mirroring_input.png: 300 dpi and data file
+PASS r15_tone_by_dyad.png: 300 dpi and data file
+PASS r16_gold_confusion_valence.png: 300 dpi and data file
+PASS r17_paired_model_differences.png: 300 dpi and data file
+PASS r18_two_point_scaling.png: 300 dpi and data file
+PASS r19_gold_agreement_by_position.png: 300 dpi and data file
+PASS r20_model_performance_by_reference.png: 300 dpi and data file
+PASS r05 plotted values equal saved estimates
+PASS r08 plotted values equal saved estimates
+PASS r02 plotted values equal saved families
+PASS predictions and human labels unchanged (md5 recorded before the revision)
+failures: 0

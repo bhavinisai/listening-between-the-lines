@@ -1,0 +1,51 @@
+{
+ "integrity": {
+  "rows": 400,
+  "unique_ids": 400,
+  "ids_in_order": true,
+  "duplicate_turns": 0,
+  "text_equals_unlabeled_sheet": true,
+  "id_order_equals_unlabeled_sheet": true,
+  "text_equals_turn_table": 400,
+  "labels_valid": true,
+  "md5": "4a8e4b62909354ba5bfbc1e5f58ce995"
+ },
+ "original_test": "v3/gold_integrity_consensus.py perm_p = 0.0, perm_gain_p95 = NaN: INVALID, not used",
+ "boundary_250": "chosen post hoc",
+ "LLM consensus (Sonnet = Opus)": {
+  "rows_used": 368,
+  "rows_excluded_no_consensus": 32,
+  "max_z": 3.323976965856438,
+  "change_point": 241,
+  "p_max_z_over_boundaries": 0.014997000599880024,
+  "null_q95": 2.932341313535938,
+  "agreement_0_249": 0.7063829787234043,
+  "agreement_250_399": 0.5413533834586466,
+  "diff": 0.1650295952647577,
+  "p_fixed_250_posthoc": 0.001799640071985603,
+  "kappa_0_249": 0.28505291005291,
+  "kappa_250_399": -0.02449804268215683,
+  "best_offset": 2,
+  "best_offset_kappa": 0.13174624644934407,
+  "p_any_offset": 0.17191404297851073,
+  "kappa_offset0_tail": -0.02449804268215683
+ },
+ "retained corpus scorer": {
+  "rows_used": 400,
+  "rows_excluded_no_consensus": 0,
+  "max_z": 2.9838635451466087,
+  "change_point": 252,
+  "p_max_z_over_boundaries": 0.041791641671665665,
+  "null_q95": 2.918476216707337,
+  "agreement_0_249": 0.668,
+  "agreement_250_399": 0.5266666666666666,
+  "diff": 0.14133333333333342,
+  "p_fixed_250_posthoc": 0.005598880223955209,
+  "kappa_0_249": 0.31606183460232695,
+  "kappa_250_399": 0.0824502455414835,
+  "best_offset": 2,
+  "best_offset_kappa": 0.10961691586304512,
+  "p_any_offset": 0.16091954022988506,
+  "kappa_offset0_tail": 0.0824502455414835
+ }
+}

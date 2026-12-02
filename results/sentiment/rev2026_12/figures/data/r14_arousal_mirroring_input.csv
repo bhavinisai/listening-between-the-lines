@@ -1,0 +1,13 @@
+role,model,std_slope,p_wild,ci_lo,ci_hi,n
+GUEST,context model: current on previous,0.3736564090552251,0.0001,0.3371420004246757,0.4184653907786566,30172
+GUEST,context-free LLM model: current on previous,0.082639159220373,0.0084,0.0495431706122599,0.1191279767375816,30172
+GUEST,context-free emotion proxy: current on previous,0.1662389838160525,0.0007,0.1204499799578491,0.1850402769802563,30172
+GUEST,"context model on previous context-free score, given own context-free score",0.2738988403031628,0.0023,0.2291738691344826,0.3199043647891854,30172
+GUEST,"context model on previous emotion proxy, given own emotion proxy",0.0365896362137892,0.0949,-0.003059180619612,0.0915196102517454,30172
+GUEST,"context-free LLM model on previous emotion proxy, given own emotion proxy",-0.0112520655072915,0.0792,-0.0249368023942753,0.0012257921618611,30172
+HOST,context model: current on previous,0.5006917371204737,0.0001,0.447235328649684,0.5303380113049392,30276
+HOST,context-free LLM model: current on previous,0.0638534945397911,0.0136,0.0275463137730338,0.1085004009332295,30276
+HOST,context-free emotion proxy: current on previous,0.1272950443346019,0.0007,0.0880949477000304,0.1440810949828604,30276
+HOST,"context model on previous context-free score, given own context-free score",0.3728868210059835,0.0003,0.3214752901258402,0.4505621748999749,30276
+HOST,"context model on previous emotion proxy, given own emotion proxy",0.0492070427097397,0.0451,0.0031690460701008,0.093270634210676,30276
+HOST,"context-free LLM model on previous emotion proxy, given own emotion proxy",0.0027062392249046,0.676,-0.0162083946290832,0.0272616305510834,30276

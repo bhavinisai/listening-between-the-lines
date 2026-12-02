@@ -1,0 +1,154 @@
+{
+  "relabel_vs_old_valence": {
+    "n": 100,
+    "acc": 0.7,
+    "macro_f1": 0.7071384588318086,
+    "kappa": 0.5467593292038072,
+    "P_negative": 0.95,
+    "R_negative": 0.6551724137931034,
+    "F1_negative": 0.7755102040816326,
+    "n_true_negative": 29,
+    "n_pred_negative": 20,
+    "P_neutral": 0.5660377358490566,
+    "R_neutral": 0.8823529411764706,
+    "F1_neutral": 0.6896551724137931,
+    "n_true_neutral": 34,
+    "n_pred_neutral": 53,
+    "P_positive": 0.7777777777777778,
+    "R_positive": 0.5675675675675675,
+    "F1_positive": 0.65625,
+    "n_true_positive": 37,
+    "n_pred_positive": 27
+  },
+  "relabel_vs_old_valence_crosstab": {
+    "negative": {
+      "negative": 19,
+      "neutral": 0,
+      "positive": 1
+    },
+    "neutral": {
+      "negative": 8,
+      "neutral": 30,
+      "positive": 15
+    },
+    "positive": {
+      "negative": 2,
+      "neutral": 4,
+      "positive": 21
+    }
+  },
+  "relabel_vs_old_arousal": {
+    "n": 100,
+    "acc": 0.93,
+    "macro_f1": 0.7922222222222222,
+    "kappa": 0.6908127208480566,
+    "P_low": 1.0,
+    "R_low": 0.5,
+    "F1_low": 0.6666666666666666,
+    "n_true_low": 6,
+    "n_pred_low": 3,
+    "P_medium": 0.9438202247191011,
+    "R_medium": 0.9767441860465116,
+    "F1_medium": 0.96,
+    "n_true_medium": 86,
+    "n_pred_medium": 89,
+    "P_high": 0.75,
+    "R_high": 0.75,
+    "F1_high": 0.75,
+    "n_true_high": 8,
+    "n_pred_high": 8
+  },
+  "relabel_vs_old_arousal_crosstab": {
+    "high": {
+      "high": 6,
+      "low": 0,
+      "medium": 2
+    },
+    "low": {
+      "high": 0,
+      "low": 3,
+      "medium": 0
+    },
+    "medium": {
+      "high": 2,
+      "low": 3,
+      "medium": 84
+    }
+  },
+  "retained_scorer_vs_final_valence": {
+    "n": 918,
+    "acc": 0.6285403050108932,
+    "macro_f1": 0.569217131742836,
+    "kappa": 0.37882383756925375,
+    "P_negative": 0.24369747899159663,
+    "R_negative": 0.6444444444444445,
+    "F1_negative": 0.35365853658536583,
+    "n_true_negative": 90,
+    "n_pred_negative": 238,
+    "P_neutral": 0.888095238095238,
+    "R_neutral": 0.5846394984326019,
+    "F1_neutral": 0.7051039697542533,
+    "n_true_neutral": 638,
+    "n_pred_neutral": 420,
+    "P_positive": 0.5615384615384615,
+    "R_positive": 0.7684210526315789,
+    "F1_positive": 0.6488888888888888,
+    "n_true_positive": 190,
+    "n_pred_positive": 260
+  },
+  "retained_scorer_vs_final_arousal": {
+    "n": 918,
+    "acc": 0.8387799564270153,
+    "macro_f1": 0.4020425808945447,
+    "kappa": 0.1170552912734929,
+    "P_low": 0.05128205128205128,
+    "R_low": 0.125,
+    "F1_low": 0.07272727272727272,
+    "n_true_low": 16,
+    "n_pred_low": 39,
+    "P_medium": 0.9343246592317225,
+    "R_medium": 0.8891509433962265,
+    "F1_medium": 0.911178247734139,
+    "n_true_medium": 848,
+    "n_pred_medium": 807,
+    "P_high": 0.19444444444444445,
+    "R_high": 0.25925925925925924,
+    "F1_high": 0.2222222222222222,
+    "n_true_high": 54,
+    "n_pred_high": 72
+  },
+  "overall": {
+    "stratum": "ALL",
+    "n": 918,
+    "val_agree": 0.8714596949891068,
+    "aro_agree": 0.9498910675381264,
+    "val_kappa": 0.7074095682613768,
+    "aro_kappa": 0.625026639198693,
+    "val_unresolved": 0.0,
+    "aro_unresolved": 0.0,
+    "final_negative": 0.09803921568627451,
+    "final_neutral": 0.6949891067538126,
+    "final_positive": 0.20697167755991286,
+    "final_low": 0.017429193899782137,
+    "final_medium": 0.9237472766884531,
+    "final_high": 0.058823529411764705,
+    "ambiguous_any": 0.616557734204793
+  },
+  "by_lang_val_agree": {
+    "size": {
+      "code_mixed": 26,
+      "english": 889,
+      "hindi_romanized": 3
+    },
+    "mean": {
+      "code_mixed": 0.7692307692307693,
+      "english": 0.875140607424072,
+      "hindi_romanized": 0.6666666666666666
+    }
+  },
+  "high_conf_share": {
+    "valence": 0.5849673202614379,
+    "arousal": 0.6252723311546841
+  },
+  "n_adjudicated": 153
+}

@@ -1,0 +1,101 @@
+model,fold,n_turns,hosts,macro_f1
+baseline_first_llm_cardiff,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3922128851540616
+baseline_first_llm_cardiff,1,96,Karishma Mehta,0.5516632490316701
+baseline_first_llm_cardiff,2,75,Raj Shamani,0.46892861980224837
+baseline_first_llm_cardiff,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4189656938044035
+baseline_first_llm_cardiff,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.42454212454212453
+baseline_llm2_seed0_trainonly,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3723843206601827
+baseline_llm2_seed0_trainonly,1,96,Karishma Mehta,0.5582828730369714
+baseline_llm2_seed0_trainonly,2,75,Raj Shamani,0.38657114763309447
+baseline_llm2_seed0_trainonly,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4197061803444782
+baseline_llm2_seed0_trainonly,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.4279526903215059
+baseline_majority,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.28697571743929357
+baseline_majority,1,96,Karishma Mehta,0.2691511387163561
+baseline_majority,2,75,Raj Shamani,0.28498727735368956
+baseline_majority,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.2773333333333333
+baseline_majority,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.2809917355371901
+baseline_zeroshot_cardiff_xlmr_multi,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.41349837901562037
+baseline_zeroshot_cardiff_xlmr_multi,1,96,Karishma Mehta,0.4960826210826211
+baseline_zeroshot_cardiff_xlmr_multi,2,75,Raj Shamani,0.32215488215488214
+baseline_zeroshot_cardiff_xlmr_multi,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.45250692869740483
+baseline_zeroshot_cardiff_xlmr_multi,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.4485677796022623
+llm2_valence__S0,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.4014766524647948
+llm2_valence__S0,1,96,Karishma Mehta,0.560632183908046
+llm2_valence__S0,2,75,Raj Shamani,0.4717832560752915
+llm2_valence__S0,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4235897435897436
+llm2_valence__S0,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.39898989898989895
+llm2_valence__S1a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.4158218125960061
+llm2_valence__S1a,1,96,Karishma Mehta,0.5796610169491525
+llm2_valence__S1a,2,75,Raj Shamani,0.44400584795321635
+llm2_valence__S1a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.44353829557713054
+llm2_valence__S1a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.4148148148148148
+llm2_valence__S1b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.4158218125960061
+llm2_valence__S1b,1,96,Karishma Mehta,0.582703886152162
+llm2_valence__S1b,2,75,Raj Shamani,0.44400584795321635
+llm2_valence__S1b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.44353829557713054
+llm2_valence__S1b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.4314947789263263
+llm2_valence__S2a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.4014766524647948
+llm2_valence__S2a,1,96,Karishma Mehta,0.560632183908046
+llm2_valence__S2a,2,75,Raj Shamani,0.4717832560752915
+llm2_valence__S2a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4235897435897436
+llm2_valence__S2a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.39898989898989895
+llm2_valence__S2b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3314028314028314
+llm2_valence__S2b,1,96,Karishma Mehta,0.2691511387163561
+llm2_valence__S2b,2,75,Raj Shamani,0.28498727735368956
+llm2_valence__S2b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.2773333333333333
+llm2_valence__S2b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.2809917355371901
+llm2_valence__S4a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3709395302348826
+llm2_valence__S4a,1,96,Karishma Mehta,0.4720667263770712
+llm2_valence__S4a,2,75,Raj Shamani,0.40105473722494994
+llm2_valence__S4a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4299139063184007
+llm2_valence__S4a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.45909090909090916
+llm2_valence__S6a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.42080200501253134
+llm2_valence__S6a,1,96,Karishma Mehta,0.5724158882053619
+llm2_valence__S6a,2,75,Raj Shamani,0.4581196581196581
+llm2_valence__S6a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.44353829557713054
+llm2_valence__S6a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.40681291243088996
+llm2_valence__S6b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3709395302348826
+llm2_valence__S6b,1,96,Karishma Mehta,0.4720667263770712
+llm2_valence__S6b,2,75,Raj Shamani,0.40105473722494994
+llm2_valence__S6b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.4299139063184007
+llm2_valence__S6b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.45909090909090916
+valence_1783_seed2__S0,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.38921890595318587
+valence_1783_seed2__S0,1,96,Karishma Mehta,0.5888455577221139
+valence_1783_seed2__S0,2,75,Raj Shamani,0.34279918864097364
+valence_1783_seed2__S0,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.43267056530214426
+valence_1783_seed2__S0,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.38255215977907525
+valence_1783_seed2__S1a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3931794433361831
+valence_1783_seed2__S1a,1,96,Karishma Mehta,0.539409194070211
+valence_1783_seed2__S1a,2,75,Raj Shamani,0.29910269192422734
+valence_1783_seed2__S1a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.440087145969499
+valence_1783_seed2__S1a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.40681291243088996
+valence_1783_seed2__S1b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.38921890595318587
+valence_1783_seed2__S1b,1,96,Karishma Mehta,0.5326628352490421
+valence_1783_seed2__S1b,2,75,Raj Shamani,0.34299061504943856
+valence_1783_seed2__S1b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.43267056530214426
+valence_1783_seed2__S1b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.39898989898989895
+valence_1783_seed2__S2a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.38921890595318587
+valence_1783_seed2__S2a,1,96,Karishma Mehta,0.5888455577221139
+valence_1783_seed2__S2a,2,75,Raj Shamani,0.34279918864097364
+valence_1783_seed2__S2a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.43267056530214426
+valence_1783_seed2__S2a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.38255215977907525
+valence_1783_seed2__S2b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.28697571743929357
+valence_1783_seed2__S2b,1,96,Karishma Mehta,0.2691511387163561
+valence_1783_seed2__S2b,2,75,Raj Shamani,0.28498727735368956
+valence_1783_seed2__S2b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.2773333333333333
+valence_1783_seed2__S2b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.2809917355371901
+valence_1783_seed2__S4a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3646812957157785
+valence_1783_seed2__S4a,1,96,Karishma Mehta,0.4176056338028169
+valence_1783_seed2__S4a,2,75,Raj Shamani,0.3452605147520402
+valence_1783_seed2__S4a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.27829313543599254
+valence_1783_seed2__S4a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.31978475600766626
+valence_1783_seed2__S6a,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.38921890595318587
+valence_1783_seed2__S6a,1,96,Karishma Mehta,0.4726037968822349
+valence_1783_seed2__S6a,2,75,Raj Shamani,0.29910269192422734
+valence_1783_seed2__S6a,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.43267056530214426
+valence_1783_seed2__S6a,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.38255215977907525
+valence_1783_seed2__S6b,0,86,"Ranveer A, unknown_ep_024_whisperx_diarized.gender.host_gues",0.3598284191237715
+valence_1783_seed2__S6b,1,96,Karishma Mehta,0.42145178764897073
+valence_1783_seed2__S6b,2,75,Raj Shamani,0.3452605147520402
+valence_1783_seed2__S6b,3,73,"Faye Dsouza, Soha Ali Khan, unknown_ep_121_whisperx_diarized",0.27829313543599254
+valence_1783_seed2__S6b,4,70,"Nikhil Kamath, Pooja Dhingra, Prakhar Gupta, Samdish Bhatia,",0.34602375960866527

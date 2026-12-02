@@ -1,0 +1,50 @@
+{
+  "corpus_turns": 69486,
+  "excluded_by_episode": {
+    "gold": 41900,
+    "": 19264,
+    "test": 5964,
+    "val": 2358
+  },
+  "episodes_excluded": {
+    "test": 35,
+    "val": 18,
+    "gold": 234
+  },
+  "short_turns_lt_min_words": 0,
+  "min_words": 3,
+  "exact_dup_of_heldout": 26,
+  "near_dup_heldout": 0,
+  "near_dup_threshold": 0.92,
+  "eligible": 19238,
+  "eligible_previously_labeled": 4994,
+  "eligible_new": 14244,
+  "eligible_episodes": 131,
+  "eligible_hosts": 17,
+  "eligible_by_dyad": {
+    "MALE->MALE": 16205,
+    "MALE->FEMALE": 2407,
+    "FEMALE->FEMALE": 342,
+    "FEMALE->MALE": 282,
+    "MALE->UNKNOWN": 2
+  },
+  "eligible_by_lang": {
+    "english": 18731,
+    "code_mixed": 462,
+    "hindi_romanized": 43,
+    "devanagari": 2
+  },
+  "eligible_llm2_valence": {
+    "neutral": 12891,
+    "positive": 3240,
+    "negative": 3107
+  },
+  "eligible_llm2_arousal": {
+    "medium": 17829,
+    "high": 705,
+    "low": 704
+  },
+  "eligible_top_host_share": 0.4590394011851544,
+  "eligible_words_total": 1579702,
+  "near_dup_scan": "pilot rows only (--light)"
+}

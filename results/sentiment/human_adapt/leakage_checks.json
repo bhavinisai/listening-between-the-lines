@@ -1,0 +1,21 @@
+{
+  "gold_rows": 400,
+  "gold_hosts": 25,
+  "gold_episodes": 234,
+  "gold_duplicate_texts": 0,
+  "min_negatives_outer_test": 6,
+  "min_negatives_inner_val": 6,
+  "min_negatives_inner_train": 19,
+  "min_positives_inner_val": 11,
+  "gold_text_in_valence_1783_seed2_train": 0,
+  "gold_episode_in_valence_1783_seed2_train": 0,
+  "gold_text_in_llm2_valence_train(train+val)": 1,
+  "gold_episode_in_llm2_valence_train(train+val)": 0,
+  "gold_text_in_llm_test": 1,
+  "gold_episode_in_llm_test": 0,
+  "gold_text_in_llm_val": 1,
+  "gold_episode_in_llm_val": 0,
+  "gold_ids_with_text_overlap": [
+    "s215"
+  ]
+}

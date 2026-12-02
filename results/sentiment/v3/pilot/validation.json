@@ -1,0 +1,42 @@
+[
+  {
+    "run": "results/sentiment/v3/pilot/labels/A_sonnet",
+    "files": 8,
+    "rows": 918,
+    "duplicates": 0,
+    "missing_ids": [],
+    "n_missing": 0,
+    "unexpected_ids": [],
+    "bad_valence": 0,
+    "bad_arousal": 0,
+    "bad_conf": 0,
+    "bad_ambiguity": 0,
+    "valid": true
+  },
+  {
+    "run": "results/sentiment/v3/pilot/labels/B_opus",
+    "files": 8,
+    "rows": 918,
+    "duplicates": 0,
+    "missing_ids": [],
+    "n_missing": 0,
+    "unexpected_ids": [],
+    "bad_valence": 0,
+    "bad_arousal": 0,
+    "bad_conf": 0,
+    "bad_ambiguity": 0,
+    "valid": true
+  },
+  {
+    "run": "results/sentiment/v3/pilot/adjudication",
+    "files": 1,
+    "rows": 153,
+    "duplicates": 0,
+    "missing_ids": [],
+    "n_missing": 0,
+    "unexpected_ids": [],
+    "bad_valence": 0,
+    "bad_arousal": 0,
+    "valid": true
+  }
+]

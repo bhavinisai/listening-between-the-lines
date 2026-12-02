@@ -1,0 +1,77 @@
+scorer,test,spec,term,effect,ci_lo,ci_hi,p,scale,n,n_clusters,note
+gold_tuned,mirroring_guest,A,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.046421007333698985,-0.08178928352369988,-0.011052731143698098,0.010096461482794602,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+gold_tuned,mirroring_guest,B,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.053100442047220184,-0.08834845409673045,-0.017852429997709918,0.0031500616432488544,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+gold_tuned,mirroring_guest,C,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.05310044204722018,-0.08854230418361984,-0.01765857991082051,0.003318833159219088,coefficient,30172,35,between-host slope comparison; host FE adjust intercepts only
+gold_tuned,valence_drop,A,"C(prev_gender, Treatment('female'))[T.male]",0.9621949893399137,0.9057838595868547,1.0221193364310117,0.2112132425332489,odds ratio,60448,414,
+gold_tuned,valence_drop,B,"C(prev_gender, Treatment('female'))[T.male]",0.9529441806403643,0.8922473067518335,1.0177700784799475,0.15116457455126706,odds ratio,60448,414,
+gold_tuned,valence_drop,C,"C(prev_gender, Treatment('female'))[T.male]",0.9529441806403602,0.9024263934417667,1.0062899511980277,0.08285182964666819,odds ratio,60448,35,
+gold_tuned,arousal_step,A,"C(prev_gender, Treatment('female'))[T.male]",0.951363696681899,0.8963251280140058,1.0097818917223367,0.10103837013003507,odds ratio,60448,414,
+gold_tuned,arousal_step,B,"C(prev_gender, Treatment('female'))[T.male]",0.928036431585169,0.8754705184657232,0.9837585620343813,0.012058858808840615,odds ratio,60448,414,
+gold_tuned,arousal_step,C,"C(prev_gender, Treatment('female'))[T.male]",0.9280364315851696,0.8114607763916617,1.0613595178057518,0.2754994967199851,odds ratio,60448,35,
+gold_tuned,recovery_host,A,C(resp_role)[T.HOST],0.7628664756280767,0.6586464547804186,0.8835776089180046,0.0003044125471219666,odds ratio,4876,402,
+gold_tuned,recovery_resp_male,A,"C(resp_gender, Treatment('female'))[T.male]",0.9003188743306578,0.7145745330544537,1.1343450374745634,0.37307703324783936,odds ratio,4876,402,
+gold_tuned,recovery_host,B,C(resp_role)[T.HOST],0.7521757002735563,0.6465385500713604,0.8750727764331597,0.00022574225107789997,odds ratio,4876,402,
+gold_tuned,recovery_resp_male,B,"C(resp_gender, Treatment('female'))[T.male]",0.869417172199828,0.68209805539698,1.1081782352773617,0.25834942834587793,odds ratio,4876,402,
+gold_tuned,recovery_host,C,C(resp_role)[T.HOST],0.746300320691327,0.5082553877035442,1.0958352476704967,0.13542203974324568,odds ratio,4876,34,
+gold_tuned,recovery_resp_male,C,"C(resp_gender, Treatment('female'))[T.male]",0.8829987151060669,0.553619660922023,1.4083436444082202,0.6013835869518083,odds ratio,4876,34,
+gold_tuned,guest_tone_guest_female,A,guest_female,0.036799828658563384,0.014062780293386888,0.05953687702373988,0.0015126129981720467,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+gold_tuned,guest_tone_guest_female,B,guest_female,0.025375482764839752,0.002819168239246519,0.04793179729043298,0.02745635725631891,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+gold_tuned,guest_tone_guest_female,C,guest_female,0.025375482764839752,0.010660923175127035,0.04009004235455247,0.0007247266083650906,coefficient,414,35,"episode mean guest valence; A adjusts host gender, B/C within host"
+gold_tuned,guest_tone_host_female,C,host_female,0.0419964457836548,-0.032619843132432436,0.11661273469974204,0.26996159629348004,coefficient,414,35,between-host only (not identifiable with host FE)
+zero_shot,mirroring_guest,A,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.03342862669280911,-0.06935840514129989,0.002501151755681663,0.06821861200822159,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+zero_shot,mirroring_guest,B,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.0420428018363374,-0.0767432554511726,-0.007342348221502204,0.01756222521609141,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+zero_shot,mirroring_guest,C,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.04204280183633738,-0.08648778476862927,0.0024021810959545115,0.06372984736478715,coefficient,30172,35,between-host slope comparison; host FE adjust intercepts only
+zero_shot,valence_drop,A,"C(prev_gender, Treatment('female'))[T.male]",0.9566507082214742,0.9073458192997439,1.008634809434567,0.1006868043343729,odds ratio,60448,414,
+zero_shot,valence_drop,B,"C(prev_gender, Treatment('female'))[T.male]",0.9125478082144768,0.862696191680834,0.9652801418475835,0.0014086349257001894,odds ratio,60448,414,
+zero_shot,valence_drop,C,"C(prev_gender, Treatment('female'))[T.male]",0.9125478082144715,0.8576552478876291,0.9709536603758329,0.003836955557601833,odds ratio,60448,35,
+zero_shot,arousal_step,A,"C(prev_gender, Treatment('female'))[T.male]",0.951363696681899,0.8963251280140058,1.0097818917223367,0.10103837013003507,odds ratio,60448,414,
+zero_shot,arousal_step,B,"C(prev_gender, Treatment('female'))[T.male]",0.928036431585169,0.8754705184657232,0.9837585620343813,0.012058858808840615,odds ratio,60448,414,
+zero_shot,arousal_step,C,"C(prev_gender, Treatment('female'))[T.male]",0.9280364315851696,0.8114607763916617,1.0613595178057518,0.2754994967199851,odds ratio,60448,35,
+zero_shot,recovery_host,A,C(resp_role)[T.HOST],1.1798189479569234,1.1001874561001566,1.2652141616777917,3.517434359845164e-06,odds ratio,20615,414,
+zero_shot,recovery_resp_male,A,"C(resp_gender, Treatment('female'))[T.male]",0.7772932897800922,0.6976759318453429,0.8659964186224655,4.888124128705783e-06,odds ratio,20615,414,
+zero_shot,recovery_host,B,C(resp_role)[T.HOST],1.176993385057543,1.0963082883669941,1.2636166698444893,6.8670983661248095e-06,odds ratio,20615,414,
+zero_shot,recovery_resp_male,B,"C(resp_gender, Treatment('female'))[T.male]",0.8297617642901439,0.7372782099344666,0.9338463773927221,0.001966881884499867,odds ratio,20615,414,
+zero_shot,recovery_host,C,C(resp_role)[T.HOST],1.1769933850575418,1.0556282663569005,1.3123117982148138,0.0033354439013285383,odds ratio,20615,35,
+zero_shot,recovery_resp_male,C,"C(resp_gender, Treatment('female'))[T.male]",0.8297617642901451,0.7476232398493358,0.9209245362900232,0.0004499191474526077,odds ratio,20615,35,
+zero_shot,guest_tone_guest_female,A,guest_female,0.07912965896852041,0.041528267983612935,0.11673104995342788,3.712322739770198e-05,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+zero_shot,guest_tone_guest_female,B,guest_female,0.06498145131710018,0.029489215308290496,0.10047368732590986,0.0003325947740501183,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+zero_shot,guest_tone_guest_female,C,guest_female,0.06498145131710018,0.021023446350564697,0.10893945628363566,0.0037627728572720517,coefficient,414,35,"episode mean guest valence; A adjusts host gender, B/C within host"
+zero_shot,guest_tone_host_female,C,host_female,0.0640523709860843,-0.07556375239599944,0.20366849436816803,0.3685467926623561,coefficient,414,35,between-host only (not identifiable with host FE)
+llm_first,mirroring_guest,A,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.07405633247762641,-0.11703385852218981,-0.031078806433063023,0.0007318622357851969,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+llm_first,mirroring_guest,B,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.07327194806862303,-0.11860434008745183,-0.027939556049794236,0.001534915170041326,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+llm_first,mirroring_guest,C,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.07327194806862297,-0.13855585847993512,-0.007988037657310834,0.027819487483501597,coefficient,30172,35,between-host slope comparison; host FE adjust intercepts only
+llm_first,valence_drop,A,"C(prev_gender, Treatment('female'))[T.male]",0.8722415269297182,0.8074828876789646,0.9421936896861696,0.0005149883765251935,odds ratio,60448,414,
+llm_first,valence_drop,B,"C(prev_gender, Treatment('female'))[T.male]",0.8759248884596507,0.7943016960354643,0.9659357572223981,0.007943641811629813,odds ratio,60448,414,
+llm_first,valence_drop,C,"C(prev_gender, Treatment('female'))[T.male]",0.8759248884596267,0.7971353251398529,0.9625020821758223,0.005873800342490425,odds ratio,60448,35,
+llm_first,arousal_step,A,"C(prev_gender, Treatment('female'))[T.male]",0.8574284824245872,0.7748491234114863,0.9488087167680886,0.002910541792121297,odds ratio,60448,414,
+llm_first,arousal_step,B,"C(prev_gender, Treatment('female'))[T.male]",0.7976929880386073,0.698826127195446,0.910547099490456,0.000813787743378697,odds ratio,60448,414,
+llm_first,arousal_step,C,"C(prev_gender, Treatment('female'))[T.male]",0.7976929880386181,0.6891168880795914,0.9233761560237459,0.002462545382971048,odds ratio,60448,35,
+llm_first,recovery_host,A,C(resp_role)[T.HOST],2.466613570120612,2.257093407717947,2.695582949070156,2.0310803506891483e-88,odds ratio,13129,411,
+llm_first,recovery_resp_male,A,"C(resp_gender, Treatment('female'))[T.male]",0.9250593582276055,0.8125319702885709,1.0531706413232638,0.23913754446135527,odds ratio,13129,411,
+llm_first,recovery_host,B,C(resp_role)[T.HOST],2.4544098254536437,2.2418323426238045,2.6871445632873887,4.650749723034269e-84,odds ratio,13129,411,
+llm_first,recovery_resp_male,B,"C(resp_gender, Treatment('female'))[T.male]",0.9002110169654035,0.7735725090896406,1.0475810160569967,0.17412692330764756,odds ratio,13129,411,
+llm_first,recovery_host,C,C(resp_role)[T.HOST],2.4544098254536495,2.12821463123261,2.830601529975567,5.450009487826687e-35,odds ratio,13129,35,
+llm_first,recovery_resp_male,C,"C(resp_gender, Treatment('female'))[T.male]",0.9002110169654025,0.7254798948014007,1.117025958779636,0.3396665444002487,odds ratio,13129,35,
+llm_first,guest_tone_guest_female,A,guest_female,0.10023863947908918,0.05341972754431821,0.14705755141386015,2.712716175502492e-05,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm_first,guest_tone_guest_female,B,guest_female,0.08622281256701424,0.04119247373010011,0.13125315140392835,0.0001747641358829234,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm_first,guest_tone_guest_female,C,guest_female,0.08622281256701424,0.05102789649760236,0.12141772863642611,1.572956001968775e-06,coefficient,414,35,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm_first,guest_tone_host_female,C,host_female,0.08123289482764126,-0.0817114276389066,0.24417721729418912,0.32850878291434404,coefficient,414,35,between-host only (not identifiable with host FE)
+llm2_final,mirroring_guest,A,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.09034076931610809,-0.1348372990118747,-0.04584423962034149,6.909974793695451e-05,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+llm2_final,mirroring_guest,B,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.08758098757787125,-0.13288856634162366,-0.04227340881411885,0.00015141193413304642,coefficient,30172,414,between-host slope comparison; host FE adjust intercepts only
+llm2_final,mirroring_guest,C,"v_prev:C(prev_gender, Treatment('female'))[T.male]",-0.08758098757787126,-0.1541135013701801,-0.021048473785562433,0.009877946092037296,coefficient,30172,35,between-host slope comparison; host FE adjust intercepts only
+llm2_final,valence_drop,A,"C(prev_gender, Treatment('female'))[T.male]",0.8411790693453557,0.7798641376964054,0.9073147391990664,7.5035271943691975e-06,odds ratio,60448,414,
+llm2_final,valence_drop,B,"C(prev_gender, Treatment('female'))[T.male]",0.8824963383429154,0.7988150320527659,0.9749438304726463,0.013923568274360667,odds ratio,60448,414,
+llm2_final,valence_drop,C,"C(prev_gender, Treatment('female'))[T.male]",0.882496338342884,0.7794059148213096,0.9992223209739811,0.04857821205600839,odds ratio,60448,35,
+llm2_final,arousal_step,A,"C(prev_gender, Treatment('female'))[T.male]",0.974544522254115,0.8814319597915152,1.0774932940713224,0.6147802879427675,odds ratio,60448,414,
+llm2_final,arousal_step,B,"C(prev_gender, Treatment('female'))[T.male]",0.8198757821717134,0.7170238651851989,0.9374810669907874,0.0036844735226420123,odds ratio,60448,414,
+llm2_final,arousal_step,C,"C(prev_gender, Treatment('female'))[T.male]",0.8198757821717001,0.7190502939211537,0.9348390562863266,0.0030126949249017205,odds ratio,60448,35,
+llm2_final,recovery_host,A,C(resp_role)[T.HOST],2.236150223309392,2.0226844235174095,2.472144326157958,1.080778878615751e-55,odds ratio,11049,412,
+llm2_final,recovery_resp_male,A,"C(resp_gender, Treatment('female'))[T.male]",0.8751740226022436,0.748759175435057,1.022931798321882,0.09390555607400491,odds ratio,11049,412,
+llm2_final,recovery_host,B,C(resp_role)[T.HOST],2.206653599959748,1.991731918925825,2.444766820246282,9.006209487032997e-52,odds ratio,11049,412,
+llm2_final,recovery_resp_male,B,"C(resp_gender, Treatment('female'))[T.male]",0.8684466603059395,0.732455545699681,1.029686519850277,0.10452208026427454,odds ratio,11049,412,
+llm2_final,recovery_host,C,C(resp_role)[T.HOST],2.200858658052509,1.7907705994818626,2.7048572464424976,6.469827814243743e-14,odds ratio,11049,35,
+llm2_final,recovery_resp_male,C,"C(resp_gender, Treatment('female'))[T.male]",0.8955293792373008,0.7548044844659125,1.0624908642992608,0.20585622177357588,odds ratio,11049,35,
+llm2_final,guest_tone_guest_female,A,guest_female,0.09139117365365869,0.04641112234314586,0.13637122496417153,6.82346818901113e-05,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm2_final,guest_tone_guest_female,B,guest_female,0.0764929462145792,0.033031346576007474,0.1199545458531509,0.0005613679727012579,coefficient,414,414,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm2_final,guest_tone_guest_female,C,guest_female,0.0764929462145792,0.035951423491670936,0.11703446893748745,0.00021722840531709095,coefficient,414,35,"episode mean guest valence; A adjusts host gender, B/C within host"
+llm2_final,guest_tone_host_female,C,host_female,0.07213775709948102,-0.08311614470209212,0.22739165890105417,0.3624525287193864,coefficient,414,35,between-host only (not identifiable with host FE)

@@ -1,0 +1,62 @@
+{
+ "run_directories": 78,
+ "names": 28,
+ "distinct_configurations": 25,
+ "unique_results": 71,
+ "duplicate_groups": [
+  [
+   "A_rev_valence_s1",
+   "C_wcesqrt_valence_s1"
+  ],
+  [
+   "D_large_T5k_arousal_s0",
+   "L_T5k_arousal_s0"
+  ],
+  [
+   "D_large_T5k_valence_s0",
+   "L_T5k_valence_s0"
+  ],
+  [
+   "D_large_T5k_arousal_s1",
+   "L_T5k_arousal_s1"
+  ],
+  [
+   "A_rev_valence_s2",
+   "C_wcesqrt_valence_s2"
+  ],
+  [
+   "A_rev_valence_s0",
+   "C_wcesqrt_valence_s0"
+  ],
+  [
+   "D_large_T5k_valence_s1",
+   "L_T5k_valence_s1"
+  ]
+ ],
+ "deployed_valence": {
+  "path": "models/llm2_valence",
+  "architecture": [
+   "XLMRobertaForSequenceClassification"
+  ],
+  "layers": 12
+ },
+ "deployed_arousal": {
+  "path": "models/llm2_arousal",
+  "architecture": [
+   "XLMRobertaForSequenceClassification"
+  ],
+  "layers": 12
+ },
+ "deployed_variants": {
+  "valence": {
+   "chosen": "no_context",
+   "n_train": 1782,
+   "n_val": 256
+  },
+  "arousal": {
+   "chosen": "context",
+   "n_train": 1783,
+   "n_val": 256
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "scorer": "zero_shot",
+ "turns": 69486,
+ "sd_valence": 0.541124467057031,
+ "sd_arousal": 0.24347416822571513,
+ "pairs_all": 69068,
+ "pairs_cross": 60448,
+ "pairs_same": 8620,
+ "pairs_cross_strict": 59434,
+ "pairs_unknown_gender": 0,
+ "matches_original_pairs": true,
+ "guest_tone_same_episodes_as_original": true,
+ "guest_tone_host_means_exact_signflip_p": 0.21875,
+ "guest_tone_unweighted_host_mean_diff": 0.034051546274737034,
+ "guest_tone_hosts_positive": "5/8",
+ "valence_mirror_host_level_perm": {
+  "female_minus_male": 0.03461041276553625,
+  "p_exact": 0.31746031746031744,
+  "female_hosts": 4,
+  "male_hosts": 5
+ },
+ "arousal_mirror_host_level_perm": {
+  "female_minus_male": 0.0016239113588015774,
+  "p_exact": 0.9523809523809523,
+  "female_hosts": 4,
+  "male_hosts": 5
+ },
+ "recovery_label": {
+  "original (all)": {
+   "n": 20615,
+   "immediate": 0.5752122241086588
+  },
+  "cross-speaker": {
+   "n": 18215,
+   "immediate": 0.5762283832006588
+  },
+  "same-speaker": {
+   "n": 2400,
+   "immediate": 0.5675
+  },
+  "cross-speaker, strictly adjacent": {
+   "n": 17951,
+   "immediate": 0.5753996991811041
+  }
+ },
+ "recovery_thr": {
+  "original (all)": {
+   "n": 20615,
+   "immediate": 0.5752122241086588
+  },
+  "cross-speaker": {
+   "n": 18215,
+   "immediate": 0.5762283832006588
+  },
+  "same-speaker": {
+   "n": 2400,
+   "immediate": 0.5675
+  },
+  "cross-speaker, strictly adjacent": {
+   "n": 17951,
+   "immediate": 0.5753996991811041
+  }
+ }
+}

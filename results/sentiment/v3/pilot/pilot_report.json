@@ -1,0 +1,46 @@
+{
+  "n": 918,
+  "by_stratum": {
+    "random": 149,
+    "neg": 130,
+    "disagree": 120,
+    "aro_high": 110,
+    "aro_low": 110,
+    "pos": 99,
+    "relabel_old_unanimous": 60,
+    "neu": 60,
+    "relabel_old_split": 40,
+    "aro_med": 40
+  },
+  "episodes": 123,
+  "hosts": 17,
+  "max_host_share": 0.2559912854030501,
+  "by_dyad": {
+    "MALE->MALE": 761,
+    "FEMALE->FEMALE": 58,
+    "MALE->FEMALE": 57,
+    "FEMALE->MALE": 42
+  },
+  "by_lang": {
+    "english": 889,
+    "code_mixed": 26,
+    "hindi_romanized": 3
+  },
+  "truncated": 204,
+  "chunk_size": 118,
+  "near_dup_dropped": 1,
+  "max_cos_heldout_max": 0.913005530834198,
+  "seed": 20261127,
+  "ep_cap": 12,
+  "host_cap": 0.25,
+  "llm2_val_dist": {
+    "neutral": 420,
+    "positive": 260,
+    "negative": 238
+  },
+  "llm2_aro_dist": {
+    "medium": 807,
+    "high": 72,
+    "low": 39
+  }
+}

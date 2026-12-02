@@ -1,0 +1,27 @@
+{
+ "scorer": "retained_temp",
+ "turns": 69486,
+ "sd_valence": 0.28757290872366087,
+ "sd_arousal": 0.11926437035134994,
+ "pairs_all": 69068,
+ "pairs_cross": 60448,
+ "pairs_same": 8620,
+ "pairs_cross_strict": 59434,
+ "pairs_unknown_gender": 0,
+ "guest_tone_same_episodes_as_original": true,
+ "guest_tone_host_means_exact_signflip_p": 0.0078125,
+ "guest_tone_unweighted_host_mean_diff": 0.04313383543518174,
+ "guest_tone_hosts_positive": "8/8",
+ "valence_mirror_host_level_perm": {
+  "female_minus_male": 0.07057632981127598,
+  "p_exact": 0.15873015873015872,
+  "female_hosts": 4,
+  "male_hosts": 5
+ },
+ "arousal_mirror_host_level_perm": {
+  "female_minus_male": 0.018994422376951536,
+  "p_exact": 0.6507936507936508,
+  "female_hosts": 4,
+  "male_hosts": 5
+ }
+}

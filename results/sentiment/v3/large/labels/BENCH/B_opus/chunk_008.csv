@@ -1,0 +1,7 @@
+item_id,valence,valence_conf,arousal,arousal_conf,ambiguity
+v3L_20439,negative,2,medium,2,question
+v3L_20454,neutral,2,medium,3,topic_vs_tone
+v3L_20462,positive,2,medium,2,sarcasm_humor
+v3L_20480,positive,1,high,2,sarcasm_humor
+v3L_20517,neutral,3,medium,3,disagreement
+v3L_20518,neutral,2,medium,3,topic_vs_tone

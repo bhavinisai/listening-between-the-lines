@@ -1,0 +1,42 @@
+A_orig_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 0
+A_rev_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 0
+C_ce_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --seed 0
+C_wce_inv_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_inv --seed 0
+C_focal_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss focal --seed 0
+C_wcesqrt_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 0
+C_balsamp_valence_s0	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --sampler balanced --seed 0
+A_orig_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 1
+A_rev_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 1
+C_ce_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --seed 1
+C_wce_inv_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_inv --seed 1
+C_focal_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss focal --seed 1
+C_wcesqrt_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 1
+C_balsamp_valence_s1	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --sampler balanced --seed 1
+A_orig_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 2
+A_rev_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 2
+C_ce_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --seed 2
+C_wce_inv_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_inv --seed 2
+C_focal_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss focal --seed 2
+C_wcesqrt_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss wce_sqrt --seed 2
+C_balsamp_valence_s2	--task valence --train_csv results/sentiment/v3/large/datasets/train_T2k_valence_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_valence.csv --loss ce --sampler balanced --seed 2
+A_orig_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 0
+A_rev_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 0
+C_ce_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --seed 0
+C_wce_inv_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_inv --seed 0
+C_focal_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss focal --seed 0
+C_wcesqrt_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 0
+C_balsamp_arousal_s0	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --sampler balanced --seed 0
+A_orig_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 1
+A_rev_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 1
+C_ce_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --seed 1
+C_wce_inv_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_inv --seed 1
+C_focal_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss focal --seed 1
+C_wcesqrt_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 1
+C_balsamp_arousal_s1	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --sampler balanced --seed 1
+A_orig_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_original_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 2
+A_rev_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised_matched.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 2
+C_ce_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --seed 2
+C_wce_inv_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_inv --seed 2
+C_focal_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss focal --seed 2
+C_wcesqrt_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss wce_sqrt --seed 2
+C_balsamp_arousal_s2	--task arousal --train_csv results/sentiment/v3/large/datasets/train_T2k_arousal_revised.csv --dev_csv results/sentiment/v3/large/datasets/dev_arousal.csv --loss ce --sampler balanced --seed 2
