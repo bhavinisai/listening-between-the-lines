@@ -18,7 +18,7 @@ Writes data/outputs/overlap/<stem>_overlap_diarization.json:
    "exclusive_diarization": [{"start", "end", "speaker"}, ...]}   # without
 
 Usage:
-  python src/interruptions/overlap_diarization.py data/raw_audio/ep_001.wav \
+  python src/interruptions/overlap_diarization.py data/raw_audio/ep_198.wav \
       --output_dir data/outputs/overlap --hf_token "$HF_TOKEN"
 """
 

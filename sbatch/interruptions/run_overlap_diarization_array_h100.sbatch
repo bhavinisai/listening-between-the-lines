@@ -1,6 +1,6 @@
 #!/bin/bash
-#SBATCH -p sporc-gpu
-#SBATCH --gres=gpu:h100:1
+#SBATCH -p debug
+#SBATCH --gres=gpu:a100:1
 #SBATCH --mem=32G
 #SBATCH --cpus-per-task=4
 #SBATCH --time=02:00:00

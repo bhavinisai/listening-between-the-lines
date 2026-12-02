@@ -69,8 +69,8 @@ The next step involved identifying the host and guest in each transcript, which 
 Each analysis was developed and tested on RIT's computing cluster before it was committed to the GitHub repository. The code was only pushed after the results
  were checked and the analysis was working as we expected. Due to this workflow, the commits show a complete part of the analysis rather than step-by-step changes.
 
-In the last month, we made \textbf{12 commits} to the shared GitHub repository
-(\textbf{11 commits with project work} and \textbf{1 merge commit.} These commits added 5,150 lines of code, deleted 301, and edited 270. For each commit, the number of lines written, deleted and edited is shown as \textbf{(written/deleted/edited)}.
+Between 13 August and 1 November 2026, we made \textbf{18 commits} to the shared GitHub repository
+(\textbf{16 commits with project work} and \textbf{2 merge commits}). These commits added 13,356 lines of code, deleted 343, and edited 311. For each commit, the number of lines written, deleted and edited is shown as \textbf{(written/deleted/edited)}.
 
 \begin{itemize}
     \item \textbf{Commit 1:} Created a balanced dataset of \textbf{200 episodes}, with \textbf{50 episodes in each host--guest gender group}, and calculated speaking measures for each episode \textbf{(125/0/0)}.
@@ -96,6 +96,18 @@ In the last month, we made \textbf{12 commits} to the shared GitHub repository
     \item \textbf{Commit 11:} Extended topic analysis to \textbf{414 episodes} and \textbf{42,320 speaker exchanges} \textbf{(362/183/183)}.
 
     \item \textbf{Commit 12:} Merged the work, with no new code.
+
+    \item \textbf{Commit 13:} Reorganized the code, cluster scripts and results into one folder per analysis, moved the first-version scripts into an archive folder, and added scripts that produce the report figures and statistical tests for speaking time, conversational style and dialogue acts \textbf{(787/13/13)}.
+
+    \item \textbf{Commit 14:} Merged the work, with no new code.
+
+    \item \textbf{Commit 15:} Extended the question-type analysis to all \textbf{418 episodes} and added a test of whether question types differ by guest gender \textbf{(171/10/9)}.
+
+    \item \textbf{Commit 16:} Hand-labeled a test set of questions and measured the accuracy of the question-type classifier against it (\textbf{68\% accuracy}) \textbf{(131/0/0)}.
+
+    \item \textbf{Commit 17:} Added the sentiment analysis (LLM labeling, training and evaluating the valence and arousal models, scoring all episodes, and measuring mirroring, escalation and recovery), a revised topic-control analysis checked against human labels, and a second version of the question-type classifier with a new training set \textbf{(6,247/0/0)}.
+
+    \item \textbf{Commit 18:} Added the interruption analysis for episodes 331--418: detecting overlapping speech on the GPU cluster, classifying each overlap, statistical tests by gender dyad and report figures. Also updated the plotting scripts for speaking time, conversational style and dialogue acts \textbf{(870/19/19)}.
 \end{itemize}
 
 \section*{Dataset}

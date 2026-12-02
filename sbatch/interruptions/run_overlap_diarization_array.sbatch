@@ -7,7 +7,7 @@
 #SBATCH --job-name=overlap_diar
 #SBATCH --output=logs/overlap_diar_%A_%a.out
 #SBATCH --error=logs/overlap_diar_%A_%a.err
-#SBATCH --array=1-418
+#SBATCH --array=150-205
 
 # Overlap-preserving diarization for episode N = line N of episode_list.txt (ep_NNN).
 # If data/raw_audio/ep_NNN.wav is missing it is downloaded first.

@@ -10,9 +10,11 @@ python src/youtube_audio_scraper.py --channel UCneyi-aYq4VIBYIAQgWmk_w --max-res
 
 python src/youtube_audio_scraper.py --id-file new_episodes.txt --output data/raw_audio
 
-python src/transcript_creation/youtube_audio_scraper.py --url "https://www.youtube.com/watch?v=glCkSw1bCa8" --output data/raw_audio --filename ep_419
+python src/transcript_creation/youtube_audio_scraper.py --url "https://www.youtube.com/watch?v=nPY83K0-gR4" --output data/raw_audio --filename ep_302
 
-ffmpeg -i data/raw_audio/ep_011.wav -ss 00:24:45 -to 00:25:30 data/raw_audio/host/ep_011_speaker00_clip.wav
+ffmpeg -i data/raw_audio/ep_199.wav -ss 00:24:45 -to 00:25:30 data/raw_audio/host/ep_199_speaker00_clip.wav
+
+yt-dlp -x --audio-format wav -o "ep_307.%(ext)s" https://www.youtube.com/watch?v=xG22R-Jn_TI
 
 '''
 
