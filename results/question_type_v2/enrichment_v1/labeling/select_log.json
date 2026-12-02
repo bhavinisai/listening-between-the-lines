@@ -1,0 +1,67 @@
+{
+  "seed": 20261126,
+  "guideline": "documentation/question_type_labeling_v2.md",
+  "guideline_sha256": "29d12eb1592b90354d93665f161b7ed4bde84e07ac6e4a4f3e5d87d323332944",
+  "n_new": 450,
+  "new_by_stratum": {
+    "proto_rank1-400": 241,
+    "score_rank1-400": 87,
+    "v1_rank1-400": 70,
+    "proto_rank401-800": 34,
+    "lex_rank1-400": 18
+  },
+  "new_hosts": {
+    "Raj Shamani": 158,
+    "Karishma Mehta": 101,
+    "Ranveer A": 90,
+    "Prakhar Gupta": 30,
+    "Pooja Dhingra": 20,
+    "Nikhil Kamath": 16,
+    "unknown_ep_327_whisperx_diarized.gender.host_guest": 4,
+    "unknown_ep_123_whisperx_diarized.gender.host_guest": 4,
+    "unknown_ep_324_whisperx_diarized.gender.host_guest": 3,
+    "unknown_ep_116_whisperx_diarized.gender.host_guest": 3,
+    "unknown_ep_124_whisperx_diarized.gender.host_guest": 3,
+    "unknown_ep_115_whisperx_diarized.gender.host_guest": 3,
+    "Soha Ali Khan": 3,
+    "unknown_ep_291_whisperx_diarized.gender.host_guest": 2,
+    "unknown_ep_323_whisperx_diarized.gender.host_guest": 2,
+    "unknown_ep_298_whisperx_diarized.gender.host_guest": 2,
+    "unknown_ep_326_whisperx_diarized.gender.host_guest": 2,
+    "unknown_ep_011_whisperx_diarized.gender.host_guest": 2,
+    "unknown_ep_045_whisperx_diarized.gender.host_guest": 2
+  },
+  "new_folds": {
+    "0": 101,
+    "1": 48,
+    "2": 53,
+    "3": 90,
+    "4": 158
+  },
+  "n_ref": 60,
+  "ref_by_class": {
+    "closed": 10,
+    "open": 10,
+    "leading": 10,
+    "personal": 10,
+    "professional": 10,
+    "challenge": 10
+  },
+  "ref_folds": {
+    "0": 13,
+    "1": 12,
+    "2": 11,
+    "3": 12,
+    "4": 12
+  },
+  "n_qc": 235,
+  "qc_folds": {
+    "0": 55,
+    "1": 31,
+    "2": 19,
+    "3": 46,
+    "4": 84
+  },
+  "pass_A_rows": 745,
+  "pass_B_rows": 510
+}

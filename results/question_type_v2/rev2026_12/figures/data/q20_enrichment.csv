@@ -1,0 +1,21 @@
+source,stratum,type,hits,n,share,lo,hi,panel,metric,comparison,a,b,diff
+pilot,professional_proto_top,professional,13.0,25.0,0.52,0.3349851695035678,0.6996871404588704,professional,,,,,
+pilot,professional_combo_top,professional,9.0,25.0,0.36,0.2024788077445822,0.5548150225183515,professional,,,,,
+pilot,professional_v1_top,professional,8.0,25.0,0.32,0.1720519030690798,0.5158973072689776,professional,,,,,
+pilot,professional_lex_top,professional,8.0,25.0,0.32,0.1720519030690798,0.5158973072689776,professional,,,,,
+pilot,professional_knn_top,professional,7.0,25.0,0.28,0.1428385385095655,0.4757660519036158,professional,,,,,
+pilot,control_random,professional,0.0,40.0,0.0,0.0,0.0876216011972866,professional,,,,,
+full,proto_rank1-400,professional,75.0,241.0,0.3112033195020747,0.2560971701506587,0.3722337488108948,professional,,,,,
+full,score_rank1-400,professional,33.0,87.0,0.3793103448275862,0.2845042271336968,0.4843237917838494,professional,,,,,
+full,v1_rank1-400,professional,14.0,70.0,0.2,0.1230473924836295,0.3081664449625306,professional,,,,,
+full,lex_rank1-400,professional,2.0,18.0,0.1111111111111111,0.0310195226456123,0.3279976513017881,professional,,,,,
+pilot,challenge_proto_top,challenge,1.0,25.0,0.04,0.0070962335019872,0.1954406373619374,challenge,,,,,
+pilot,challenge_combo_top,challenge,1.0,25.0,0.04,0.0070962335019872,0.1954406373619374,challenge,,,,,
+pilot,challenge_v1_top,challenge,2.0,25.0,0.08,0.0222204012848475,0.2496610895039532,challenge,,,,,
+pilot,challenge_lex_top,challenge,0.0,25.0,0.0,0.0,0.1331922509390485,challenge,,,,,
+pilot,challenge_knn_top,challenge,0.0,25.0,0.0,0.0,0.1331922509390485,challenge,,,,,
+pilot,control_random,challenge,1.0,40.0,0.025,0.0044268315026813,0.1288136896347409,challenge,,,,,
+,,,,,,0.0011718749999999,0.0324190129579267,B1-B0,accuracy,enrichment (ensembles),B1 ensemble,B0 ensemble,0.0191246781905112
+,,,,,,-0.0016329239630171,0.0283046985140545,B1-B0,macro_f1,enrichment (ensembles),B1 ensemble,B0 ensemble,0.0141589839765181
+,,,,,,-0.0096308920931114,0.0627712088934327,B1-B0,F1_professional,enrichment (ensembles),B1 ensemble,B0 ensemble,0.0418408790770687
+,,,,,,-0.0387171208197496,0.0514893034252104,B1-B0,F1_challenge,enrichment (ensembles),B1 ensemble,B0 ensemble,-0.0174369747899159

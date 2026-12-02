@@ -1,0 +1,793 @@
+dataset,subset,model,true,pred,n
+test,all 797,B1,closed,closed,244.0
+test,all 797,B1,closed,open,25.0
+test,all 797,B1,closed,leading,17.0
+test,all 797,B1,closed,personal,29.0
+test,all 797,B1,closed,professional,21.0
+test,all 797,B1,closed,challenge,2.0
+test,all 797,B1,open,closed,4.0
+test,all 797,B1,open,open,107.0
+test,all 797,B1,open,leading,1.0
+test,all 797,B1,open,personal,14.0
+test,all 797,B1,open,professional,11.0
+test,all 797,B1,open,challenge,3.0
+test,all 797,B1,leading,closed,8.0
+test,all 797,B1,leading,open,1.0
+test,all 797,B1,leading,leading,84.0
+test,all 797,B1,leading,personal,2.0
+test,all 797,B1,leading,professional,3.0
+test,all 797,B1,leading,challenge,4.0
+test,all 797,B1,personal,closed,13.0
+test,all 797,B1,personal,open,7.0
+test,all 797,B1,personal,leading,4.0
+test,all 797,B1,personal,personal,78.0
+test,all 797,B1,personal,professional,13.0
+test,all 797,B1,personal,challenge,1.0
+test,all 797,B1,professional,closed,9.0
+test,all 797,B1,professional,open,8.0
+test,all 797,B1,professional,leading,2.0
+test,all 797,B1,professional,personal,9.0
+test,all 797,B1,professional,professional,43.0
+test,all 797,B1,professional,challenge,2.0
+test,all 797,B1,challenge,closed,8.0
+test,all 797,B1,challenge,open,9.0
+test,all 797,B1,challenge,leading,1.0
+test,all 797,B1,challenge,personal,1.0
+test,all 797,B1,challenge,professional,2.0
+test,all 797,B1,challenge,challenge,7.0
+test,all 797,v1,closed,closed,147.0
+test,all 797,v1,closed,open,49.0
+test,all 797,v1,closed,leading,18.0
+test,all 797,v1,closed,personal,71.0
+test,all 797,v1,closed,professional,47.0
+test,all 797,v1,closed,challenge,6.0
+test,all 797,v1,open,closed,4.0
+test,all 797,v1,open,open,86.0
+test,all 797,v1,open,leading,5.0
+test,all 797,v1,open,personal,10.0
+test,all 797,v1,open,professional,24.0
+test,all 797,v1,open,challenge,11.0
+test,all 797,v1,leading,closed,16.0
+test,all 797,v1,leading,open,2.0
+test,all 797,v1,leading,leading,68.0
+test,all 797,v1,leading,personal,11.0
+test,all 797,v1,leading,professional,4.0
+test,all 797,v1,leading,challenge,1.0
+test,all 797,v1,personal,closed,8.0
+test,all 797,v1,personal,open,13.0
+test,all 797,v1,personal,leading,3.0
+test,all 797,v1,personal,personal,72.0
+test,all 797,v1,personal,professional,15.0
+test,all 797,v1,personal,challenge,5.0
+test,all 797,v1,professional,closed,3.0
+test,all 797,v1,professional,open,12.0
+test,all 797,v1,professional,leading,0.0
+test,all 797,v1,professional,personal,14.0
+test,all 797,v1,professional,professional,35.0
+test,all 797,v1,professional,challenge,9.0
+test,all 797,v1,challenge,closed,1.0
+test,all 797,v1,challenge,open,9.0
+test,all 797,v1,challenge,leading,3.0
+test,all 797,v1,challenge,personal,1.0
+test,all 797,v1,challenge,professional,6.0
+test,all 797,v1,challenge,challenge,8.0
+test,without v1-training text (778),B1,closed,closed,241.0
+test,without v1-training text (778),B1,closed,open,24.0
+test,without v1-training text (778),B1,closed,leading,17.0
+test,without v1-training text (778),B1,closed,personal,28.0
+test,without v1-training text (778),B1,closed,professional,21.0
+test,without v1-training text (778),B1,closed,challenge,2.0
+test,without v1-training text (778),B1,open,closed,4.0
+test,without v1-training text (778),B1,open,open,102.0
+test,without v1-training text (778),B1,open,leading,1.0
+test,without v1-training text (778),B1,open,personal,14.0
+test,without v1-training text (778),B1,open,professional,11.0
+test,without v1-training text (778),B1,open,challenge,3.0
+test,without v1-training text (778),B1,leading,closed,8.0
+test,without v1-training text (778),B1,leading,open,1.0
+test,without v1-training text (778),B1,leading,leading,79.0
+test,without v1-training text (778),B1,leading,personal,2.0
+test,without v1-training text (778),B1,leading,professional,3.0
+test,without v1-training text (778),B1,leading,challenge,4.0
+test,without v1-training text (778),B1,personal,closed,12.0
+test,without v1-training text (778),B1,personal,open,6.0
+test,without v1-training text (778),B1,personal,leading,4.0
+test,without v1-training text (778),B1,personal,personal,78.0
+test,without v1-training text (778),B1,personal,professional,13.0
+test,without v1-training text (778),B1,personal,challenge,1.0
+test,without v1-training text (778),B1,professional,closed,9.0
+test,without v1-training text (778),B1,professional,open,8.0
+test,without v1-training text (778),B1,professional,leading,2.0
+test,without v1-training text (778),B1,professional,personal,9.0
+test,without v1-training text (778),B1,professional,professional,42.0
+test,without v1-training text (778),B1,professional,challenge,1.0
+test,without v1-training text (778),B1,challenge,closed,8.0
+test,without v1-training text (778),B1,challenge,open,9.0
+test,without v1-training text (778),B1,challenge,leading,1.0
+test,without v1-training text (778),B1,challenge,personal,1.0
+test,without v1-training text (778),B1,challenge,professional,2.0
+test,without v1-training text (778),B1,challenge,challenge,7.0
+test,without v1-training text (778),v1,closed,closed,145.0
+test,without v1-training text (778),v1,closed,open,48.0
+test,without v1-training text (778),v1,closed,leading,18.0
+test,without v1-training text (778),v1,closed,personal,70.0
+test,without v1-training text (778),v1,closed,professional,46.0
+test,without v1-training text (778),v1,closed,challenge,6.0
+test,without v1-training text (778),v1,open,closed,4.0
+test,without v1-training text (778),v1,open,open,82.0
+test,without v1-training text (778),v1,open,leading,5.0
+test,without v1-training text (778),v1,open,personal,10.0
+test,without v1-training text (778),v1,open,professional,24.0
+test,without v1-training text (778),v1,open,challenge,10.0
+test,without v1-training text (778),v1,leading,closed,15.0
+test,without v1-training text (778),v1,leading,open,2.0
+test,without v1-training text (778),v1,leading,leading,66.0
+test,without v1-training text (778),v1,leading,personal,11.0
+test,without v1-training text (778),v1,leading,professional,3.0
+test,without v1-training text (778),v1,leading,challenge,0.0
+test,without v1-training text (778),v1,personal,closed,8.0
+test,without v1-training text (778),v1,personal,open,11.0
+test,without v1-training text (778),v1,personal,leading,3.0
+test,without v1-training text (778),v1,personal,personal,72.0
+test,without v1-training text (778),v1,personal,professional,15.0
+test,without v1-training text (778),v1,personal,challenge,5.0
+test,without v1-training text (778),v1,professional,closed,3.0
+test,without v1-training text (778),v1,professional,open,12.0
+test,without v1-training text (778),v1,professional,leading,0.0
+test,without v1-training text (778),v1,professional,personal,14.0
+test,without v1-training text (778),v1,professional,professional,33.0
+test,without v1-training text (778),v1,professional,challenge,9.0
+test,without v1-training text (778),v1,challenge,closed,1.0
+test,without v1-training text (778),v1,challenge,open,9.0
+test,without v1-training text (778),v1,challenge,leading,3.0
+test,without v1-training text (778),v1,challenge,personal,1.0
+test,without v1-training text (778),v1,challenge,professional,6.0
+test,without v1-training text (778),v1,challenge,challenge,8.0
+test,without Samdish + Faye (114),B1,closed,closed,31.0
+test,without Samdish + Faye (114),B1,closed,open,6.0
+test,without Samdish + Faye (114),B1,closed,leading,3.0
+test,without Samdish + Faye (114),B1,closed,personal,6.0
+test,without Samdish + Faye (114),B1,closed,professional,3.0
+test,without Samdish + Faye (114),B1,closed,challenge,0.0
+test,without Samdish + Faye (114),B1,open,closed,0.0
+test,without Samdish + Faye (114),B1,open,open,21.0
+test,without Samdish + Faye (114),B1,open,leading,0.0
+test,without Samdish + Faye (114),B1,open,personal,3.0
+test,without Samdish + Faye (114),B1,open,professional,4.0
+test,without Samdish + Faye (114),B1,open,challenge,0.0
+test,without Samdish + Faye (114),B1,leading,closed,1.0
+test,without Samdish + Faye (114),B1,leading,open,0.0
+test,without Samdish + Faye (114),B1,leading,leading,15.0
+test,without Samdish + Faye (114),B1,leading,personal,0.0
+test,without Samdish + Faye (114),B1,leading,professional,0.0
+test,without Samdish + Faye (114),B1,leading,challenge,2.0
+test,without Samdish + Faye (114),B1,personal,closed,1.0
+test,without Samdish + Faye (114),B1,personal,open,1.0
+test,without Samdish + Faye (114),B1,personal,leading,0.0
+test,without Samdish + Faye (114),B1,personal,personal,6.0
+test,without Samdish + Faye (114),B1,personal,professional,1.0
+test,without Samdish + Faye (114),B1,personal,challenge,0.0
+test,without Samdish + Faye (114),B1,professional,closed,0.0
+test,without Samdish + Faye (114),B1,professional,open,1.0
+test,without Samdish + Faye (114),B1,professional,leading,0.0
+test,without Samdish + Faye (114),B1,professional,personal,1.0
+test,without Samdish + Faye (114),B1,professional,professional,4.0
+test,without Samdish + Faye (114),B1,professional,challenge,0.0
+test,without Samdish + Faye (114),B1,challenge,closed,2.0
+test,without Samdish + Faye (114),B1,challenge,open,1.0
+test,without Samdish + Faye (114),B1,challenge,leading,0.0
+test,without Samdish + Faye (114),B1,challenge,personal,0.0
+test,without Samdish + Faye (114),B1,challenge,professional,0.0
+test,without Samdish + Faye (114),B1,challenge,challenge,1.0
+test,without Samdish + Faye (114),v1,closed,closed,22.0
+test,without Samdish + Faye (114),v1,closed,open,8.0
+test,without Samdish + Faye (114),v1,closed,leading,4.0
+test,without Samdish + Faye (114),v1,closed,personal,8.0
+test,without Samdish + Faye (114),v1,closed,professional,6.0
+test,without Samdish + Faye (114),v1,closed,challenge,1.0
+test,without Samdish + Faye (114),v1,open,closed,2.0
+test,without Samdish + Faye (114),v1,open,open,14.0
+test,without Samdish + Faye (114),v1,open,leading,1.0
+test,without Samdish + Faye (114),v1,open,personal,0.0
+test,without Samdish + Faye (114),v1,open,professional,8.0
+test,without Samdish + Faye (114),v1,open,challenge,3.0
+test,without Samdish + Faye (114),v1,leading,closed,4.0
+test,without Samdish + Faye (114),v1,leading,open,0.0
+test,without Samdish + Faye (114),v1,leading,leading,13.0
+test,without Samdish + Faye (114),v1,leading,personal,0.0
+test,without Samdish + Faye (114),v1,leading,professional,0.0
+test,without Samdish + Faye (114),v1,leading,challenge,1.0
+test,without Samdish + Faye (114),v1,personal,closed,0.0
+test,without Samdish + Faye (114),v1,personal,open,2.0
+test,without Samdish + Faye (114),v1,personal,leading,0.0
+test,without Samdish + Faye (114),v1,personal,personal,7.0
+test,without Samdish + Faye (114),v1,personal,professional,0.0
+test,without Samdish + Faye (114),v1,personal,challenge,0.0
+test,without Samdish + Faye (114),v1,professional,closed,0.0
+test,without Samdish + Faye (114),v1,professional,open,2.0
+test,without Samdish + Faye (114),v1,professional,leading,0.0
+test,without Samdish + Faye (114),v1,professional,personal,1.0
+test,without Samdish + Faye (114),v1,professional,professional,3.0
+test,without Samdish + Faye (114),v1,professional,challenge,0.0
+test,without Samdish + Faye (114),v1,challenge,closed,0.0
+test,without Samdish + Faye (114),v1,challenge,open,3.0
+test,without Samdish + Faye (114),v1,challenge,leading,0.0
+test,without Samdish + Faye (114),v1,challenge,personal,0.0
+test,without Samdish + Faye (114),v1,challenge,professional,1.0
+test,without Samdish + Faye (114),v1,challenge,challenge,0.0
+test,Samdish Bhatia,B1,closed,closed,156.0
+test,Samdish Bhatia,B1,closed,open,12.0
+test,Samdish Bhatia,B1,closed,leading,5.0
+test,Samdish Bhatia,B1,closed,personal,19.0
+test,Samdish Bhatia,B1,closed,professional,16.0
+test,Samdish Bhatia,B1,closed,challenge,0.0
+test,Samdish Bhatia,B1,open,closed,1.0
+test,Samdish Bhatia,B1,open,open,38.0
+test,Samdish Bhatia,B1,open,leading,0.0
+test,Samdish Bhatia,B1,open,personal,9.0
+test,Samdish Bhatia,B1,open,professional,5.0
+test,Samdish Bhatia,B1,open,challenge,1.0
+test,Samdish Bhatia,B1,leading,closed,4.0
+test,Samdish Bhatia,B1,leading,open,0.0
+test,Samdish Bhatia,B1,leading,leading,38.0
+test,Samdish Bhatia,B1,leading,personal,0.0
+test,Samdish Bhatia,B1,leading,professional,1.0
+test,Samdish Bhatia,B1,leading,challenge,1.0
+test,Samdish Bhatia,B1,personal,closed,10.0
+test,Samdish Bhatia,B1,personal,open,3.0
+test,Samdish Bhatia,B1,personal,leading,3.0
+test,Samdish Bhatia,B1,personal,personal,46.0
+test,Samdish Bhatia,B1,personal,professional,9.0
+test,Samdish Bhatia,B1,personal,challenge,0.0
+test,Samdish Bhatia,B1,professional,closed,6.0
+test,Samdish Bhatia,B1,professional,open,3.0
+test,Samdish Bhatia,B1,professional,leading,1.0
+test,Samdish Bhatia,B1,professional,personal,4.0
+test,Samdish Bhatia,B1,professional,professional,15.0
+test,Samdish Bhatia,B1,professional,challenge,0.0
+test,Samdish Bhatia,B1,challenge,closed,5.0
+test,Samdish Bhatia,B1,challenge,open,7.0
+test,Samdish Bhatia,B1,challenge,leading,0.0
+test,Samdish Bhatia,B1,challenge,personal,1.0
+test,Samdish Bhatia,B1,challenge,professional,1.0
+test,Samdish Bhatia,B1,challenge,challenge,2.0
+test,Samdish Bhatia,v1,closed,closed,96.0
+test,Samdish Bhatia,v1,closed,open,26.0
+test,Samdish Bhatia,v1,closed,leading,4.0
+test,Samdish Bhatia,v1,closed,personal,58.0
+test,Samdish Bhatia,v1,closed,professional,19.0
+test,Samdish Bhatia,v1,closed,challenge,5.0
+test,Samdish Bhatia,v1,open,closed,1.0
+test,Samdish Bhatia,v1,open,open,36.0
+test,Samdish Bhatia,v1,open,leading,1.0
+test,Samdish Bhatia,v1,open,personal,6.0
+test,Samdish Bhatia,v1,open,professional,6.0
+test,Samdish Bhatia,v1,open,challenge,4.0
+test,Samdish Bhatia,v1,leading,closed,6.0
+test,Samdish Bhatia,v1,leading,open,1.0
+test,Samdish Bhatia,v1,leading,leading,29.0
+test,Samdish Bhatia,v1,leading,personal,7.0
+test,Samdish Bhatia,v1,leading,professional,1.0
+test,Samdish Bhatia,v1,leading,challenge,0.0
+test,Samdish Bhatia,v1,personal,closed,6.0
+test,Samdish Bhatia,v1,personal,open,7.0
+test,Samdish Bhatia,v1,personal,leading,1.0
+test,Samdish Bhatia,v1,personal,personal,46.0
+test,Samdish Bhatia,v1,personal,professional,10.0
+test,Samdish Bhatia,v1,personal,challenge,1.0
+test,Samdish Bhatia,v1,professional,closed,3.0
+test,Samdish Bhatia,v1,professional,open,4.0
+test,Samdish Bhatia,v1,professional,leading,0.0
+test,Samdish Bhatia,v1,professional,personal,7.0
+test,Samdish Bhatia,v1,professional,professional,12.0
+test,Samdish Bhatia,v1,professional,challenge,3.0
+test,Samdish Bhatia,v1,challenge,closed,1.0
+test,Samdish Bhatia,v1,challenge,open,5.0
+test,Samdish Bhatia,v1,challenge,leading,1.0
+test,Samdish Bhatia,v1,challenge,personal,1.0
+test,Samdish Bhatia,v1,challenge,professional,1.0
+test,Samdish Bhatia,v1,challenge,challenge,7.0
+test,Faye Dsouza,B1,closed,closed,57.0
+test,Faye Dsouza,B1,closed,open,7.0
+test,Faye Dsouza,B1,closed,leading,9.0
+test,Faye Dsouza,B1,closed,personal,4.0
+test,Faye Dsouza,B1,closed,professional,2.0
+test,Faye Dsouza,B1,closed,challenge,2.0
+test,Faye Dsouza,B1,open,closed,3.0
+test,Faye Dsouza,B1,open,open,48.0
+test,Faye Dsouza,B1,open,leading,1.0
+test,Faye Dsouza,B1,open,personal,2.0
+test,Faye Dsouza,B1,open,professional,2.0
+test,Faye Dsouza,B1,open,challenge,2.0
+test,Faye Dsouza,B1,leading,closed,3.0
+test,Faye Dsouza,B1,leading,open,1.0
+test,Faye Dsouza,B1,leading,leading,31.0
+test,Faye Dsouza,B1,leading,personal,2.0
+test,Faye Dsouza,B1,leading,professional,2.0
+test,Faye Dsouza,B1,leading,challenge,1.0
+test,Faye Dsouza,B1,personal,closed,2.0
+test,Faye Dsouza,B1,personal,open,3.0
+test,Faye Dsouza,B1,personal,leading,1.0
+test,Faye Dsouza,B1,personal,personal,26.0
+test,Faye Dsouza,B1,personal,professional,3.0
+test,Faye Dsouza,B1,personal,challenge,1.0
+test,Faye Dsouza,B1,professional,closed,3.0
+test,Faye Dsouza,B1,professional,open,4.0
+test,Faye Dsouza,B1,professional,leading,1.0
+test,Faye Dsouza,B1,professional,personal,4.0
+test,Faye Dsouza,B1,professional,professional,24.0
+test,Faye Dsouza,B1,professional,challenge,2.0
+test,Faye Dsouza,B1,challenge,closed,1.0
+test,Faye Dsouza,B1,challenge,open,1.0
+test,Faye Dsouza,B1,challenge,leading,1.0
+test,Faye Dsouza,B1,challenge,personal,0.0
+test,Faye Dsouza,B1,challenge,professional,1.0
+test,Faye Dsouza,B1,challenge,challenge,4.0
+test,Faye Dsouza,v1,closed,closed,29.0
+test,Faye Dsouza,v1,closed,open,15.0
+test,Faye Dsouza,v1,closed,leading,10.0
+test,Faye Dsouza,v1,closed,personal,5.0
+test,Faye Dsouza,v1,closed,professional,22.0
+test,Faye Dsouza,v1,closed,challenge,0.0
+test,Faye Dsouza,v1,open,closed,1.0
+test,Faye Dsouza,v1,open,open,36.0
+test,Faye Dsouza,v1,open,leading,3.0
+test,Faye Dsouza,v1,open,personal,4.0
+test,Faye Dsouza,v1,open,professional,10.0
+test,Faye Dsouza,v1,open,challenge,4.0
+test,Faye Dsouza,v1,leading,closed,6.0
+test,Faye Dsouza,v1,leading,open,1.0
+test,Faye Dsouza,v1,leading,leading,26.0
+test,Faye Dsouza,v1,leading,personal,4.0
+test,Faye Dsouza,v1,leading,professional,3.0
+test,Faye Dsouza,v1,leading,challenge,0.0
+test,Faye Dsouza,v1,personal,closed,2.0
+test,Faye Dsouza,v1,personal,open,4.0
+test,Faye Dsouza,v1,personal,leading,2.0
+test,Faye Dsouza,v1,personal,personal,19.0
+test,Faye Dsouza,v1,personal,professional,5.0
+test,Faye Dsouza,v1,personal,challenge,4.0
+test,Faye Dsouza,v1,professional,closed,0.0
+test,Faye Dsouza,v1,professional,open,6.0
+test,Faye Dsouza,v1,professional,leading,0.0
+test,Faye Dsouza,v1,professional,personal,6.0
+test,Faye Dsouza,v1,professional,professional,20.0
+test,Faye Dsouza,v1,professional,challenge,6.0
+test,Faye Dsouza,v1,challenge,closed,0.0
+test,Faye Dsouza,v1,challenge,open,1.0
+test,Faye Dsouza,v1,challenge,leading,2.0
+test,Faye Dsouza,v1,challenge,personal,0.0
+test,Faye Dsouza,v1,challenge,professional,4.0
+test,Faye Dsouza,v1,challenge,challenge,1.0
+gold,all 120,B1,closed,closed,26.0
+gold,all 120,B1,closed,open,3.0
+gold,all 120,B1,closed,leading,1.0
+gold,all 120,B1,closed,personal,3.0
+gold,all 120,B1,closed,professional,2.0
+gold,all 120,B1,closed,challenge,0.0
+gold,all 120,B1,open,closed,1.0
+gold,all 120,B1,open,open,23.0
+gold,all 120,B1,open,leading,2.0
+gold,all 120,B1,open,personal,1.0
+gold,all 120,B1,open,professional,2.0
+gold,all 120,B1,open,challenge,0.0
+gold,all 120,B1,leading,closed,5.0
+gold,all 120,B1,leading,open,1.0
+gold,all 120,B1,leading,leading,14.0
+gold,all 120,B1,leading,personal,2.0
+gold,all 120,B1,leading,professional,1.0
+gold,all 120,B1,leading,challenge,0.0
+gold,all 120,B1,personal,closed,2.0
+gold,all 120,B1,personal,open,2.0
+gold,all 120,B1,personal,leading,0.0
+gold,all 120,B1,personal,personal,10.0
+gold,all 120,B1,personal,professional,2.0
+gold,all 120,B1,personal,challenge,0.0
+gold,all 120,B1,professional,closed,1.0
+gold,all 120,B1,professional,open,2.0
+gold,all 120,B1,professional,leading,0.0
+gold,all 120,B1,professional,personal,2.0
+gold,all 120,B1,professional,professional,7.0
+gold,all 120,B1,professional,challenge,0.0
+gold,all 120,B1,challenge,closed,1.0
+gold,all 120,B1,challenge,open,1.0
+gold,all 120,B1,challenge,leading,0.0
+gold,all 120,B1,challenge,personal,1.0
+gold,all 120,B1,challenge,professional,1.0
+gold,all 120,B1,challenge,challenge,1.0
+gold,all 120,v1,closed,closed,16.0
+gold,all 120,v1,closed,open,4.0
+gold,all 120,v1,closed,leading,2.0
+gold,all 120,v1,closed,personal,5.0
+gold,all 120,v1,closed,professional,3.0
+gold,all 120,v1,closed,challenge,5.0
+gold,all 120,v1,open,closed,1.0
+gold,all 120,v1,open,open,12.0
+gold,all 120,v1,open,leading,4.0
+gold,all 120,v1,open,personal,1.0
+gold,all 120,v1,open,professional,7.0
+gold,all 120,v1,open,challenge,4.0
+gold,all 120,v1,leading,closed,2.0
+gold,all 120,v1,leading,open,0.0
+gold,all 120,v1,leading,leading,14.0
+gold,all 120,v1,leading,personal,3.0
+gold,all 120,v1,leading,professional,1.0
+gold,all 120,v1,leading,challenge,3.0
+gold,all 120,v1,personal,closed,0.0
+gold,all 120,v1,personal,open,2.0
+gold,all 120,v1,personal,leading,0.0
+gold,all 120,v1,personal,personal,11.0
+gold,all 120,v1,personal,professional,0.0
+gold,all 120,v1,personal,challenge,3.0
+gold,all 120,v1,professional,closed,0.0
+gold,all 120,v1,professional,open,1.0
+gold,all 120,v1,professional,leading,0.0
+gold,all 120,v1,professional,personal,0.0
+gold,all 120,v1,professional,professional,9.0
+gold,all 120,v1,professional,challenge,2.0
+gold,all 120,v1,challenge,closed,1.0
+gold,all 120,v1,challenge,open,1.0
+gold,all 120,v1,challenge,leading,0.0
+gold,all 120,v1,challenge,personal,0.0
+gold,all 120,v1,challenge,professional,0.0
+gold,all 120,v1,challenge,challenge,3.0
+gold,114 (without guideline examples),B1,closed,closed,21.0
+gold,114 (without guideline examples),B1,closed,open,3.0
+gold,114 (without guideline examples),B1,closed,leading,1.0
+gold,114 (without guideline examples),B1,closed,personal,3.0
+gold,114 (without guideline examples),B1,closed,professional,2.0
+gold,114 (without guideline examples),B1,closed,challenge,0.0
+gold,114 (without guideline examples),B1,open,closed,1.0
+gold,114 (without guideline examples),B1,open,open,23.0
+gold,114 (without guideline examples),B1,open,leading,2.0
+gold,114 (without guideline examples),B1,open,personal,1.0
+gold,114 (without guideline examples),B1,open,professional,2.0
+gold,114 (without guideline examples),B1,open,challenge,0.0
+gold,114 (without guideline examples),B1,leading,closed,5.0
+gold,114 (without guideline examples),B1,leading,open,1.0
+gold,114 (without guideline examples),B1,leading,leading,14.0
+gold,114 (without guideline examples),B1,leading,personal,2.0
+gold,114 (without guideline examples),B1,leading,professional,1.0
+gold,114 (without guideline examples),B1,leading,challenge,0.0
+gold,114 (without guideline examples),B1,personal,closed,2.0
+gold,114 (without guideline examples),B1,personal,open,2.0
+gold,114 (without guideline examples),B1,personal,leading,0.0
+gold,114 (without guideline examples),B1,personal,personal,10.0
+gold,114 (without guideline examples),B1,personal,professional,2.0
+gold,114 (without guideline examples),B1,personal,challenge,0.0
+gold,114 (without guideline examples),B1,professional,closed,1.0
+gold,114 (without guideline examples),B1,professional,open,2.0
+gold,114 (without guideline examples),B1,professional,leading,0.0
+gold,114 (without guideline examples),B1,professional,personal,2.0
+gold,114 (without guideline examples),B1,professional,professional,7.0
+gold,114 (without guideline examples),B1,professional,challenge,0.0
+gold,114 (without guideline examples),B1,challenge,closed,0.0
+gold,114 (without guideline examples),B1,challenge,open,1.0
+gold,114 (without guideline examples),B1,challenge,leading,0.0
+gold,114 (without guideline examples),B1,challenge,personal,1.0
+gold,114 (without guideline examples),B1,challenge,professional,1.0
+gold,114 (without guideline examples),B1,challenge,challenge,1.0
+gold,114 (without guideline examples),v1,closed,closed,16.0
+gold,114 (without guideline examples),v1,closed,open,2.0
+gold,114 (without guideline examples),v1,closed,leading,1.0
+gold,114 (without guideline examples),v1,closed,personal,3.0
+gold,114 (without guideline examples),v1,closed,professional,3.0
+gold,114 (without guideline examples),v1,closed,challenge,5.0
+gold,114 (without guideline examples),v1,open,closed,1.0
+gold,114 (without guideline examples),v1,open,open,12.0
+gold,114 (without guideline examples),v1,open,leading,4.0
+gold,114 (without guideline examples),v1,open,personal,1.0
+gold,114 (without guideline examples),v1,open,professional,7.0
+gold,114 (without guideline examples),v1,open,challenge,4.0
+gold,114 (without guideline examples),v1,leading,closed,2.0
+gold,114 (without guideline examples),v1,leading,open,0.0
+gold,114 (without guideline examples),v1,leading,leading,14.0
+gold,114 (without guideline examples),v1,leading,personal,3.0
+gold,114 (without guideline examples),v1,leading,professional,1.0
+gold,114 (without guideline examples),v1,leading,challenge,3.0
+gold,114 (without guideline examples),v1,personal,closed,0.0
+gold,114 (without guideline examples),v1,personal,open,2.0
+gold,114 (without guideline examples),v1,personal,leading,0.0
+gold,114 (without guideline examples),v1,personal,personal,11.0
+gold,114 (without guideline examples),v1,personal,professional,0.0
+gold,114 (without guideline examples),v1,personal,challenge,3.0
+gold,114 (without guideline examples),v1,professional,closed,0.0
+gold,114 (without guideline examples),v1,professional,open,1.0
+gold,114 (without guideline examples),v1,professional,leading,0.0
+gold,114 (without guideline examples),v1,professional,personal,0.0
+gold,114 (without guideline examples),v1,professional,professional,9.0
+gold,114 (without guideline examples),v1,professional,challenge,2.0
+gold,114 (without guideline examples),v1,challenge,closed,0.0
+gold,114 (without guideline examples),v1,challenge,open,1.0
+gold,114 (without guideline examples),v1,challenge,leading,0.0
+gold,114 (without guideline examples),v1,challenge,personal,0.0
+gold,114 (without guideline examples),v1,challenge,professional,0.0
+gold,114 (without guideline examples),v1,challenge,challenge,3.0
+gold,development hosts (107),B1,closed,closed,24.0
+gold,development hosts (107),B1,closed,open,3.0
+gold,development hosts (107),B1,closed,leading,1.0
+gold,development hosts (107),B1,closed,personal,2.0
+gold,development hosts (107),B1,closed,professional,1.0
+gold,development hosts (107),B1,closed,challenge,0.0
+gold,development hosts (107),B1,open,closed,1.0
+gold,development hosts (107),B1,open,open,21.0
+gold,development hosts (107),B1,open,leading,2.0
+gold,development hosts (107),B1,open,personal,1.0
+gold,development hosts (107),B1,open,professional,2.0
+gold,development hosts (107),B1,open,challenge,0.0
+gold,development hosts (107),B1,leading,closed,4.0
+gold,development hosts (107),B1,leading,open,0.0
+gold,development hosts (107),B1,leading,leading,12.0
+gold,development hosts (107),B1,leading,personal,1.0
+gold,development hosts (107),B1,leading,professional,1.0
+gold,development hosts (107),B1,leading,challenge,0.0
+gold,development hosts (107),B1,personal,closed,2.0
+gold,development hosts (107),B1,personal,open,2.0
+gold,development hosts (107),B1,personal,leading,0.0
+gold,development hosts (107),B1,personal,personal,9.0
+gold,development hosts (107),B1,personal,professional,2.0
+gold,development hosts (107),B1,personal,challenge,0.0
+gold,development hosts (107),B1,professional,closed,1.0
+gold,development hosts (107),B1,professional,open,2.0
+gold,development hosts (107),B1,professional,leading,0.0
+gold,development hosts (107),B1,professional,personal,2.0
+gold,development hosts (107),B1,professional,professional,7.0
+gold,development hosts (107),B1,professional,challenge,0.0
+gold,development hosts (107),B1,challenge,closed,0.0
+gold,development hosts (107),B1,challenge,open,1.0
+gold,development hosts (107),B1,challenge,leading,0.0
+gold,development hosts (107),B1,challenge,personal,1.0
+gold,development hosts (107),B1,challenge,professional,1.0
+gold,development hosts (107),B1,challenge,challenge,1.0
+gold,development hosts (107),v1,closed,closed,14.0
+gold,development hosts (107),v1,closed,open,4.0
+gold,development hosts (107),v1,closed,leading,2.0
+gold,development hosts (107),v1,closed,personal,4.0
+gold,development hosts (107),v1,closed,professional,3.0
+gold,development hosts (107),v1,closed,challenge,4.0
+gold,development hosts (107),v1,open,closed,1.0
+gold,development hosts (107),v1,open,open,11.0
+gold,development hosts (107),v1,open,leading,4.0
+gold,development hosts (107),v1,open,personal,1.0
+gold,development hosts (107),v1,open,professional,6.0
+gold,development hosts (107),v1,open,challenge,4.0
+gold,development hosts (107),v1,leading,closed,2.0
+gold,development hosts (107),v1,leading,open,0.0
+gold,development hosts (107),v1,leading,leading,12.0
+gold,development hosts (107),v1,leading,personal,2.0
+gold,development hosts (107),v1,leading,professional,0.0
+gold,development hosts (107),v1,leading,challenge,2.0
+gold,development hosts (107),v1,personal,closed,0.0
+gold,development hosts (107),v1,personal,open,2.0
+gold,development hosts (107),v1,personal,leading,0.0
+gold,development hosts (107),v1,personal,personal,10.0
+gold,development hosts (107),v1,personal,professional,0.0
+gold,development hosts (107),v1,personal,challenge,3.0
+gold,development hosts (107),v1,professional,closed,0.0
+gold,development hosts (107),v1,professional,open,1.0
+gold,development hosts (107),v1,professional,leading,0.0
+gold,development hosts (107),v1,professional,personal,0.0
+gold,development hosts (107),v1,professional,professional,9.0
+gold,development hosts (107),v1,professional,challenge,2.0
+gold,development hosts (107),v1,challenge,closed,0.0
+gold,development hosts (107),v1,challenge,open,1.0
+gold,development hosts (107),v1,challenge,leading,0.0
+gold,development hosts (107),v1,challenge,personal,0.0
+gold,development hosts (107),v1,challenge,professional,0.0
+gold,development hosts (107),v1,challenge,challenge,3.0
+gold,unseen hosts (13),B1,closed,closed,2.0
+gold,unseen hosts (13),B1,closed,open,0.0
+gold,unseen hosts (13),B1,closed,leading,0.0
+gold,unseen hosts (13),B1,closed,personal,1.0
+gold,unseen hosts (13),B1,closed,professional,1.0
+gold,unseen hosts (13),B1,closed,challenge,0.0
+gold,unseen hosts (13),B1,open,closed,0.0
+gold,unseen hosts (13),B1,open,open,2.0
+gold,unseen hosts (13),B1,open,leading,0.0
+gold,unseen hosts (13),B1,open,personal,0.0
+gold,unseen hosts (13),B1,open,professional,0.0
+gold,unseen hosts (13),B1,open,challenge,0.0
+gold,unseen hosts (13),B1,leading,closed,1.0
+gold,unseen hosts (13),B1,leading,open,1.0
+gold,unseen hosts (13),B1,leading,leading,2.0
+gold,unseen hosts (13),B1,leading,personal,1.0
+gold,unseen hosts (13),B1,leading,professional,0.0
+gold,unseen hosts (13),B1,leading,challenge,0.0
+gold,unseen hosts (13),B1,personal,closed,0.0
+gold,unseen hosts (13),B1,personal,open,0.0
+gold,unseen hosts (13),B1,personal,leading,0.0
+gold,unseen hosts (13),B1,personal,personal,1.0
+gold,unseen hosts (13),B1,personal,professional,0.0
+gold,unseen hosts (13),B1,personal,challenge,0.0
+gold,unseen hosts (13),B1,professional,closed,0.0
+gold,unseen hosts (13),B1,professional,open,0.0
+gold,unseen hosts (13),B1,professional,leading,0.0
+gold,unseen hosts (13),B1,professional,personal,0.0
+gold,unseen hosts (13),B1,professional,professional,0.0
+gold,unseen hosts (13),B1,professional,challenge,0.0
+gold,unseen hosts (13),B1,challenge,closed,1.0
+gold,unseen hosts (13),B1,challenge,open,0.0
+gold,unseen hosts (13),B1,challenge,leading,0.0
+gold,unseen hosts (13),B1,challenge,personal,0.0
+gold,unseen hosts (13),B1,challenge,professional,0.0
+gold,unseen hosts (13),B1,challenge,challenge,0.0
+gold,unseen hosts (13),v1,closed,closed,2.0
+gold,unseen hosts (13),v1,closed,open,0.0
+gold,unseen hosts (13),v1,closed,leading,0.0
+gold,unseen hosts (13),v1,closed,personal,1.0
+gold,unseen hosts (13),v1,closed,professional,0.0
+gold,unseen hosts (13),v1,closed,challenge,1.0
+gold,unseen hosts (13),v1,open,closed,0.0
+gold,unseen hosts (13),v1,open,open,1.0
+gold,unseen hosts (13),v1,open,leading,0.0
+gold,unseen hosts (13),v1,open,personal,0.0
+gold,unseen hosts (13),v1,open,professional,1.0
+gold,unseen hosts (13),v1,open,challenge,0.0
+gold,unseen hosts (13),v1,leading,closed,0.0
+gold,unseen hosts (13),v1,leading,open,0.0
+gold,unseen hosts (13),v1,leading,leading,2.0
+gold,unseen hosts (13),v1,leading,personal,1.0
+gold,unseen hosts (13),v1,leading,professional,1.0
+gold,unseen hosts (13),v1,leading,challenge,1.0
+gold,unseen hosts (13),v1,personal,closed,0.0
+gold,unseen hosts (13),v1,personal,open,0.0
+gold,unseen hosts (13),v1,personal,leading,0.0
+gold,unseen hosts (13),v1,personal,personal,1.0
+gold,unseen hosts (13),v1,personal,professional,0.0
+gold,unseen hosts (13),v1,personal,challenge,0.0
+gold,unseen hosts (13),v1,professional,closed,0.0
+gold,unseen hosts (13),v1,professional,open,0.0
+gold,unseen hosts (13),v1,professional,leading,0.0
+gold,unseen hosts (13),v1,professional,personal,0.0
+gold,unseen hosts (13),v1,professional,professional,0.0
+gold,unseen hosts (13),v1,professional,challenge,0.0
+gold,unseen hosts (13),v1,challenge,closed,1.0
+gold,unseen hosts (13),v1,challenge,open,0.0
+gold,unseen hosts (13),v1,challenge,leading,0.0
+gold,unseen hosts (13),v1,challenge,personal,0.0
+gold,unseen hosts (13),v1,challenge,professional,0.0
+gold,unseen hosts (13),v1,challenge,challenge,0.0
+gold,"all 120, design weighted",B1,closed,closed,32.00698689956333
+gold,"all 120, design weighted",B1,closed,open,3.5272421901242867
+gold,"all 120, design weighted",B1,closed,leading,1.5710446758481695
+gold,"all 120, design weighted",B1,closed,personal,2.555189788377562
+gold,"all 120, design weighted",B1,closed,professional,2.316157205240175
+gold,"all 120, design weighted",B1,closed,challenge,0.0
+gold,"all 120, design weighted",B1,open,closed,1.5710446758481695
+gold,"all 120, design weighted",B1,open,open,27.192072556264698
+gold,"all 120, design weighted",B1,open,leading,1.3983204568357408
+gold,"all 120, design weighted",B1,open,personal,1.0284850520658382
+gold,"all 120, design weighted",B1,open,professional,0.9841451125293921
+gold,"all 120, design weighted",B1,open,challenge,0.0
+gold,"all 120, design weighted",B1,leading,closed,3.493382599932819
+gold,"all 120, design weighted",B1,leading,open,0.6991602284178704
+gold,"all 120, design weighted",B1,leading,leading,10.200000000000001
+gold,"all 120, design weighted",B1,leading,personal,2.0569701041316764
+gold,"all 120, design weighted",B1,leading,professional,1.0284850520658382
+gold,"all 120, design weighted",B1,leading,challenge,0.0
+gold,"all 120, design weighted",B1,personal,closed,2.0569701041316764
+gold,"all 120, design weighted",B1,personal,open,1.956197514276117
+gold,"all 120, design weighted",B1,personal,leading,0.0
+gold,"all 120, design weighted",B1,personal,personal,9.495398051729929
+gold,"all 120, design weighted",B1,personal,professional,1.956197514276117
+gold,"all 120, design weighted",B1,personal,challenge,0.0
+gold,"all 120, design weighted",B1,professional,closed,0.7451125293920055
+gold,"all 120, design weighted",B1,professional,open,2.4622774605307356
+gold,"all 120, design weighted",B1,professional,leading,0.0
+gold,"all 120, design weighted",B1,professional,personal,1.490225058784011
+gold,"all 120, design weighted",B1,professional,professional,4.2036278132348
+gold,"all 120, design weighted",B1,professional,challenge,0.0
+gold,"all 120, design weighted",B1,challenge,closed,1.5710446758481695
+gold,"all 120, design weighted",B1,challenge,open,1.7171649311387303
+gold,"all 120, design weighted",B1,challenge,leading,0.0
+gold,"all 120, design weighted",B1,challenge,personal,0.23903258313738665
+gold,"all 120, design weighted",B1,challenge,professional,0.23903258313738665
+gold,"all 120, design weighted",B1,challenge,challenge,0.23903258313738665
+gold,"all 120, design weighted",v1,closed,closed,25.136714813570716
+gold,"all 120, design weighted",v1,closed,open,6.868659724554921
+gold,"all 120, design weighted",v1,closed,leading,1.3983204568357408
+gold,"all 120, design weighted",v1,closed,personal,5.1424252603291905
+gold,"all 120, design weighted",v1,closed,professional,2.2353375881760162
+gold,"all 120, design weighted",v1,closed,challenge,1.1951629156869332
+gold,"all 120, design weighted",v1,open,closed,1.5710446758481695
+gold,"all 120, design weighted",v1,open,open,20.605979173664764
+gold,"all 120, design weighted",v1,open,leading,2.7966409136714816
+gold,"all 120, design weighted",v1,open,personal,1.0284850520658382
+gold,"all 120, design weighted",v1,open,professional,5.215787705744038
+gold,"all 120, design weighted",v1,open,challenge,0.9561303325495466
+gold,"all 120, design weighted",v1,leading,closed,3.142089351696339
+gold,"all 120, design weighted",v1,leading,open,0.0
+gold,"all 120, design weighted",v1,leading,leading,9.788243197850186
+gold,"all 120, design weighted",v1,leading,personal,3.0854551561975145
+gold,"all 120, design weighted",v1,leading,professional,0.7451125293920055
+gold,"all 120, design weighted",v1,leading,challenge,0.71709774941216
+gold,"all 120, design weighted",v1,personal,closed,0.0
+gold,"all 120, design weighted",v1,personal,open,3.4343298622774605
+gold,"all 120, design weighted",v1,personal,leading,0.0
+gold,"all 120, design weighted",v1,personal,personal,11.313335572724217
+gold,"all 120, design weighted",v1,personal,professional,0.0
+gold,"all 120, design weighted",v1,personal,challenge,0.71709774941216
+gold,"all 120, design weighted",v1,professional,closed,0.0
+gold,"all 120, design weighted",v1,professional,open,1.7171649311387303
+gold,"all 120, design weighted",v1,professional,leading,0.0
+gold,"all 120, design weighted",v1,professional,personal,0.0
+gold,"all 120, design weighted",v1,professional,professional,6.706012764528049
+gold,"all 120, design weighted",v1,professional,challenge,0.4780651662747733
+gold,"all 120, design weighted",v1,challenge,closed,1.5710446758481695
+gold,"all 120, design weighted",v1,challenge,open,1.7171649311387303
+gold,"all 120, design weighted",v1,challenge,leading,0.0
+gold,"all 120, design weighted",v1,challenge,personal,0.0
+gold,"all 120, design weighted",v1,challenge,professional,0.0
+gold,"all 120, design weighted",v1,challenge,challenge,0.71709774941216
+gold,"114, design weighted",B1,closed,closed,26.010228417870348
+gold,"114, design weighted",B1,closed,open,3.6106886126973463
+gold,"114, design weighted",B1,closed,leading,1.5710446758481695
+gold,"114, design weighted",B1,closed,personal,2.5059825327510916
+gold,"114, design weighted",B1,closed,professional,2.278901578770575
+gold,"114, design weighted",B1,closed,challenge,0.0
+gold,"114, design weighted",B1,open,closed,1.5710446758481695
+gold,"114, design weighted",B1,open,open,28.077460530735635
+gold,"114, design weighted",B1,open,leading,1.3983204568357408
+gold,"114, design weighted",B1,open,personal,1.0856231105139402
+gold,"114, design weighted",B1,open,professional,0.9349378569029224
+gold,"114, design weighted",B1,open,challenge,0.0
+gold,"114, design weighted",B1,leading,closed,3.4322237151494797
+gold,"114, design weighted",B1,leading,open,0.6991602284178704
+gold,"114, design weighted",B1,leading,leading,10.18804837084313
+gold,"114, design weighted",B1,leading,personal,2.1712462210278805
+gold,"114, design weighted",B1,leading,professional,1.0856231105139402
+gold,"114, design weighted",B1,leading,challenge,0.0
+gold,"114, design weighted",B1,personal,closed,2.1712462210278805
+gold,"114, design weighted",B1,personal,open,2.039643936849177
+gold,"114, design weighted",B1,personal,leading,0.0
+gold,"114, design weighted",B1,personal,personal,9.99768894860598
+gold,"114, design weighted",B1,personal,professional,2.039643936849177
+gold,"114, design weighted",B1,personal,challenge,0.0
+gold,"114, design weighted",B1,professional,closed,0.7078569029224051
+gold,"114, design weighted",B1,professional,open,2.520419885791065
+gold,"114, design weighted",B1,professional,leading,0.0
+gold,"114, design weighted",B1,professional,personal,1.4157138058448102
+gold,"114, design weighted",B1,professional,professional,3.9934464225730597
+gold,"114, design weighted",B1,professional,challenge,0.0
+gold,"114, design weighted",B1,challenge,closed,0.0
+gold,"114, design weighted",B1,challenge,open,1.8125629828686598
+gold,"114, design weighted",B1,challenge,leading,0.0
+gold,"114, design weighted",B1,challenge,personal,0.2270809539805173
+gold,"114, design weighted",B1,challenge,professional,0.2270809539805173
+gold,"114, design weighted",B1,challenge,challenge,0.2270809539805173
+gold,"114, design weighted",v1,closed,closed,25.136714813570716
+gold,"114, design weighted",v1,closed,open,3.6251259657373196
+gold,"114, design weighted",v1,closed,leading,0.6991602284178704
+gold,"114, design weighted",v1,closed,personal,3.2568693315418207
+gold,"114, design weighted",v1,closed,professional,2.1235707087672155
+gold,"114, design weighted",v1,closed,challenge,1.1354047699025864
+gold,"114, design weighted",v1,open,closed,1.5710446758481695
+gold,"114, design weighted",v1,open,open,21.750755794423913
+gold,"114, design weighted",v1,open,leading,2.7966409136714816
+gold,"114, design weighted",v1,open,personal,1.0856231105139402
+gold,"114, design weighted",v1,open,professional,4.954998320456835
+gold,"114, design weighted",v1,open,challenge,0.9083238159220692
+gold,"114, design weighted",v1,leading,closed,3.142089351696339
+gold,"114, design weighted",v1,leading,open,0.0
+gold,"114, design weighted",v1,leading,leading,9.788243197850186
+gold,"114, design weighted",v1,leading,personal,3.2568693315418207
+gold,"114, design weighted",v1,leading,professional,0.7078569029224051
+gold,"114, design weighted",v1,leading,challenge,0.6812428619415519
+gold,"114, design weighted",v1,personal,closed,0.0
+gold,"114, design weighted",v1,personal,open,3.6251259657373196
+gold,"114, design weighted",v1,personal,leading,0.0
+gold,"114, design weighted",v1,personal,personal,11.94185421565334
+gold,"114, design weighted",v1,personal,professional,0.0
+gold,"114, design weighted",v1,personal,challenge,0.6812428619415519
+gold,"114, design weighted",v1,professional,closed,0.0
+gold,"114, design weighted",v1,professional,open,1.8125629828686598
+gold,"114, design weighted",v1,professional,leading,0.0
+gold,"114, design weighted",v1,professional,personal,0.0
+gold,"114, design weighted",v1,professional,professional,6.370712126301645
+gold,"114, design weighted",v1,professional,challenge,0.4541619079610346
+gold,"114, design weighted",v1,challenge,closed,0.0
+gold,"114, design weighted",v1,challenge,open,1.8125629828686598
+gold,"114, design weighted",v1,challenge,leading,0.0
+gold,"114, design weighted",v1,challenge,personal,0.0
+gold,"114, design weighted",v1,challenge,professional,0.0
+gold,"114, design weighted",v1,challenge,challenge,0.6812428619415519

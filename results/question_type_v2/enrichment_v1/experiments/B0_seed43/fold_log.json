@@ -1,0 +1,87 @@
+[
+  {
+    "fold": 0,
+    "n_eval": 388,
+    "n_train": 2331,
+    "n_train_extra": 0,
+    "train_class_counts": {
+      "closed": 764,
+      "open": 611,
+      "leading": 317,
+      "personal": 319,
+      "professional": 212,
+      "challenge": 108
+    },
+    "epochs_used": 5,
+    "eval_macro_f1": 0.6714903835411312,
+    "eval_accuracy": 0.6804123711340206
+  },
+  {
+    "fold": 1,
+    "n_eval": 229,
+    "n_train": 2490,
+    "n_train_extra": 0,
+    "train_class_counts": {
+      "closed": 768,
+      "open": 668,
+      "leading": 331,
+      "personal": 378,
+      "professional": 237,
+      "challenge": 108
+    },
+    "epochs_used": 5,
+    "eval_macro_f1": 0.5961811657443649,
+    "eval_accuracy": 0.6768558951965066
+  },
+  {
+    "fold": 2,
+    "n_eval": 229,
+    "n_train": 2490,
+    "n_train_extra": 0,
+    "train_class_counts": {
+      "closed": 744,
+      "open": 676,
+      "leading": 337,
+      "personal": 395,
+      "professional": 247,
+      "challenge": 91
+    },
+    "epochs_used": 5,
+    "eval_macro_f1": 0.5753276905069177,
+    "eval_accuracy": 0.6026200873362445
+  },
+  {
+    "fold": 3,
+    "n_eval": 655,
+    "n_train": 2064,
+    "n_train_extra": 0,
+    "train_class_counts": {
+      "closed": 565,
+      "open": 565,
+      "leading": 329,
+      "personal": 279,
+      "professional": 226,
+      "challenge": 100
+    },
+    "epochs_used": 5,
+    "eval_macro_f1": 0.529839967067388,
+    "eval_accuracy": 0.6290076335877862
+  },
+  {
+    "fold": 4,
+    "n_eval": 1218,
+    "n_train": 1501,
+    "n_train_extra": 0,
+    "train_class_counts": {
+      "closed": 455,
+      "open": 348,
+      "leading": 178,
+      "personal": 285,
+      "professional": 178,
+      "challenge": 57
+    },
+    "epochs_used": 5,
+    "eval_macro_f1": 0.5812099651460112,
+    "eval_accuracy": 0.6362889983579638
+  }
+]

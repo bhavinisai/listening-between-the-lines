@@ -1,0 +1,204 @@
+[
+  {
+    "fold": 0,
+    "n_eval": 388,
+    "n_train": 2949,
+    "n_train_extra": 618,
+    "train_class_counts": {
+      "closed": 942,
+      "open": 777,
+      "leading": 386,
+      "personal": 376,
+      "professional": 348,
+      "challenge": 120
+    },
+    "inner_hosts": [
+      "unknown_ep_326_whisperx_diarized.gender.host_guest",
+      "unknown_ep_045_whisperx_diarized.gender.host_guest",
+      "unknown_ep_123_whisperx_diarized.gender.host_guest",
+      "unknown_ep_324_whisperx_diarized.gender.host_guest",
+      "Ranveer A"
+    ],
+    "n_inner_val": 674,
+    "n_inner_train": 2101,
+    "inner_curve": [
+      0.09970827246369042,
+      0.42519629175306917,
+      0.4947648800842783,
+      0.5279729511912933,
+      0.5591347429113387,
+      0.5860904213023302,
+      0.5787956390199371,
+      0.5922229305731567
+    ],
+    "best_epoch": 8,
+    "epochs_used": 8,
+    "eval_macro_f1": 0.7262262190153789,
+    "eval_accuracy": 0.7216494845360825
+  },
+  {
+    "fold": 1,
+    "n_eval": 229,
+    "n_train": 3196,
+    "n_train_extra": 706,
+    "train_class_counts": {
+      "closed": 955,
+      "open": 867,
+      "leading": 406,
+      "personal": 464,
+      "professional": 388,
+      "challenge": 116
+    },
+    "inner_hosts": [
+      "unknown_ep_045_whisperx_diarized.gender.host_guest",
+      "unknown_ep_291_whisperx_diarized.gender.host_guest",
+      "unknown_ep_124_whisperx_diarized.gender.host_guest",
+      "Prakhar Gupta",
+      "unknown_ep_116_whisperx_diarized.gender.host_guest",
+      "unknown_ep_115_whisperx_diarized.gender.host_guest",
+      "unknown_ep_324_whisperx_diarized.gender.host_guest",
+      "Soha Ali Khan",
+      "Karishma Mehta"
+    ],
+    "n_inner_val": 615,
+    "n_inner_train": 2320,
+    "inner_curve": [
+      0.32028106566662756,
+      0.5515152264673037,
+      0.6074710663088314,
+      0.609357700167199,
+      0.6165313408901708,
+      0.6352386901876604,
+      0.6252425584678825,
+      0.626698663287426
+    ],
+    "best_epoch": 6,
+    "epochs_used": 6,
+    "eval_macro_f1": 0.5664634876271323,
+    "eval_accuracy": 0.6331877729257642
+  },
+  {
+    "fold": 2,
+    "n_eval": 229,
+    "n_train": 3187,
+    "n_train_extra": 697,
+    "train_class_counts": {
+      "closed": 923,
+      "open": 874,
+      "leading": 404,
+      "personal": 478,
+      "professional": 405,
+      "challenge": 103
+    },
+    "inner_hosts": [
+      "unknown_ep_011_whisperx_diarized.gender.host_guest",
+      "unknown_ep_148_whisperx_diarized.gender.host_guest",
+      "Karishma Mehta"
+    ],
+    "n_inner_val": 400,
+    "n_inner_train": 2611,
+    "inner_curve": [
+      0.4014011661421086,
+      0.6206058367701472,
+      0.6547222033430025,
+      0.6811298849492083,
+      0.6981114702195677,
+      0.6323069844112431,
+      0.6694988149367226
+    ],
+    "best_epoch": 5,
+    "epochs_used": 5,
+    "eval_macro_f1": 0.5776470184226074,
+    "eval_accuracy": 0.6026200873362445
+  },
+  {
+    "fold": 3,
+    "n_eval": 655,
+    "n_train": 2695,
+    "n_train_extra": 631,
+    "train_class_counts": {
+      "closed": 703,
+      "open": 739,
+      "leading": 400,
+      "personal": 356,
+      "professional": 387,
+      "challenge": 110
+    },
+    "inner_hosts": [
+      "unknown_ep_298_whisperx_diarized.gender.host_guest",
+      "unknown_ep_011_whisperx_diarized.gender.host_guest",
+      "unknown_ep_115_whisperx_diarized.gender.host_guest",
+      "unknown_ep_324_whisperx_diarized.gender.host_guest",
+      "Pooja Dhingra",
+      "unknown_ep_291_whisperx_diarized.gender.host_guest",
+      "unknown_ep_124_whisperx_diarized.gender.host_guest",
+      "unknown_ep_323_whisperx_diarized.gender.host_guest",
+      "Soha Ali Khan",
+      "unknown_ep_045_whisperx_diarized.gender.host_guest",
+      "Prakhar Gupta",
+      "unknown_ep_327_whisperx_diarized.gender.host_guest",
+      "unknown_ep_116_whisperx_diarized.gender.host_guest",
+      "unknown_ep_123_whisperx_diarized.gender.host_guest",
+      "unknown_ep_326_whisperx_diarized.gender.host_guest",
+      "unknown_ep_148_whisperx_diarized.gender.host_guest",
+      "Nikhil Kamath"
+    ],
+    "n_inner_val": 458,
+    "n_inner_train": 2060,
+    "inner_curve": [
+      0.23459486843137167,
+      0.5395516781312023,
+      0.5688363858859727,
+      0.5564764005317776,
+      0.5888842137448197,
+      0.6028538804043092,
+      0.5835807954229008,
+      0.616052865034007
+    ],
+    "best_epoch": 8,
+    "epochs_used": 8,
+    "eval_macro_f1": 0.5615226123175153,
+    "eval_accuracy": 0.6595419847328244
+  },
+  {
+    "fold": 4,
+    "n_eval": 1218,
+    "n_train": 2009,
+    "n_train_extra": 508,
+    "train_class_counts": {
+      "closed": 569,
+      "open": 483,
+      "leading": 232,
+      "personal": 366,
+      "professional": 296,
+      "challenge": 63
+    },
+    "inner_hosts": [
+      "unknown_ep_116_whisperx_diarized.gender.host_guest",
+      "unknown_ep_123_whisperx_diarized.gender.host_guest",
+      "unknown_ep_011_whisperx_diarized.gender.host_guest",
+      "unknown_ep_298_whisperx_diarized.gender.host_guest",
+      "unknown_ep_045_whisperx_diarized.gender.host_guest",
+      "unknown_ep_148_whisperx_diarized.gender.host_guest",
+      "Prakhar Gupta",
+      "Soha Ali Khan",
+      "unknown_ep_326_whisperx_diarized.gender.host_guest"
+    ],
+    "n_inner_val": 226,
+    "n_inner_train": 1695,
+    "inner_curve": [
+      0.16859663951641823,
+      0.3534396180514901,
+      0.5109611697019474,
+      0.5268527521798023,
+      0.5533106506661797,
+      0.5382309098745334,
+      0.5634340435672361,
+      0.5894733290167794
+    ],
+    "best_epoch": 8,
+    "epochs_used": 8,
+    "eval_macro_f1": 0.6400474386711605,
+    "eval_accuracy": 0.7085385878489326
+  }
+]

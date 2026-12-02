@@ -1,0 +1,58 @@
+{
+  "inputs": {
+    "test": {
+      "path": "results/question_type_v2/test_llm.csv",
+      "sha256": "4a65b638db7343755bc869fb0400af541f66d99792bd2cdc62303ad63d9ec6dd"
+    },
+    "dev": {
+      "path": "results/question_type_v2/train_dev.csv",
+      "sha256": "8db35d9d365680d4500b141ff2134b417948f48ababa837af82f26fd1f0d5154"
+    },
+    "enrich": {
+      "path": "results/question_type_v2/enrichment_v1/data/enrichment_rows.csv",
+      "sha256": "800dc67af59d2449097ffc39daa42d58039f85e4c6412948d0d530ddd9046ff4"
+    },
+    "hosts": {
+      "path": "results/question_type_v2/host_split.csv",
+      "sha256": "b2c844912ca35d0989789ad4360d9ab488ebfbeadfab4b95a6ea5e87a7c2ac92"
+    }
+  },
+  "outputs": {
+    "test_llm_usable.csv": {
+      "path": "results/question_type_v2/final_prep/test_llm_usable.csv",
+      "sha256": "fee024d1dcbd3701a10e209868a98bed822d937d09af77ccde68edf557f962f9"
+    },
+    "train_dev_plus_enrichment.csv": {
+      "path": "results/question_type_v2/final_prep/train_dev_plus_enrichment.csv",
+      "sha256": "1e0297a600bec7df2d8db10de44ecd321dfb00f41522ef01301ce75915a2d979"
+    }
+  },
+  "checks": {
+    "test_rows_in": 800,
+    "test_rows_unresolved_dropped": 3,
+    "test_rows_out": 797,
+    "test_labels_in_vocab": true,
+    "test_qid_unique": true,
+    "test_all_test_hosts": true,
+    "test_columns_ok": true,
+    "train_rows": 3509,
+    "train_by_origin": {
+      "original_dev": 2719,
+      "enrichment_v1": 790
+    },
+    "train_labels_in_vocab": true,
+    "train_qid_unique": true,
+    "train_text_duplicates": 0,
+    "train_all_dev_hosts": true,
+    "train_test_qid_overlap": 0,
+    "train_test_host_overlap": 0,
+    "train_class_counts": {
+      "closed": 1023,
+      "open": 935,
+      "leading": 457,
+      "personal": 510,
+      "professional": 456,
+      "challenge": 128
+    }
+  }
+}

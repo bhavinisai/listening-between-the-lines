@@ -1,0 +1,14 @@
+COVERAGE
+  episodes_in_corpus: 418
+  with_transcript: 418
+  with_>=1_host_question: 417
+  guest_gender_unknown: 2
+  host_gender_unknown: 0
+  episodes_in_gender_tests: 415
+  host_questions_total: 29770
+  host_questions_in_gender_tests: 29650
+  female_guest_episodes: 128
+  male_guest_episodes: 287
+  distinct_hosts: 35
+  episodes with no host question: ['ep_240_whisperx_diarized.gender.host_guest']
+QUESTIONS in gender tests: 29650 from 415 episodes, 35 host ids

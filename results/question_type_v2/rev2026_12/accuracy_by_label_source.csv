@@ -1,0 +1,6 @@
+set,label_source,n,B1_accuracy
+dev OOF,adjudicated,226,0.4026548672566372
+dev OOF,single_pass,1538,0.6866059817945384
+dev OOF,two_pass_agree,955,0.7486910994764397
+test,adjudicated,141,0.475177304964539
+test,two_pass_agree,656,0.7560975609756098

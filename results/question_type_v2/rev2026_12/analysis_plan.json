@@ -1,0 +1,23 @@
+{
+ "written": "2026-12-01, before any revised estimate was saved. NOT a blind preregistration: the original results and the 2026-12-01 audit values (including a wild-bootstrap p of .062 for personal) were already known.",
+ "data": "frozen B1 three-seed ensemble (results/question_type_v2/final/pool_predictions.csv), hard labels; no training, rescoring or annotation",
+ "estimand": "for each of six types, E[share | female guest, host] - E[share | male guest, host] in percentage points; question-weighted host fixed-effects linear probability model is primary",
+ "reference_category": "male guest; positive = asked more often of female guests",
+ "model": "y = 1[type] ~ guest_female + host fixed effects, all 35 host ids (27 have no within-host variation and contribute nothing)",
+ "inference": {
+  "A_host_level (generalising beyond the observed hosts)": "host clusters; null-imposed wild cluster bootstrap, Webb weights, 9999 draws, CR1 studentised; 95% CI by test inversion; CR2 + Satterthwaite as a check",
+  "B_conditional (these hosts, their episodes)": "permutation of guest gender over episodes within host, 19999 draws, studentised by the episode-cluster SE; assumes episodes of the same host are exchangeable with respect to guest gender under the null; CI = episode-cluster wild bootstrap (Webb, 9999, test inversion, explicit host dummies)",
+  "odds_ratios": "logit with the same terms, CR1 host clusters, t interval with the CR2 df; supplementary effect size only"},
+ "multiple_testing": "Holm over the six types within ONE procedure and ONE specification; A and B are never combined",
+ "weights": ["question (primary)", "episode (episode-mean shares)", "host (unweighted mean of the eight host differences; exact sign-flip)"],
+ "sensitivity": ["no host FE", "episode weighting", "equal-host weighting", "within-episode dedup", ">=4 words", "confidence .5/.6/.7", "rows never labelled", "v1 predictions", "without ep_202", "without episodes where the guest asks >= 2x (and >= 1x) host questions", "without Raj+Ranveer", "without Raj+Ranveer+Karishma", "hosts with >=5 episodes per gender", "covariates (log questions per episode, episode number and its square, mean words)", "soft labels raw and temperature scaled", "reference labels, design weighted"],
+ "criteria": {
+  "supported": "A Holm < .05 AND B Holm < .05 AND positive/negative sign stable in every leave-one-host-out fit",
+  "tentative": "not supported, but B Holm < .05 AND leave-one-host-out sign stable AND same sign under v1 predictions, never-labelled rows and reference labels",
+  "exploratory": "not tentative, but raw p < .05 under A or B",
+  "unsupported": "otherwise"},
+ "gold": "all 120 primary; 114 (without g027 g031 g061 g076 g098 g115) sensitivity; weighted = post-stratified to the v1-predicted host-question shares; host bootstrap and stratified question bootstrap reported separately; gold and LLM references never pooled",
+ "differential_error": "personal TPR/FPR by guest gender; unweighted and (dev) design weighted; episode-cluster bootstrap; host-stratified difference",
+ "misclassification": "binary personal inversion (p - FPR)/(TPR - FPR) without clipping; estimated only if >= 30 reference personal rows per gender and TPR - FPR >= .3; joint episode bootstrap of error rates and corpus; grid over differential FPR/TPR; six-class gender-specific matrices only if every class has >= 30 reference rows per gender and condition number < 10; otherwise no estimate",
+ "calibration": "single temperature on log ensemble probabilities; dev metrics cross-fitted over the five host-grouped folds; final T from all dev OOF rows, evaluated once on test and gold; sensitivity only"
+}

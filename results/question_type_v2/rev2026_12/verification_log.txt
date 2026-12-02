@@ -1,0 +1,77 @@
+PASS plan present and not described as blind
+PASS no NaN estimate or p in any ok row
+PASS p in (0, 1]
+PASS estimate inside its CI
+PASS CI excludes 0 iff p < .05 in all 242 bootstrap rows (no exemption)
+  disagreeing rows: []
+PASS Holm reproduces statsmodels in every family
+PASS each Holm family uses one procedure and one specification
+PASS no family built from the episode wild CI
+PASS eight identifying hosts, ~4 effective
+PASS six types estimated under A and B
+PASS permutation and wild estimates identical
+PASS effects sum to zero over six types (LPM adding-up)
+PASS all logits converged and OR inside CI
+PASS OR direction agrees with LPM where p < .05
+PASS frozen criteria reproduce the classification
+PASS no interval or p reported for the two-host test-set fit
+PASS raw personal shares 18.14 / 11.66
+PASS host-FE ORs reproduce the saved host-clustered logit
+PASS shares sum to 100 in every group
+PASS counts sum to 29,650
+PASS corpus counts sum to 29,770
+PASS transition matrix totals
+PASS test B1: metrics equal sklearn
+PASS test B1: equal the saved evaluation
+PASS test v1: metrics equal sklearn
+PASS test v1: equal the saved evaluation
+PASS gold B1: metrics equal sklearn
+PASS gold B1: equal the saved evaluation
+PASS gold v1: metrics equal sklearn
+PASS gold v1: equal the saved evaluation
+PASS confusion rows = reference support
+PASS gold subsets 120/114/107/13
+PASS weighted gold accuracy .694
+PASS weighted improvement .076
+PASS error-rate cells reproduce precision, recall, FPR
+PASS tp+fp+tn+fn = n
+PASS human and LLM references never pooled
+PASS human-gold correction withheld by the support rule
+PASS no non-finite joint bootstrap draw
+PASS no dataset supports gender-specific six-class matrices for BOTH genders (plan requires both)
+PASS grid centre equals the closed form
+PASS calibration never changes accuracy or macro-F1
+PASS temperature fitted on the 2,719 dev rows only
+PASS E1-E6 macro-F1 as reported
+PASS B0 seed 42 identical to E1
+PASS E4 flagged as invalid comparison
+PASS B ensembles equal saved
+PASS 20 figures, all with sources that exist
+PASS q01_heldout_performance: 300 dpi, data file, size (1604, 1064)
+PASS q02_human_gold_performance: 300 dpi, data file, size (4025, 1154)
+PASS q03_per_class_f1: 300 dpi, data file, size (3275, 1105)
+PASS q04_per_class_precision_recall_f1: 300 dpi, data file, size (3425, 1135)
+PASS q05_confusion_matrices: 300 dpi, data file, size (2918, 1384)
+PASS q06_paired_improvement: 300 dpi, data file, size (3127, 1124)
+PASS q07_development_comparison: 300 dpi, data file, size (3276, 1189)
+PASS q08_shares_by_guest_gender: 300 dpi, data file, size (1919, 1220)
+PASS q09_host_adjusted_effects: 300 dpi, data file, size (1941, 1229)
+PASS q10_conditional_vs_host_level: 300 dpi, data file, size (2438, 1236)
+PASS q11_personal_host_specific: 300 dpi, data file, size (2505, 1107)
+PASS q12_personal_leave_one_host_out: 300 dpi, data file, size (2132, 1065)
+PASS q13_robustness: 300 dpi, data file, size (3877, 1777)
+PASS q14_error_rates_by_guest_gender: 300 dpi, data file, size (2976, 1184)
+PASS q15_reference_vs_model: 300 dpi, data file, size (3278, 1303)
+PASS q16_misclassification_sensitivity: 300 dpi, data file, size (3425, 1061)
+PASS q17_calibration: 300 dpi, data file, size (3419, 1226)
+PASS q18_v1_to_b1_transitions: 300 dpi, data file, size (3977, 1350)
+PASS q19_shares_by_dyad: 300 dpi, data file, size (2421, 1195)
+PASS q20_enrichment: 300 dpi, data file, size (4028, 998)
+PASS q10 equals saved estimates
+PASS q01 equals saved metrics
+PASS q16 equals saved grid and corrections
+PASS q19 equals saved shares
+PASS q12 equals saved LOHO
+PASS 343 original outputs, scripts and guides unchanged (md5 snapshot before the revision)
+  changed: []
+checks 74 passed 74 failed 0

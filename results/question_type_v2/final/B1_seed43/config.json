@@ -1,0 +1,20 @@
+{
+  "mode": "final",
+  "train_csv": "results/question_type_v2/final_prep/train_dev_plus_enrichment.csv",
+  "eval_csv": [
+    "test=results/question_type_v2/final_prep/test_llm_usable.csv",
+    "gold=results/question_type_v2/gold.csv"
+  ],
+  "out_dir": "results/question_type_v2/final/B1_seed43",
+  "model": "xlm-roberta-base",
+  "context": "none",
+  "max_length": 128,
+  "lr": 2e-05,
+  "epochs": 5,
+  "batch_size": 16,
+  "class_weighted": true,
+  "weight_power": 1.0,
+  "folds": 5,
+  "seed": 43,
+  "save_model": true
+}

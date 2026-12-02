@@ -1,0 +1,14 @@
+check,n,episodes,male,female,questions
+named speaker tagged both HOST and GUEST,2,ep_202 ep_240,,,
+a named host appears in the GUEST role (raw lines),3,ep_202 ep_240 ep_288,,,
+guest < 10% of words,3,ep_174 ep_202 ep_261,,,
+guest asks >= 1x host questions (>=4 words),221,,0.5694444444444444,0.4453125,
+guest asks >= 2x host questions (>=4 words),72,,0.19791666666666666,0.1171875,
+guest asks >= 5x host questions (>=4 words),4,,0.010416666666666666,0.0078125,
+episodes without host question,1,ep_240,,,
+unknown guest gender,2,ep_174 ep_261,,,120.0
+one-word questions,1673,,,,
+<= 3 words,4437,,,,
+repeated text within episode,1199,,,,
+duplicate qid,0,,,,
+questions spanning two episodes or genders,0,,,,

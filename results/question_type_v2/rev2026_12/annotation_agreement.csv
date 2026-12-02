@@ -1,0 +1,10 @@
+set,rows,double_labelled,single_pass,agreement,kappa,adjudicated,unresolved
+v2 development (double-labelled rows),2719,1181.0,1538.0,0.8086367485182049,0.7533245903699863,226.0,0.0
+v2 test,800,800.0,0.0,0.82,0.7597617637490511,141.0,3.0
+enrichment pilot,340,340.0,,0.9294117647058824,0.9105949380957599,24.0,0.0
+enrichment full batch (new rows),450,450.0,,0.88,0.842999928930009,54.0,0.0
+v3 relabelling,1142,1142.0,,0.7810858143607706,0.7285205558910088,,
+v2 LLM vs human gold,120,,,0.6416666666666667,0.5403527525387494,,
+"v2 LLM vs human gold, without 6 guideline examples",114,,,0.6228070175438597,0.5179467007572033,,
+v3 LLM vs human gold (rules written after gold errors),120,,,0.7,0.6219480178524547,,
+"v3 LLM vs human gold (rules written after gold errors), without 6 guideline examples",114,,,0.6842105263157895,0.6030947775628626,,

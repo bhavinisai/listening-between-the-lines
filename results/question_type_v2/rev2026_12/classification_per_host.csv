@@ -1,0 +1,65 @@
+dataset,model,host,n,accuracy
+test,B1,Faye Dsouza,261,0.7279693486590039
+test,B1,Samdish Bhatia,422,0.6990521327014217
+test,B1,unknown_ep_022_whisperx_diarized.gender.host_guest,5,0.8
+test,B1,unknown_ep_024_whisperx_diarized.gender.host_guest,7,0.42857142857142855
+test,B1,unknown_ep_089_whisperx_diarized.gender.host_guest,17,0.6470588235294118
+test,B1,unknown_ep_121_whisperx_diarized.gender.host_guest,11,0.8181818181818182
+test,B1,unknown_ep_125_whisperx_diarized.gender.host_guest,7,0.8571428571428571
+test,B1,unknown_ep_129_whisperx_diarized.gender.host_guest,4,0.5
+test,B1,unknown_ep_140_whisperx_diarized.gender.host_guest,10,0.8
+test,B1,unknown_ep_275_whisperx_diarized.gender.host_guest,32,0.625
+test,B1,unknown_ep_293_whisperx_diarized.gender.host_guest,3,1.0
+test,B1,unknown_ep_322_whisperx_diarized.gender.host_guest,3,0.6666666666666666
+test,B1,unknown_ep_329_whisperx_diarized.gender.host_guest,6,0.5
+test,B1,unknown_ep_330_whisperx_diarized.gender.host_guest,9,0.7777777777777778
+test,B1,MEAN OVER HOSTS,14,0.7033872038021706
+test,B1,MEAN OVER EPISODES,67,0.710125413759564
+test,v1,Faye Dsouza,261,0.5019157088122606
+test,v1,Samdish Bhatia,422,0.5355450236966824
+test,v1,unknown_ep_022_whisperx_diarized.gender.host_guest,5,0.6
+test,v1,unknown_ep_024_whisperx_diarized.gender.host_guest,7,0.5714285714285714
+test,v1,unknown_ep_089_whisperx_diarized.gender.host_guest,17,0.7058823529411765
+test,v1,unknown_ep_121_whisperx_diarized.gender.host_guest,11,0.36363636363636365
+test,v1,unknown_ep_125_whisperx_diarized.gender.host_guest,7,0.2857142857142857
+test,v1,unknown_ep_129_whisperx_diarized.gender.host_guest,4,0.75
+test,v1,unknown_ep_140_whisperx_diarized.gender.host_guest,10,0.8
+test,v1,unknown_ep_275_whisperx_diarized.gender.host_guest,32,0.4375
+test,v1,unknown_ep_293_whisperx_diarized.gender.host_guest,3,0.0
+test,v1,unknown_ep_322_whisperx_diarized.gender.host_guest,3,0.6666666666666666
+test,v1,unknown_ep_329_whisperx_diarized.gender.host_guest,6,0.3333333333333333
+test,v1,unknown_ep_330_whisperx_diarized.gender.host_guest,9,0.5555555555555556
+test,v1,MEAN OVER HOSTS,14,0.507655561556064
+test,v1,MEAN OVER EPISODES,67,0.5161750361226285
+gold,B1,Faye Dsouza,5,0.4
+gold,B1,Karishma Mehta,11,0.6363636363636364
+gold,B1,Nikhil Kamath,9,0.6666666666666666
+gold,B1,Pooja Dhingra,2,1.0
+gold,B1,Prakhar Gupta,10,0.6
+gold,B1,Raj Shamani,46,0.7608695652173914
+gold,B1,Ranveer A,27,0.6666666666666666
+gold,B1,Samdish Bhatia,4,0.75
+gold,B1,Soha Ali Khan,1,0.0
+gold,B1,unknown_ep_121_whisperx_diarized.gender.host_guest,1,1.0
+gold,B1,unknown_ep_125_whisperx_diarized.gender.host_guest,1,1.0
+gold,B1,unknown_ep_148_whisperx_diarized.gender.host_guest,1,0.0
+gold,B1,unknown_ep_322_whisperx_diarized.gender.host_guest,1,0.0
+gold,B1,unknown_ep_329_whisperx_diarized.gender.host_guest,1,0.0
+gold,B1,MEAN OVER HOSTS,14,0.5343261810653115
+gold,B1,MEAN OVER EPISODES,103,0.6925566343042072
+gold,v1,Faye Dsouza,5,0.6
+gold,v1,Karishma Mehta,11,0.6363636363636364
+gold,v1,Nikhil Kamath,9,0.7777777777777778
+gold,v1,Pooja Dhingra,2,0.5
+gold,v1,Prakhar Gupta,10,0.6
+gold,v1,Raj Shamani,46,0.5
+gold,v1,Ranveer A,27,0.5555555555555556
+gold,v1,Samdish Bhatia,4,0.25
+gold,v1,Soha Ali Khan,1,0.0
+gold,v1,unknown_ep_121_whisperx_diarized.gender.host_guest,1,0.0
+gold,v1,unknown_ep_125_whisperx_diarized.gender.host_guest,1,1.0
+gold,v1,unknown_ep_148_whisperx_diarized.gender.host_guest,1,0.0
+gold,v1,unknown_ep_322_whisperx_diarized.gender.host_guest,1,0.0
+gold,v1,unknown_ep_329_whisperx_diarized.gender.host_guest,1,1.0
+gold,v1,MEAN OVER HOSTS,14,0.45854978354978354
+gold,v1,MEAN OVER EPISODES,103,0.540453074433657

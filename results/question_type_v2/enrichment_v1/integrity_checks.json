@@ -1,0 +1,17 @@
+{
+  "n_rows": 790,
+  "1_all_dev_hosts": true,
+  "1_test_host_rows": 0,
+  "2_gold_episode_rows": 0,
+  "3_qid_in_manifest_or_dev_or_test": 0,
+  "4_exact_dup_rows": 0,
+  "5_max_cosine_to_reference": 0.9119690656661987,
+  "5_near_dup_rows_ge_0.92": 0,
+  "6_hidden_reference_rows_in_additions": 0,
+  "6_qc_rows_in_additions": 0,
+  "7_hosts_spanning_two_folds": 0,
+  "7_fold_mismatch_rows": 0,
+  "8_duplicate_qid": 0,
+  "8_duplicate_text": 0,
+  "ALL_PASS": true
+}

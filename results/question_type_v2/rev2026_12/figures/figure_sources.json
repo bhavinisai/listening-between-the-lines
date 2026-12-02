@@ -1,0 +1,66 @@
+{
+ "q01_heldout_performance": [
+  "results/question_type_v2/rev2026_12/classification_metrics.csv"
+ ],
+ "q02_human_gold_performance": [
+  "results/question_type_v2/rev2026_12/classification_metrics.csv"
+ ],
+ "q03_per_class_f1": [
+  "results/question_type_v2/rev2026_12/classification_per_class.csv"
+ ],
+ "q04_per_class_precision_recall_f1": [
+  "results/question_type_v2/rev2026_12/classification_per_class.csv"
+ ],
+ "q05_confusion_matrices": [
+  "results/question_type_v2/rev2026_12/classification_confusions.csv"
+ ],
+ "q06_paired_improvement": [
+  "results/question_type_v2/rev2026_12/classification_paired.csv"
+ ],
+ "q07_development_comparison": [
+  "results/question_type_v2/rev2026_12/experiments_models.csv"
+ ],
+ "q08_shares_by_guest_gender": [
+  "results/question_type_v2/rev2026_12/descriptive_shares.csv"
+ ],
+ "q09_host_adjusted_effects": [
+  "results/question_type_v2/rev2026_12/gender_all_estimates.csv"
+ ],
+ "q10_conditional_vs_host_level": [
+  "results/question_type_v2/rev2026_12/gender_all_estimates.csv"
+ ],
+ "q11_personal_host_specific": [
+  "results/question_type_v2/rev2026_12/host_specific_differences.csv"
+ ],
+ "q12_personal_leave_one_host_out": [
+  "results/question_type_v2/rev2026_12/gender_all_estimates.csv"
+ ],
+ "q13_robustness": [
+  "results/question_type_v2/rev2026_12/gender_all_estimates.csv"
+ ],
+ "q14_error_rates_by_guest_gender": [
+  "results/question_type_v2/rev2026_12/differential_error_rates.csv"
+ ],
+ "q15_reference_vs_model": [
+  "results/question_type_v2/rev2026_12/gender_all_estimates.csv"
+ ],
+ "q16_misclassification_sensitivity": [
+  "results/question_type_v2/rev2026_12/misclassification_grid.csv",
+  "results/question_type_v2/rev2026_12/misclassification_corrections.csv",
+  "results/question_type_v2/rev2026_12/differential_error_by_host.csv"
+ ],
+ "q17_calibration": [
+  "results/question_type_v2/rev2026_12/calibration_bins.csv",
+  "results/question_type_v2/rev2026_12/calibration_metrics.csv"
+ ],
+ "q18_v1_to_b1_transitions": [
+  "results/question_type_v2/rev2026_12/v1_to_B1_transitions.csv"
+ ],
+ "q19_shares_by_dyad": [
+  "results/question_type_v2/rev2026_12/descriptive_shares.csv"
+ ],
+ "q20_enrichment": [
+  "results/question_type_v2/rev2026_12/enrichment_yield.csv",
+  "results/question_type_v2/rev2026_12/experiments_paired.csv"
+ ]
+}

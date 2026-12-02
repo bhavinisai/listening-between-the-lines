@@ -1,0 +1,17 @@
+{
+  "out_dir": "results/question_type_v2/enrichment_v1/experiments/B0_seed42",
+  "seed": 42,
+  "extra_csv": null,
+  "early_stop": false,
+  "model": "xlm-roberta-base",
+  "max_length": 128,
+  "lr": 2e-05,
+  "epochs": 5,
+  "max_epochs": 8,
+  "patience": 2,
+  "batch_size": 16,
+  "check_only": false,
+  "device": "cuda",
+  "n_orig": 2719,
+  "n_extra": 0
+}

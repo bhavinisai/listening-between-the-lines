@@ -1,0 +1,8 @@
+{
+ "observed_f": 0.1640626447899457,
+ "observed_m": 0.11831057006137584,
+ "base_tpr": 0.6961360418040299,
+ "base_fpr": 0.05495428542102527,
+ "tipping_d_fpr_points_at_equal_tpr": 5.286099347165239,
+ "note": "host-standardised shares over the eight mixed-gender hosts, weights = host question counts"
+}

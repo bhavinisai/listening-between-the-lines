@@ -1,0 +1,12 @@
+{
+ "T_final": 1.1985071790568598,
+ "T_by_fold": {
+  "0": 1.1824569911405192,
+  "1": 1.1923215842899368,
+  "2": 1.1753108845578615,
+  "3": 1.1815584393413316,
+  "4": 1.2923446650612667
+ },
+ "n_fit": 2719,
+ "note": "temperature on log ensemble probabilities; sensitivity only, frozen hard labels unchanged"
+}

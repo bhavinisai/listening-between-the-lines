@@ -1,0 +1,150 @@
+{
+  "new": {
+    "n": 450,
+    "label_source": {
+      "two_pass_agree": 396,
+      "adjudicated": 54
+    },
+    "agreement_AB": 0.88,
+    "kappa_AB": 0.842999928930009,
+    "label_dist": {
+      "professional": 126,
+      "closed": 122,
+      "open": 116,
+      "personal": 44,
+      "leading": 40,
+      "challenge": 2
+    }
+  },
+  "ref": {
+    "n": 60,
+    "passA_vs_orig": 0.7166666666666667,
+    "passB_vs_orig": 0.7,
+    "resolved_vs_orig": 0.7,
+    "kappa_resolved_vs_orig": 0.64,
+    "unresolved": 0,
+    "per_class_resolved_vs_orig": {
+      "challenge": 0.3,
+      "closed": 0.8,
+      "leading": 0.8,
+      "open": 0.6,
+      "personal": 0.9,
+      "professional": 0.8
+    },
+    "confusion": {
+      "challenge": {
+        "challenge": 3,
+        "closed": 0,
+        "leading": 0,
+        "open": 0,
+        "personal": 0,
+        "professional": 1
+      },
+      "closed": {
+        "challenge": 1,
+        "closed": 8,
+        "leading": 2,
+        "open": 2,
+        "personal": 1,
+        "professional": 0
+      },
+      "leading": {
+        "challenge": 1,
+        "closed": 1,
+        "leading": 8,
+        "open": 0,
+        "personal": 0,
+        "professional": 0
+      },
+      "open": {
+        "challenge": 5,
+        "closed": 0,
+        "leading": 0,
+        "open": 6,
+        "personal": 0,
+        "professional": 0
+      },
+      "personal": {
+        "challenge": 0,
+        "closed": 1,
+        "leading": 0,
+        "open": 1,
+        "personal": 9,
+        "professional": 1
+      },
+      "professional": {
+        "challenge": 0,
+        "closed": 0,
+        "leading": 0,
+        "open": 1,
+        "personal": 0,
+        "professional": 8
+      }
+    }
+  },
+  "qc": {
+    "n": 235,
+    "passA_agrees_with_orig": 0.676595744680851,
+    "passA_label_dist": {
+      "professional": 159,
+      "closed": 27,
+      "personal": 27,
+      "open": 21,
+      "challenge": 1
+    },
+    "resolved_dist": {
+      "professional": 184,
+      "personal": 23,
+      "open": 15,
+      "closed": 12,
+      "challenge": 1
+    },
+    "kept_professional": 184,
+    "changed": 51,
+    "unresolved": 0
+  },
+  "enrichment_rows": {
+    "n": 790,
+    "by_origin": {
+      "full": 450,
+      "pilot": 340
+    },
+    "label_dist": {
+      "open": 218,
+      "closed": 199,
+      "professional": 181,
+      "personal": 96,
+      "leading": 84,
+      "challenge": 12
+    },
+    "unresolved_dropped": 0,
+    "hosts": 19,
+    "episodes": 244
+  },
+  "class_distribution": {
+    "original_dev": {
+      "closed": 824,
+      "open": 717,
+      "leading": 373,
+      "personal": 414,
+      "professional": 275,
+      "challenge": 116
+    },
+    "enrichment_added": {
+      "closed": 199,
+      "open": 218,
+      "leading": 84,
+      "personal": 96,
+      "professional": 181,
+      "challenge": 12
+    },
+    "enriched_total": {
+      "closed": 1023,
+      "open": 935,
+      "leading": 457,
+      "personal": 510,
+      "professional": 456,
+      "challenge": 128
+    }
+  }
+}

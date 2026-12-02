@@ -1,0 +1,140 @@
+{
+  "n": 340,
+  "label_source": {
+    "two_pass_agree": 316,
+    "adjudicated": 24
+  },
+  "agreement_AB": 0.929,
+  "kappa_AB": 0.911,
+  "adjudicator_picked_cand_label": 24,
+  "agree_when_any_pass_says_professional": 0.836,
+  "n_any_pass_says_professional": 61,
+  "agree_when_any_pass_says_challenge": 1.0,
+  "n_any_pass_says_challenge": 10,
+  "candidates_needed": {
+    "professional": [
+      {
+        "stratum": "professional_proto_top",
+        "yield_": 0.52,
+        "candidates_point": 481,
+        "candidates_range": [
+          358,
+          747
+        ],
+        "capacity_top400": 208
+      },
+      {
+        "stratum": "professional_combo_top",
+        "yield_": 0.36,
+        "candidates_point": 695,
+        "candidates_range": [
+          451,
+          1235
+        ],
+        "capacity_top400": 144
+      },
+      {
+        "stratum": "professional_v1_top",
+        "yield_": 0.32,
+        "candidates_point": 782,
+        "candidates_range": [
+          485,
+          1454
+        ],
+        "capacity_top400": 128
+      },
+      {
+        "stratum": "professional_lex_top",
+        "yield_": 0.32,
+        "candidates_point": 782,
+        "candidates_range": [
+          485,
+          1454
+        ],
+        "capacity_top400": 128
+      },
+      {
+        "stratum": "professional_knn_top",
+        "yield_": 0.28,
+        "candidates_point": 893,
+        "candidates_range": [
+          526,
+          1751
+        ],
+        "capacity_top400": 112
+      },
+      {
+        "stratum": "professional_combo_mid",
+        "yield_": 0.16,
+        "candidates_point": 1563,
+        "candidates_range": [
+          722,
+          3905
+        ],
+        "capacity_top400": null
+      }
+    ],
+    "challenge": [
+      {
+        "stratum": "challenge_combo_mid",
+        "yield_": 0.08,
+        "candidates_point": 2500,
+        "candidates_range": [
+          802,
+          9001
+        ],
+        "capacity_top400": null
+      },
+      {
+        "stratum": "challenge_v1_top",
+        "yield_": 0.08,
+        "candidates_point": 2500,
+        "candidates_range": [
+          802,
+          9001
+        ],
+        "capacity_top400": 32
+      },
+      {
+        "stratum": "challenge_combo_top",
+        "yield_": 0.04,
+        "candidates_point": 5000,
+        "candidates_range": [
+          1024,
+          28184
+        ],
+        "capacity_top400": 16
+      },
+      {
+        "stratum": "challenge_proto_top",
+        "yield_": 0.04,
+        "candidates_point": 5000,
+        "candidates_range": [
+          1024,
+          28184
+        ],
+        "capacity_top400": 16
+      },
+      {
+        "stratum": "challenge_lex_top",
+        "yield_": 0.0,
+        "candidates_point": null,
+        "candidates_range": [
+          1502,
+          null
+        ],
+        "capacity_top400": 0
+      },
+      {
+        "stratum": "challenge_knn_top",
+        "yield_": 0.0,
+        "candidates_point": null,
+        "candidates_range": [
+          1502,
+          null
+        ],
+        "capacity_top400": 0
+      }
+    ]
+  }
+}

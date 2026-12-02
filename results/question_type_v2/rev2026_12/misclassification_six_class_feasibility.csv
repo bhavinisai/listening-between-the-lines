@@ -1,0 +1,7 @@
+data,guest,min_class_support,condition_number,feasible
+dev OOF,female,22,2.112795689805462,False
+dev OOF,male,78,2.7721144424599156,True
+test,female,6,248.56863403640958,False
+test,male,22,4.0632496958000335,False
+gold,female,0,inf,False
+gold,male,5,6.076726467474769,False
